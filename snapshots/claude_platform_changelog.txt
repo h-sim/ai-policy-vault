@@ -54,6 +54,67 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+November 30, 2026
+The
+Claude Enterprise Analytics API
+now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at
+GET /v1/organizations/analytics/projects
+. The classic project usage endpoint reports classic projects only. See
+How metrics are defined
+.
+We’ve retired the Claude Sonnet 4.5 model (
+claude-sonnet-4-5-20250929
+and
+claude-sonnet-4-5
+) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See
+Migrating from Claude Sonnet 4.5 or earlier
+. To check which dates apply on other platforms, see
+Model deprecations
+.
+The
+Compliance API
+now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with
+is_coordinated
+set to
+true
+and IDs that start with
+chan_
+, and the remote session endpoints return their sessions. A new
+project_ids[]
+filter on the remote session list returns the sessions of the projects that you name, and takes only these projects’ IDs. See
+The new projects experience
+.
+We’ve removed
+fast mode
+for Claude Opus 4.8. Requests to
+claude-opus-4-8
+with
+speed: "fast"
+now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove
+speed
+from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep
+speed: "fast"
+. See
+Migrating to Claude Opus 5.5 from Claude Opus 4.8
+and
+Availability of fast mode
+.
+In Claude Managed Agents, update each agent that sets
+speed: "fast"
+on Claude Opus 4.8 (see
+Update semantics
+). To stay on that model, send a
+model
+object that leaves out
+speed
+and repeats the settings that you want to keep. The update creates a new agent version. To use that version, make the same changes as in
+When a model is retired
+.
+If your fast mode requests can fall back to Claude Opus 4.8, check that model’s fallback entry.
+Fallback for fast mode requests
+says what to set for
+speed
+with server-side fallback and with the SDK middleware.
 November 23, 2026
 A fix is live for an undercount of web searches in the
 List User Activity
@@ -121,11 +182,7 @@ Model deprecations
 .
 We’ve launched
 Enterprise Frontier Safeguards
-(EFS) in beta on Claude Platform
-,
-Claude Platform on AWS
-, and Claude Models on Google Cloud (Anthropic managed)
-. EFS is Zero Data Retention (ZDR) for eligible organizations that use
+(EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). EFS is Zero Data Retention (ZDR) for eligible organizations that use
 Claude’s most capable models
 . Anthropic doesn’t retain your prompts and responses. Encrypted copies of them, called Sealed Safety Data, go to a bucket in your own cloud account. A workspace on Anthropic-managed storage isn’t on EFS, because Anthropic stores that workspace’s Sealed Safety Data. To get access, see
 Setup guide
@@ -263,6 +320,12 @@ external_key.failed
 when your key management service keeps refusing a customer-managed encryption key, and
 external_key.recovered
 when the key works again.
+November 13, 2026
+The Compliance API
+Activity Feed
+no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before. To record these activities for members on other domains, verify those domains. See
+Activities that belong to an account
+for the full list and for how verifying a domain can affect SSO.
 November 12, 2026
 We’ve launched
 self-hosted Claude Managed Agents
@@ -1240,11 +1303,11 @@ and
 service account keys
 in the Claude Console. They act as you or as a
 service account
-, with the same permissions, and stop working when the linked account is removed from an organization. This lets organization admins more easily track usage for each account, and ensure key usage is legitimate. These API keys can be scoped to a specific workspace or
-work on admin endpoints and across any workspace
-the account has access to. Workspace API keys remain supported as a legacy option. See
-API keys in Authentication
-for more information.
+, with that account’s permissions. They stop working when you leave the organization or the service account is archived. These keys let organization admins more easily track usage for each account and ensure key usage is legitimate. You can scope one of these keys to a single workspace or to the organization. A key scoped to the organization
+works on admin endpoints and in any workspace
+where its account is a member and can use the API. Workspace API keys remain supported as a legacy option. See
+Key types
+on the Developer API keys page.
 August 26, 2026
 The
 Compliance API
@@ -1477,7 +1540,7 @@ We’ve added the
 anthropic-workspace-id
 response header to the Claude API. It carries the
 wrkspc_
--prefixed ID of the workspace that the request’s API key or access token resolved to, including your organization’s Default Workspace. See
+-prefixed ID of the workspace that the request’s API key or access token resolved to, including your organization’s default workspace. See
 Identify the workspace behind an API response
 .
 August 10, 2026
@@ -1723,16 +1786,20 @@ csae_report
 CMEK content preservation
 .
 July 8, 2026
-You can now set an expiration when you create an API key or an Admin API key in the
-Claude Console
-. Choose a preset, a custom duration, or
+You can now set an expiration when you create an API key or an Admin API key. You create them on the Claude Console’s
+API keys
+and
+Admin keys
+pages. Choose a preset, a custom duration, or
 Never
 . For keys with a lifetime of at least 7 days, Anthropic emails the creator before expiration. Existing keys are unaffected. The Admin API reports each key’s expiration in the
 expires_at
+field of
+List API Keys
 Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.
-field. See
-Key expiration in Authentication
-.
+. See
+Key expiration
+in the Developer API keys guide.
 July 2, 2026
 We’ve added the
 agent-memory-2026-07-22
@@ -3110,10 +3177,12 @@ prompt generator blog post
 Was this page helpful?
 
 
+November 30, 2026
 November 23, 2026
 November 20, 2026
 November 17, 2026
 November 16, 2026
+November 13, 2026
 November 12, 2026
 November 9, 2026
 November 5, 2026

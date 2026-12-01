@@ -1,5 +1,66 @@
 [
   {
+    "id": "f3f9f3ce659d253bf36cc2e5de46ebf5abc1b355",
+    "impact": "Breaking",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+November 30, 2026\n+The\n+Claude Enterprise Analytics API\n+now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at\n+GET /v1/organizations/analytics/projects\n+. The classic project usage endpoint reports classic projects only. See\n+How metrics are defined\n+.\n+We’ve retired the Claude Sonnet 4.5 model (\n+claude-sonnet-4-5-20250929\n+and\n+claude-sonnet-4-5\n+) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See\n+Migrating from Claude Sonnet 4.5 or earlier\n+. To check which dates apply on other platforms, see\n+Model deprecations\n+.\n+The\n+Compliance API\n+now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with\n+is_coordinated\n+set to\n+true\n+and IDs that start with\n+chan_\n+, and the remote session endpoints return their sessions. A new\n+project_ids[]\n+filter on the remote session list returns the sessions of the projects that you name, and takes only these projects’ IDs. See\n+The new projects experience\n+.\n+We’ve removed\n+fast mode\n+for Claude Opus 4.8. Requests to\n+claude-opus-4-8\n+with\n+speed: \"fast\"\n+now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove\n+speed\n+from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep\n+speed: \"fast\"",
+    "snippet_full": "",
+    "diff": {
+      "added": 86,
+      "removed": 16,
+      "churn": 102
+    },
+    "score": 80,
+    "reasons": [
+      "Changelog: breaking/deprecate/removed"
+    ],
+    "summary_ja": "",
+    "pubDate": "Tue, 01 Dec 2026 13:29:54 GMT",
+    "run_at": "2026-12-01T13:29:13Z",
+    "run_id": "1968d9960d2d44e8a7be1632ca629dc2"
+  },
+  {
+    "id": "ef987064694c93e90d06f5d0747b1e01675f43ce",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: Netomi unlocks the agentic web for the enterprise\n+link: https://openai.com/business/customer-stories/netomi-2026\n+id: https://openai.com/business/customer-stories/netomi-2026\n+date: Mon, 30 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Smart Biz iT builds a cyber coach for small businesses with dots\n+link: https://openai.com/business/customer-stories/smart-biz-it-dots\n+id: https://openai.com/business/customer-stories/smart-biz-it-dots\n+date: Mon, 30 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: People must remain in control of the future\n+link: https://openai.com/index/people-must-remain-in-control-of-the-future\n+id: https://openai.com/index/people-must-remain-in-control-of-the-future\n+date: Mon, 30 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 18,
+      "removed": 0,
+      "churn": 18
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Tue, 01 Dec 2026 13:29:33 GMT",
+    "run_at": "2026-12-01T13:29:13Z",
+    "run_id": "1968d9960d2d44e8a7be1632ca629dc2"
+  },
+  {
+    "id": "1ae0686acd9472e2f831ecd74df88596e0060513",
+    "impact": "Breaking",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "-Agent Builder\n-Overview\n-Migration guide\n-Node reference\n-Safety in building agents\n-Evals\n-Getting started\n-Working with evals\n-Prompt optimizer\n-External models\n-Graders\n+Migrate from Agent Builder\n+Migrate from Evals\n+Graders\n+Server setup\n-Advanced integrations\n-Agent Builder\n-Overview\n-Migration guide\n-Node reference\n-Safety in building agents\n-Evals\n-Getting started\n-Working with evals\n-Prompt optimizer\n-External models\n-Graders\n+Migrate from Agent Builder\n+Migrate from Evals\n+Graders\n-were deprecated and removed from the API on May 12, 2026. We recommend using\n-gpt-image-2\n-,\n-gpt-image-1\n-, or\n-gpt-image-1-mini\n-instead.\n+were deprecated and removed from the API on May 12, 2026. See the\n+image generation guide\n+for supported models.",
+    "snippet_full": "",
+    "diff": {
+      "added": 10,
+      "removed": 30,
+      "churn": 40
+    },
+    "score": 80,
+    "reasons": [
+      "Changelog: breaking/deprecate/removed"
+    ],
+    "summary_ja": "",
+    "pubDate": "Tue, 01 Dec 2026 13:29:33 GMT",
+    "run_at": "2026-12-01T13:29:13Z",
+    "run_id": "1968d9960d2d44e8a7be1632ca629dc2"
+  },
+  {
     "id": "017e1658e0726d7e6da47a7690222d7dcac66079",
     "impact": "Medium",
     "name": "Claude Platform Changelog",
@@ -932,66 +993,5 @@
     "pubDate": "Fri, 06 Nov 2026 04:34:06 GMT",
     "run_at": "2026-11-06T04:33:28Z",
     "run_id": "ecf04e3183be426ca8357d162312f0fe"
-  },
-  {
-    "id": "68f71e3b3454a347d1055b95af1f4dd345ce007f",
-    "impact": "High",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents\n+title: Flipsnack grows product signups with conversion optimization\n+link: https://openai.com/ads/customers/flipsnack\n+id: https://openai.com/ads/customers/flipsnack\n+date: Thu, 05 Nov 2026 00:45:15 GMT\n+body:\n+#ITEM\n+title: Australian universities are creating AI-native graduates\n+link: https://openai.com/index/australian-universities-ai-native-graduates\n+id: https://openai.com/index/australian-universities-ai-native-graduates\n+date: Thu, 05 Nov 2026 17:00:00 GMT\n+title: Cult.fit builds operational muscle with Codex",
-    "snippet_full": "+title: Flipsnack grows product signups with conversion optimization\n+link: https://openai.com/ads/customers/flipsnack\n+id: https://openai.com/ads/customers/flipsnack\n+date: Thu, 05 Nov 2026 00:45:15 GMT\n+body:\n+#ITEM\n+title: Australian universities are creating AI-native graduates\n+link: https://openai.com/index/australian-universities-ai-native-graduates\n+id: https://openai.com/index/australian-universities-ai-native-graduates\n+date: Thu, 05 Nov 2026 17:00:00 GMT\n+body:\n+#ITEM\n+title: Cult.fit builds operational muscle with Codex\n+link: https://openai.com/index/cultfit-builds-with-codex\n+id: https://openai.com/index/cultfit-builds-with-codex\n+date: Thu, 05 Nov 2026 20:00:00 GMT\n+body:\n+#ITEM\n+title: Franklin Templeton uses OpenAI to support investment research\n+link: https://openai.com/index/franklin-templeton\n+id: https://openai.com/index/franklin-templeton\n+date: Thu, 05 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents\n+link: https://openai.com/index/introducing-gpt-6-cyber\n+id: https://openai.com/index/introducing-gpt-6-cyber\n+date: Thu, 05 Nov 2026 09:00:00 GMT\n+body:\n+#ITEM\n+title: Merge builds product and business tools with OpenAI technology\n+link: https://openai.com/index/merge-builds-with-openai\n+id: https://openai.com/index/merge-builds-with-openai\n+date: Thu, 05 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Setting a new standard for responsible AI infrastructure\n+link: https://openai.com/index/setting-new-standard-responsible-ai-infrastructure\n+id: https://openai.com/index/setting-new-standard-responsible-ai-infrastructure\n+date: Thu, 05 Nov 2026 02:00:00 GMT",
-    "diff": {
-      "added": 42,
-      "removed": 0,
-      "churn": 42
-    },
-    "score": 50,
-    "reasons": [
-      "News: policy/terms/pricing/security"
-    ],
-    "summary_ja": "",
-    "pubDate": "Fri, 06 Nov 2026 04:33:48 GMT",
-    "run_at": "2026-11-06T04:33:28Z",
-    "run_id": "ecf04e3183be426ca8357d162312f0fe"
-  },
-  {
-    "id": "1753b7102015543f918627ab9430beef43305b4e",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-Model catalogs\n-Deployment and configuration\n+Configuration\n+Advanced deployment\n-Bedrock GovCloud configuration\n+GovCloud deployment\n-Gateway compatibility\n-Bedrock through LiteLLM\n+Nov 5\n+Feature\n+gpt-6-cyber\n+Use\n+GPT-6-Cyber\n+to investigate vulnerabilities, reproduce them in an authorized test environment, and verify fixes. See\n+Daybreak setup\n+before sending your first request.",
-    "snippet_full": "",
-    "diff": {
-      "added": 11,
-      "removed": 5,
-      "churn": 16
-    },
-    "score": 30,
-    "reasons": [
-      "Changelog: security/auth/policy"
-    ],
-    "summary_ja": "",
-    "pubDate": "Fri, 06 Nov 2026 04:33:29 GMT",
-    "run_at": "2026-11-06T04:33:28Z",
-    "run_id": "ecf04e3183be426ca8357d162312f0fe"
-  },
-  {
-    "id": "9895f9f709c89c00f672e0de6304f9a0a20b3a4c",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "-このページは役に立ちましたか？\n+Was this page helpful?",
-    "snippet_full": "",
-    "diff": {
-      "added": 1,
-      "removed": 1,
-      "churn": 2
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Thu, 05 Nov 2026 04:35:35 GMT",
-    "run_at": "2026-11-05T04:34:54Z",
-    "run_id": "ceea4e6e57a54f6b820d990f801f7d46"
   }
 ]
