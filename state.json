@@ -1,5 +1,66 @@
 [
   {
+    "id": "cee940d3c94aae806ede8121a023205c814c5a7c",
+    "impact": "Breaking",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 1, 2026\n+We’ve launched\n+Claude Managed Agents\n+in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See\n+Claude Managed Agents for Amazon Bedrock\n+.\n-), built for demanding reasoning and long-horizon agentic work.\n+) and\n-) offers the same capabilities only to organizations verified through Anthropic’s verification programs, such as the\n+), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the\n-. Both models have a\n-1M token context window\n-, 128k max output tokens, and always-on\n-adaptive thinking\n-. They cost $8 USD per MTok of input and $40 USD per MTok of output (Claude Fable 5.1 and Claude Mythos 5.1 cost $10 USD per MTok of input and $50 USD per MTok of output). Claude Fable 5.2 is availab\n+. Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API,\n-for API changes and migration guidance. For model-specific prompting patterns, see\n+, the\n+Claude Fable 5.2 and Claude Mythos 5.2 migration guide\n+, and\n-Claude Fable 5.2 and Claude Mythos 5.2 enforce the\n+Four changes from Claude Fable 5.1 can break code on these models. With\n+prefix_mismatch_behavior\n+unset, a request that fails the\n-for every account, whatever its age. Claude Fable 5.1 returns the error by default on accounts created on or after August 31, 2026 (see\n-When\n-prefix_mismatch_behavior\n-is unset\n-). If your code edits the\n+gets a 400 error on every account. Before you switch,\n+check whether your code changes\n-prompt,\n+,\n-, or an earlier message and then sends back a Claude Fable 5.2 or Claude Mythos 5.2 thinking block from a later turn, the request returns a 400 error. Before you switch,\n-check whether your code edits the prefix\n-.\n-Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed). So on those platforms, a conversation that moves onto e\n-No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a mo\n-Switching models mid-conversation\n-.",
+    "snippet_full": "",
+    "diff": {
+      "added": 56,
+      "removed": 57,
+      "churn": 113
+    },
+    "score": 80,
+    "reasons": [
+      "Changelog: breaking/deprecate/removed"
+    ],
+    "summary_ja": "",
+    "pubDate": "Wed, 02 Dec 2026 19:33:32 GMT",
+    "run_at": "2026-12-02T19:32:53Z",
+    "run_id": "d99d9dfeef1249fb910569398e0cc389"
+  },
+  {
+    "id": "c72e2faf3a4dc056784dea1cbe5d3d17957c5471",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: Bringing dots to more people in ChatGPT\n+link: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt\n+id: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt\n+date: Wed, 02 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: OpenAI and AWS expand partnership at re:Invent\n+link: https://openai.com/index/openai-aws-reinvent-2026\n+id: https://openai.com/index/openai-aws-reinvent-2026\n+date: Tue, 01 Dec 2026 16:30:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 12,
+      "removed": 0,
+      "churn": 12
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Wed, 02 Dec 2026 19:33:12 GMT",
+    "run_at": "2026-12-02T19:32:53Z",
+    "run_id": "d99d9dfeef1249fb910569398e0cc389"
+  },
+  {
+    "id": "6447e8033129cea69d6f092b30807527c6c37364",
+    "impact": "Breaking",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "-Direct preference optimization\n+Widget origin migration\n-Direct preference optimization",
+    "snippet_full": "",
+    "diff": {
+      "added": 1,
+      "removed": 2,
+      "churn": 3
+    },
+    "score": 80,
+    "reasons": [
+      "Changelog: breaking/deprecate/removed"
+    ],
+    "summary_ja": "",
+    "pubDate": "Wed, 02 Dec 2026 19:33:12 GMT",
+    "run_at": "2026-12-02T19:32:53Z",
+    "run_id": "d99d9dfeef1249fb910569398e0cc389"
+  },
+  {
     "id": "f3f9f3ce659d253bf36cc2e5de46ebf5abc1b355",
     "impact": "Breaking",
     "name": "Claude Platform Changelog",
@@ -926,72 +987,5 @@
     "pubDate": "Sat, 07 Nov 2026 03:59:06 GMT",
     "run_at": "2026-11-07T03:59:05Z",
     "run_id": "926c746fce7d471abe64437a27511309"
-  },
-  {
-    "id": "7a4cd558a975797f653d6842f7f3f35ae25ccc48",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "+Cloud providers\n+Amazon Bedrock\n+Google Cloud\n-Reinforcement fine-tuning\n-RFT use cases\n-Amazon Bedrock\n+Cloud providers\n+Amazon Bedrock\n+Google Cloud\n-Reinforcement fine-tuning\n-RFT use cases\n+Nov 2\n+Feature\n+gpt-live-1\n+v1/live/sessions\n+Outbound SIP calling is now available to all organizations through the Live API. Connect GPT-Live to a phone number through your SIP provider. See the\n+SIP guide\n+.\n+Oct 30\n+Update\n+v1/agents\n+v1/agents/sessions\n+You can now\n+update the tools in an existing session\n+in the Agents API public beta. Updates replace the full tool list. Function tools and MCP servers change on the next model call; built-in tools change by the next turn.\n+Context compaction now runs in the background by default. Set\n+compaction.async\n+to\n+false\n+for blocking compaction. Background compaction may increase token usage.\n+Added opt-in experimental time awareness. Set\n+experimental.time_awareness\n+to\n+true\n+to give the model periodic current-time reminders. It is disabled by default. See the\n+agent configuration reference\n+for compaction and experimental settings.\n+Oct 30\n+Feature\n+v1/agents/sessions",
-    "snippet_full": "",
-    "diff": {
-      "added": 56,
-      "removed": 5,
-      "churn": 61
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sat, 07 Nov 2026 03:59:05 GMT",
-    "run_at": "2026-11-07T03:59:05Z",
-    "run_id": "926c746fce7d471abe64437a27511309"
-  },
-  {
-    "id": "63c96a6dd5a514e9cc7b5fd8c544729ca1660faf",
-    "impact": "Breaking",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+November 5, 2026\n+\n+You can now set up an IP allowlist for your organization in the Claude Console, in beta. Requests to covered services from addresses not on your list are refused, which limits where a leaked API key \n+IP allowlisting\n+for what’s covered and how to set it up.\n+You can now sign a member of your\n+Claude Enterprise\n+(claude.ai) organization out of Claude everywhere with the Admin API (see the\n+Admin API reference\n+).\n+POST /v1/organizations/users/{user_id}/sign_out\n+is in beta, and every request must include the\n+admin-user-sign-out-2026-10-08\n+beta header. It ends the member’s sign-in sessions and trusted devices on every browser and device, and their OAuth tokens for your organization. The member stays in the organization and can sign in \n+Sign a member out everywhere\n+for the key scope that the request needs and for what it doesn’t end.\n-Fast mode\n+Fast mode model availability\n+Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.\n+Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.\n-are now available on\n-Claude Platform on AWS\n+are now\n+available on Claude Platform on AWS\n-Claude on Google Cloud\n+Claude Models on Google Cloud (Google managed)\n-. The same text also counts as more tokens. See the\n-migration guide\n+. Claude Haiku 5.5 also uses a tokenizer that produces more tokens for the same text. See the\n+Claude Haiku 5.5 migration guide\n+Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.\n+Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.\n+Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.\n-Claude on Google Cloud\n+Claude Models on Google Cloud (Google managed)\n-Preserved thinking\n+Thinking blocks stay with the account that produced them\n-Claude on Google Cloud\n+Claude Models on Google Cloud (Google managed)\n-Claude on Google Cloud",
-    "snippet_full": "",
-    "diff": {
-      "added": 86,
-      "removed": 58,
-      "churn": 144
-    },
-    "score": 140,
-    "reasons": [
-      "Changelog: breaking/deprecate/removed",
-      "Changelog: security/auth/policy",
-      "Changelog: pricing/quota"
-    ],
-    "summary_ja": "",
-    "pubDate": "Fri, 06 Nov 2026 04:34:25 GMT",
-    "run_at": "2026-11-06T04:33:28Z",
-    "run_id": "ecf04e3183be426ca8357d162312f0fe"
-  },
-  {
-    "id": "16764d4fb5e024c7614ff461c92e06f06c32990b",
-    "impact": "Breaking",
-    "name": "OpenAI OpenAPI Spec (YAML)",
-    "url": "https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml",
-    "snippet": "-openapi: 3.1.0\n-info:\n-  title: OpenAI API\n-  description: >-\n-    The OpenAI REST API. Please see\n-    https://platform.openai.com/docs/api-reference for more details.\n-  version: 2.3.0\n-  termsOfService: https://openai.com/policies/terms-of-use\n-  contact:\n-    name: OpenAI Support\n-    url: https://help.openai.com/\n-  license:\n-    name: MIT\n-    identifier: MIT\n-servers:\n-  - url: https://api.openai.com/v1\n-security:\n-  - ApiKeyAuth: []\n-tags:\n-  - name: Assistants\n-    description: Build Assistants that can call models and use tools.\n-  - name: Audio\n-    description: Turn audio into text or text into audio.\n-  - name: Chat\n-    description: >-\n-      Given a list of messages comprising a conversation, the model will return\n-      a response.\n-  - name: Conversations\n-    description: Manage conversations and conversation items.\n-  - name: Completions\n-    description: >-\n-      Given a prompt, the model will return one or more predicted completions,\n-      and can also return the probabilities of alternative tokens at each\n-      position.\n-  - name: Embeddings\n-    description: >-\n-      Get a vector representation of a given input that can be easily consumed\n-      by machine learning models and algorithms.\n-  - name: Evals\n-    description: Manage and run evals in the OpenAI platform.",
-    "snippet_full": "",
-    "diff": {
-      "added": 394,
-      "removed": 102765,
-      "churn": 103159
-    },
-    "score": 190,
-    "reasons": [
-      "OpenAPI: version変更",
-      "OpenAPI: termsOfService変更",
-      "OpenAPI: servers.url変更",
-      "OpenAPI: security変更",
-      "OpenAPI: tags増減（軽微）"
-    ],
-    "summary_ja": "",
-    "pubDate": "Fri, 06 Nov 2026 04:34:06 GMT",
-    "run_at": "2026-11-06T04:33:28Z",
-    "run_id": "ecf04e3183be426ca8357d162312f0fe"
   }
 ]

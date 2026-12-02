@@ -54,6 +54,12 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+December 1, 2026
+We’ve launched
+Claude Managed Agents
+in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See
+Claude Managed Agents for Amazon Bedrock
+.
 November 30, 2026
 The
 Claude Enterprise Analytics API
@@ -337,17 +343,13 @@ We’ve launched
 Claude Fable 5.2
 (
 claude-fable-5-2
-), built for demanding reasoning and long-horizon agentic work.
+) and
 Claude Mythos 5.2
 (
 claude-mythos-5-2
-) offers the same capabilities only to organizations verified through Anthropic’s verification programs, such as the
+), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the
 Cyber Verification Program
-. Both models have a
-1M token context window
-, 128k max output tokens, and always-on
-adaptive thinking
-. They cost $8 USD per MTok of input and $40 USD per MTok of output (Claude Fable 5.1 and Claude Mythos 5.1 cost $10 USD per MTok of input and $50 USD per MTok of output). Claude Fable 5.2 is available on the Claude API,
+. Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API,
 Amazon Bedrock (
 bedrock-runtime
 )
@@ -361,47 +363,35 @@ Claude Models on Google Cloud (Google managed)
 Claude in Microsoft Foundry
 . See
 What’s new in Claude Fable 5.2
-for API changes and migration guidance. For model-specific prompting patterns, see
+, the
+Claude Fable 5.2 and Claude Mythos 5.2 migration guide
+, and
 Prompting Claude Fable 5.2
 .
-Claude Fable 5.2 and Claude Mythos 5.2 enforce the
-prefix check
-for every account, whatever its age. Claude Fable 5.1 returns the error by default on accounts created on or after August 31, 2026 (see
-When
+Four changes from Claude Fable 5.1 can break code on these models. With
 prefix_mismatch_behavior
-is unset
-). If your code edits the
+unset, a request that fails the
+prefix check
+gets a 400 error on every account. Before you switch,
+check whether your code changes
 system
-prompt,
+,
 tools
-, or an earlier message and then sends back a Claude Fable 5.2 or Claude Mythos 5.2 thinking block from a later turn, the request returns a 400 error. Before you switch,
-check whether your code edits the prefix
-.
-Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed). So on those platforms, a conversation that moves onto either model keeps its reasoning. The other models include Claude Opus 5.5, Claude Sonnet 5.5, and Claude Haiku 5.5.
-No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a move to Claude Opus 5.5 or Claude Fable 5.1. The request still succeeds. See
-Switching models mid-conversation
-.
-Claude Fable 5.2 and Claude Mythos 5.2 support computer use through the
-computer_toolset_20260801
-toolset. A request that declares the earlier
+, or earlier messages
+. No other model reads their thinking blocks, so the API
+drops those blocks on a switch
+, with no error. The earlier
 computer_20251124
-tool returns a 400 error on every platform except Amazon Bedrock, where the earlier tool still works. See
-Migrate from
-computer_20251124
-.
-With the
+tool returns a 400 error everywhere except Amazon Bedrock, so
+move to the computer use toolset
+. As
 advisor tool
-, which is in beta, a Claude Fable 5.2 or Claude Mythos 5.2 executor accepts only Claude Fable 5.2 or Claude Mythos 5.2 as its advisor. Any other advisor returns a 400 error, so set the advisor’s
-model
-to one of these two models when you move an executor to them. Every executor model accepts Claude Fable 5.2 as its advisor. See
-Model compatibility
-.
-Both models require 30-day data retention, like Claude Fable 5.1 and Claude Mythos 5.1. They aren’t available under zero data retention unless expressly authorized by Anthropic. See
-Model-specific data retention requirements
-.
-Thinking blocks that Claude Fable 5.2 and Claude Mythos 5.2 produce work only in the account that produced them, or in an account linked to it. See
-Preserved thinking
-.
+executors, they accept only Claude Fable 5.2 or Claude Mythos 5.2 as the advisor, and any other advisor returns a 400 error.
+Thinking blocks from both models
+work only in the account that produced them
+or in an account linked to it. Both models require
+30-day data retention
+and aren’t available under zero data retention unless expressly authorized by Anthropic.
 Dreams
 (research preview) now supports Claude Fable 5.2. See
 Supported models
@@ -1090,15 +1080,20 @@ compaction
 block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary. On models with preserved thinking, the thinking in those kept turns can stay valid.
 With the
 thinking-binding-controls-2026-08-01
-beta header, the
+beta header,
 input_transformations
-response field gains a second entry type,
+gains a second entry type,
 thinking_mismatch_allowed
-. It names a thinking block that failed the prefix check on a request where the API doesn’t enforce that check: on Claude Fable 5.1, for example, a request from an account created before August 31, 2026, with
+. It names a thinking block that failed the
+prefix check
+but reached the model unchanged, because the API didn’t enforce the check on that request. Log these entries to find edits to
+system
+,
+tools
+, or earlier messages before you enforce the check with
 prefix_mismatch_behavior
-unset. The block still reaches the model unchanged. Log these entries to find history edits in production traffic before you opt into enforcement. See
-Set the mismatch behavior and read
-input_transformations
+. See
+Watch production traffic
 .
 September 10, 2026
 Claude Managed Agents permission policies now include
@@ -1200,21 +1195,24 @@ strict tool use
 or
 structured outputs
 .
-Thinking blocks produced by Claude Fable 5.1 and Claude Mythos 5.1 are preserved only for the model that produced them or a newer one: earlier models can’t read them, and the API drops one replayed to an earlier model. Claude Fable 5.1 accepts thinking blocks from Claude Opus 5, Claude Fable 5, Claude Mythos 5, and earlier Claude models. On Claude Fable 5.1, the API also
+Thinking blocks from Claude Fable 5.1 and Claude Mythos 5.1 are
+preserved across turns
+only for the model that produced them or a newer one. The API drops a block replayed to an earlier model. On Claude Fable 5.1, the API also
 checks that nothing before a block has changed
-: for new accounts created on or after August 31, 2026, replaying one after the
+. If
 system
-prompt,
+,
 tools
-, or an earlier message changed returns a 400 error. With the
+, or an earlier message changed, replaying the block returns a 400 error for accounts that are new on or after August 31, 2026. On Claude Models on Google Cloud (Google managed) and Amazon Bedrock, that
+goes by first use of any Claude model there
+. The
 thinking-binding-controls-2026-08-01
-beta header, dropped blocks are reported in an
+beta header reports dropped blocks in an
 input_transformations
-response field, and
-thinking.block_binding.prefix_mismatch_behavior
-chooses between rejecting and dropping blocks whose history changed. See
-Preserved thinking
-.
+response field. It also lets you
+set
+prefix_mismatch_behavior
+to reject or drop blocks that fail the check.
 Per-message effort changes are in beta on Claude Fable 5.1, Claude Mythos 5.1, and Claude Opus 5 on the Claude API. Add a
 role: "system"
 message with
@@ -3177,6 +3175,7 @@ prompt generator blog post
 Was this page helpful?
 
 
+December 1, 2026
 November 30, 2026
 November 23, 2026
 November 20, 2026

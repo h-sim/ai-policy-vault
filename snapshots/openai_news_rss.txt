@@ -1421,6 +1421,12 @@ id: https://openai.com/index/bringing-chatgpt-to-genaimil
 date: Mon, 09 Feb 2026 11:00:00 GMT
 body:
 #ITEM
+title: Bringing dots to more people in ChatGPT
+link: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+id: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+date: Wed, 02 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: Broad access through consistent standards
 link: https://openai.com/index/broad-access-through-consistent-standards
 id: https://openai.com/index/broad-access-through-consistent-standards
@@ -5997,6 +6003,12 @@ title: OpenAI available at FedRAMP Moderate
 link: https://openai.com/index/openai-available-at-fedramp-moderate
 id: https://openai.com/index/openai-available-at-fedramp-moderate
 date: Mon, 27 Apr 2026 14:00:00 GMT
+body:
+#ITEM
+title: OpenAI and AWS expand partnership at re:Invent
+link: https://openai.com/index/openai-aws-reinvent-2026
+id: https://openai.com/index/openai-aws-reinvent-2026
+date: Tue, 01 Dec 2026 16:30:00 GMT
 body:
 #ITEM
 title: OpenAI Baselines: ACKTR & A2C
