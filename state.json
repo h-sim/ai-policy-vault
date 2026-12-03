@@ -1,5 +1,64 @@
 [
   {
+    "id": "bc3530526d380240e6336eb71bf3a62b9dea5f67",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 3, 2026\n+We’ve launched the\n+Terraform provider\n+in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It a\n+Claude Models on Google Cloud (Anthropic managed)\n+and\n+Claude Platform on AWS\n+, you can manage\n+many of these resources\n+. On\n+Claude Managed Agents on Amazon Bedrock\n+, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address\n+anthropics/anthropic\n+.\n+December 3, 2026",
+    "snippet_full": "",
+    "diff": {
+      "added": 15,
+      "removed": 0,
+      "churn": 15
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Thu, 03 Dec 2026 23:07:39 GMT",
+    "run_at": "2026-12-03T23:07:17Z",
+    "run_id": "9db51b9af3624c50b848054359d5d2bf"
+  },
+  {
+    "id": "f4b35da3b66e0cbec61a7d65e6fc68cc48797427",
+    "impact": "High",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: How GoDaddy brings OpenAI Daybreak into everyday security work\n+link: https://openai.com/business/customer-stories/godaddy\n+id: https://openai.com/business/customer-stories/godaddy\n+date: Wed, 02 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Intuit and OpenAI build NightFalcon to secure complex workflows\n+link: https://openai.com/business/customer-stories/intuit\n+id: https://openai.com/business/customer-stories/intuit\n+date: Thu, 03 Dec 2026 14:00:00 GMT\n+title: How Leave a Nest’s CIO caught an outdated slide with his dot\n+link: https://openai.com/business/customer-stories/leave-a-nest",
+    "snippet_full": "+title: How GoDaddy brings OpenAI Daybreak into everyday security work\n+link: https://openai.com/business/customer-stories/godaddy\n+id: https://openai.com/business/customer-stories/godaddy\n+date: Wed, 02 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Intuit and OpenAI build NightFalcon to secure complex workflows\n+link: https://openai.com/business/customer-stories/intuit\n+id: https://openai.com/business/customer-stories/intuit\n+date: Thu, 03 Dec 2026 14:00:00 GMT\n+body:\n+#ITEM\n+title: How Leave a Nest’s CIO caught an outdated slide with his dot\n+link: https://openai.com/business/customer-stories/leave-a-nest\n+id: https://openai.com/business/customer-stories/leave-a-nest\n+date: Wed, 02 Dec 2026 20:00:00 GMT\n+body:\n+#ITEM\n+title: Momentic builds software tests that adapt as products change\n+link: https://openai.com/business/customer-stories/momentic\n+id: https://openai.com/business/customer-stories/momentic\n+date: Wed, 02 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Pillsbury is rethinking access to its collective legal knowledge\n+link: https://openai.com/business/customer-stories/pillsbury\n+id: https://openai.com/business/customer-stories/pillsbury\n+date: Thu, 03 Dec 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots\n+link: https://openai.com/index/expanding-our-salesforce-partnership\n+id: https://openai.com/index/expanding-our-salesforce-partnership\n+date: Wed, 02 Dec 2026 01:05:00 GMT\n+body:\n+#ITEM\n+title: How we measure alignment\n+link: https://openai.com/index/how-we-measure-alignment\n+id: https://openai.com/index/how-we-measure-alignment\n+date: Thu, 03 Dec 2026 12:00:00 GMT",
+    "diff": {
+      "added": 54,
+      "removed": 0,
+      "churn": 54
+    },
+    "score": 50,
+    "reasons": [
+      "News: policy/terms/pricing/security"
+    ],
+    "summary_ja": "",
+    "pubDate": "Thu, 03 Dec 2026 23:07:38 GMT",
+    "run_at": "2026-12-03T23:07:17Z",
+    "run_id": "9db51b9af3624c50b848054359d5d2bf"
+  },
+  {
+    "id": "baff1bf3aa94e248f0aa097c8cc24545d828ce63",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Health alerts\n+December, 2026\n+Dec 3\n+Feature\n+Released\n+Health alerts\n+which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms.",
+    "snippet_full": "",
+    "diff": {
+      "added": 7,
+      "removed": 0,
+      "churn": 7
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Thu, 03 Dec 2026 23:07:17 GMT",
+    "run_at": "2026-12-03T23:07:17Z",
+    "run_id": "9db51b9af3624c50b848054359d5d2bf"
+  },
+  {
     "id": "cee940d3c94aae806ede8121a023205c814c5a7c",
     "impact": "Breaking",
     "name": "Claude Platform Changelog",
@@ -928,64 +987,5 @@
     "pubDate": "Sun, 08 Nov 2026 03:44:41 GMT",
     "run_at": "2026-11-08T03:44:41Z",
     "run_id": "9c86ba3dc7954e0f9290e24133645fd0"
-  },
-  {
-    "id": "a69c22d37b4a9394297c56e9e302959d58002dc6",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "-You can now sign a member of your\n-Claude Enterprise\n-(claude.ai) organization out of Claude everywhere with the Admin API (see the\n+You can now sign a member of your Claude Enterprise (claude.ai) organization out of Claude everywhere with the Admin API. This capability is in beta. See the\n-).\n-POST /v1/organizations/users/{user_id}/sign_out\n-is in beta, and every request must include the\n-admin-user-sign-out-2026-10-08\n-beta header. It ends the member’s sign-in sessions and trusted devices on every browser and device, and their OAuth tokens for your organization. The member stays in the organization and can sign in \n+. The member stays in the organization and can sign in again. See\n-for the key scope that the request needs and for what it doesn’t end.\n+for the beta header and what the request doesn’t end.\n-, an incremental update to Claude Opus 4 with enhanced capabilities and performance improvements.\n-*\n-Learn more in\n+, an incremental update to Claude Opus 4 with enhanced capabilities and performance improvements. Opus 4.1 does not allow both\n+temperature\n+and\n+top_p\n+parameters to be specified. Use only one. Learn more in\n-*Opus 4.1 does not allow both\n-temperature\n-and\n-top_p\n-parameters to be specified. Use only one.\n-April 9th, 2025\n+April 9, 2025\n-March 31st, 2025\n+March 31, 2025\n-February 27th, 2025\n+February 27, 2025\n-February 24th, 2025\n+February 24, 2025\n-February 10th, 2025\n+February 10, 2025\n-January 31st, 2025\n+January 31, 2025\n-January 23rd, 2025\n+January 23, 2025\n-January 21st, 2025",
-    "snippet_full": "",
-    "diff": {
-      "added": 74,
-      "removed": 83,
-      "churn": 157
-    },
-    "score": 30,
-    "reasons": [
-      "Changelog: security/auth/policy"
-    ],
-    "summary_ja": "",
-    "pubDate": "Sat, 07 Nov 2026 03:59:07 GMT",
-    "run_at": "2026-11-07T03:59:05Z",
-    "run_id": "926c746fce7d471abe64437a27511309"
-  },
-  {
-    "id": "0292d9728825c055e81b17780d901d5140fecc47",
-    "impact": "Low",
-    "name": "OpenAI OpenAPI Spec (YAML)",
-    "url": "https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml",
-    "snippet": "-\t<title>Stainless - Best-in-class developer interfaces for your API</title>\n-    <meta name=\"description\" content=\"Stainless helps you deliver robust and idiomatic SDKs, documentation that keeps up with your API, and token-efficient MCP servers. \">\n+\t<title>Stainless has joined Anthropic</title>\n+    <meta name=\"description\" content=\"Stainless has joined Anthropic to continue our mission to make software better for everyone.\">\n-    <meta property=\"og:title\" content=\"Stainless - Best-in-class developer interfaces for your API\">\n-    <meta property=\"og:description\" content=\"Stainless helps you deliver robust and idiomatic SDKs, documentation that keeps up with your API, and token-efficient MCP servers. \">\n-    <meta property=\"og:image\" content=\"https://framerusercontent.com/assets/oph4zYTnca2Hxb19dSUa4UNv2c.jpg\">\n+    <meta property=\"og:title\" content=\"Stainless has joined Anthropic\">\n+    <meta property=\"og:description\" content=\"Stainless has joined Anthropic to continue our mission to make software better for everyone.\">\n+    <meta property=\"og:image\" content=\"https://www.stainless.com/_external/framerusercontent.com/images/N2kBZRVlIAERBEiMOVxcysqco7U.png\">\n-    <meta name=\"twitter:title\" content=\"Stainless - Best-in-class developer interfaces for your API\">\n-    <meta name=\"twitter:description\" content=\"Stainless helps you deliver robust and idiomatic SDKs, documentation that keeps up with your API, and token-efficient MCP servers. \">\n-    <meta name=\"twitter:image\" content=\"https://framerusercontent.com/assets/oph4zYTnca2Hxb19dSUa4UNv2c.jpg\">\n+    <meta name=\"twitter:title\" content=\"Stainless has joined Anthropic\">\n+    <meta name=\"twitter:description\" content=\"Stainless has joined Anthropic to continue our mission to make software better for everyone.\">\n+    <meta name=\"twitter:image\" content=\"https://www.stainless.com/_external/framerusercontent.com/images/N2kBZRVlIAERBEiMOVxcysqco7U.png\">\n-\t<link href=\"https://fonts.gstatic.com\" rel=\"preconnect\" crossorigin>\n-    <link href=\"https://fonts.gstatic.com\" rel=\"preconnect\" crossorigin>\n+\n+\n-\t<div id=\"main\"><!--$--><style data-framer-html-style>html body { background: var(--token-0ad14cf1-9929-4cbb-bf0a-8e9fdae8789b, rgb(255, 255, 255)); }</style><div data-framer-root class=\"framer-h1hrC\n+\t<div id=\"main\"><!--$--><style data-framer-html-style>html body { background: var(--token-0ad14cf1-9929-4cbb-bf0a-8e9fdae8789b, rgb(255, 255, 255)); }</style><div data-framer-root class=\"framer-h1hrC\n-      <h2 id=\"anthropic-announcement-title\">Stainless is joining Anthropic</h2>\n-      <p>Stainless is joining Anthropic to continue our mission to make software better for everyone.</p>\n+      <h2 id=\"anthropic-announcement-title\">Stainless has joined Anthropic</h2>\n+      <p>Stainless has joined Anthropic to continue our mission to make software better for everyone.</p>\n-</section></main><div class=\"framer-p8w1eu\" data-border=\"true\"><div class=\"framer-1neo9xl-container\"><div class=\"ssr-variant hidden-1o9m2y8 hidden-1nwc5dl\"><footer class=\"framer-PC9Fv framer-vH0VD fr\n+</section></main><div class=\"framer-p8w1eu\" data-border=\"true\"><div class=\"framer-1neo9xl-container\"><div class=\"ssr-variant hidden-1o9m2y8 hidden-1nwc5dl\"><footer class=\"framer-PC9Fv framer-vH0VD fr\n-<script src=\"static/code-widget.js\"></script>\n+",
-    "snippet_full": "",
-    "diff": {
-      "added": 15,
-      "removed": 15,
-      "churn": 30
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sat, 07 Nov 2026 03:59:06 GMT",
-    "run_at": "2026-11-07T03:59:05Z",
-    "run_id": "926c746fce7d471abe64437a27511309"
-  },
-  {
-    "id": "e97bcc9bd6118ddc6952c665f2377f3f9b6fa681",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Measuring how AI agents handle everyday wet-lab science\n+link: https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science\n+id: https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science\n+date: Fri, 06 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Partnering with Hacktron to find vulnerabilities in OpenAI’s systems\n+link: https://openai.com/index/partnering-with-hacktron\n+id: https://openai.com/index/partnering-with-hacktron\n+date: Fri, 06 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM",
-    "snippet_full": "",
-    "diff": {
-      "added": 12,
-      "removed": 0,
-      "churn": 12
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sat, 07 Nov 2026 03:59:06 GMT",
-    "run_at": "2026-11-07T03:59:05Z",
-    "run_id": "926c746fce7d471abe64437a27511309"
   }
 ]

@@ -54,6 +54,20 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+December 3, 2026
+We’ve launched the
+Terraform provider
+in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On
+Claude Models on Google Cloud (Anthropic managed)
+and
+Claude Platform on AWS
+, you can manage
+many of these resources
+. On
+Claude Managed Agents on Amazon Bedrock
+, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address
+anthropics/anthropic
+.
 December 1, 2026
 We’ve launched
 Claude Managed Agents
@@ -3175,6 +3189,7 @@ prompt generator blog post
 Was this page helpful?
 
 
+December 3, 2026
 December 1, 2026
 November 30, 2026
 November 23, 2026

@@ -227,6 +227,12 @@ id: https://openai.com/business/customer-stories/clay-plugins-openai
 date: Tue, 24 Nov 2026 00:00:00 GMT
 body:
 #ITEM
+title: How GoDaddy brings OpenAI Daybreak into everyday security work
+link: https://openai.com/business/customer-stories/godaddy
+id: https://openai.com/business/customer-stories/godaddy
+date: Wed, 02 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: Gondola doubles revenue as its team builds more with Codex
 link: https://openai.com/business/customer-stories/gondola
 id: https://openai.com/business/customer-stories/gondola
@@ -263,10 +269,34 @@ id: https://openai.com/business/customer-stories/intentful-dots
 date: Tue, 24 Nov 2026 00:00:00 GMT
 body:
 #ITEM
+title: Intuit and OpenAI build NightFalcon to secure complex workflows
+link: https://openai.com/business/customer-stories/intuit
+id: https://openai.com/business/customer-stories/intuit
+date: Thu, 03 Dec 2026 14:00:00 GMT
+body:
+#ITEM
+title: How Leave a Nest’s CIO caught an outdated slide with his dot
+link: https://openai.com/business/customer-stories/leave-a-nest
+id: https://openai.com/business/customer-stories/leave-a-nest
+date: Wed, 02 Dec 2026 20:00:00 GMT
+body:
+#ITEM
+title: Momentic builds software tests that adapt as products change
+link: https://openai.com/business/customer-stories/momentic
+id: https://openai.com/business/customer-stories/momentic
+date: Wed, 02 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: Netomi unlocks the agentic web for the enterprise
 link: https://openai.com/business/customer-stories/netomi-2026
 id: https://openai.com/business/customer-stories/netomi-2026
 date: Mon, 30 Nov 2026 08:00:00 GMT
+body:
+#ITEM
+title: Pillsbury is rethinking access to its collective legal knowledge
+link: https://openai.com/business/customer-stories/pillsbury
+id: https://openai.com/business/customer-stories/pillsbury
+date: Thu, 03 Dec 2026 08:00:00 GMT
 body:
 #ITEM
 title: How Revolut raises ambition without lowering the bar
@@ -3029,6 +3059,12 @@ id: https://openai.com/index/expanding-our-presence-in-brazil
 date: Thu, 27 Aug 2026 03:00:00 GMT
 body:
 #ITEM
+title: OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
+link: https://openai.com/index/expanding-our-salesforce-partnership
+id: https://openai.com/index/expanding-our-salesforce-partnership
+date: Wed, 02 Dec 2026 01:05:00 GMT
+body:
+#ITEM
 title: Expanding Stargate to Michigan
 link: https://openai.com/index/expanding-stargate-to-michigan
 id: https://openai.com/index/expanding-stargate-to-michigan
@@ -4043,6 +4079,12 @@ id: https://openai.com/index/how-we-detect-frontier-model-misalignment
 date: Thu, 29 Oct 2026 09:00:00 GMT
 body:
 #ITEM
+title: How we measure alignment
+link: https://openai.com/index/how-we-measure-alignment
+id: https://openai.com/index/how-we-measure-alignment
+date: Thu, 03 Dec 2026 12:00:00 GMT
+body:
+#ITEM
 title: How we monitor internal coding agents for misalignment
 link: https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment
 id: https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment
@@ -4989,6 +5031,12 @@ title: A joint statement from OpenAI and Microsoft
 link: https://openai.com/index/joint-statement-from-openai-and-microsoft
 id: https://openai.com/index/joint-statement-from-openai-and-microsoft
 date: Thu, 11 Sep 2025 14:00:00 GMT
+body:
+#ITEM
+title: Joint statement on transition to post-quantum cryptography
+link: https://openai.com/index/joint-statement-post-quantum-cryptography
+id: https://openai.com/index/joint-statement-post-quantum-cryptography
+date: Wed, 02 Dec 2026 08:00:00 GMT
 body:
 #ITEM
 title: Jukebox
@@ -7959,6 +8007,12 @@ title: The Defender’s Window
 link: https://openai.com/index/the-defenders-window
 id: https://openai.com/index/the-defenders-window
 date: Mon, 17 Aug 2026 05:30:00 GMT
+body:
+#ITEM
+title: The demand for frontier intelligence
+link: https://openai.com/index/the-demand-for-frontier-intelligence
+id: https://openai.com/index/the-demand-for-frontier-intelligence
+date: Wed, 02 Dec 2026 20:00:00 GMT
 body:
 #ITEM
 title: The Den frees up 10-15 hours a week to grow with ChatGPT Work
