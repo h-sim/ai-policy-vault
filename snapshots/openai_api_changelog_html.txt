@@ -25,6 +25,8 @@ Audio & voice
 Build speech and realtime voice experiences
 Production
 Deploy and scale your API integrations
+Training
+Build practical skills with guided API training
 API reference
 Explore endpoints, parameters, and responses
 ChatGPT
@@ -65,6 +67,7 @@ Agents
 Tools
 Audio & voice
 Production
+Training
 API reference
 Search the API docs
 Search docs
@@ -93,6 +96,7 @@ Agents
 Tools
 Audio & voice
 Production
+Training
 API reference
 Docs
 Overview
@@ -342,6 +346,10 @@ Rate limits
 Spend limits
 Admin APIs
 Error codes
+Home
+Training
+Agents API
+GPT-Live
 Overview
 Plugins
 Sign in with ChatGPT
@@ -398,6 +406,7 @@ Quickstart
 Request a client ID
 Identity
 On your website
+In your iOS or Android app
 In your ChatGPT plugin
 Account security notification
 ChatGPT plan usage
