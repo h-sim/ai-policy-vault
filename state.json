@@ -1,5 +1,64 @@
 [
   {
+    "id": "1607af8b907a78758e8ff7c225139d34a0bf4b8e",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 4, 2026\n+File checks\n+for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.\n+December 4, 2026",
+    "snippet_full": "",
+    "diff": {
+      "added": 4,
+      "removed": 0,
+      "churn": 4
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Sat, 05 Dec 2026 05:31:25 GMT",
+    "run_at": "2026-12-05T05:31:24Z",
+    "run_id": "05c6985ca0a24e3ab0a540ed14f7ff44"
+  },
+  {
+    "id": "a4962cbb6663e450670dd337f46d54f760a0cb1a",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: Sierra completes 3 months of work in 2 days with Codex\n+link: https://openai.com/business/customer-stories/sierra-internal-ai-codex\n+id: https://openai.com/business/customer-stories/sierra-internal-ai-codex\n+date: Fri, 04 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Expanding AI access for California’s public servants\n+link: https://openai.com/index/expanding-ai-access-california-government\n+id: https://openai.com/index/expanding-ai-access-california-government\n+date: Fri, 04 Dec 2026 16:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 12,
+      "removed": 0,
+      "churn": 12
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Sat, 05 Dec 2026 05:31:24 GMT",
+    "run_at": "2026-12-05T05:31:24Z",
+    "run_id": "05c6985ca0a24e3ab0a540ed14f7ff44"
+  },
+  {
+    "id": "0da0fd7185d59b211b14f6f1a12299b10ac3f69e",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+API playground\n+Try the APIs and explore the code behind each example\n+Memory and history\n+Upload creative assets\n+Insights queries\n+Introduction\n-Ad Account\n-Audit Logs\n-Campaigns\n-Ad Groups\n-Ads\n-Insights\n-Files\n-Conversion Setup\n+API playground",
+    "snippet_full": "",
+    "diff": {
+      "added": 7,
+      "removed": 8,
+      "churn": 15
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Sat, 05 Dec 2026 05:31:24 GMT",
+    "run_at": "2026-12-05T05:31:24Z",
+    "run_id": "05c6985ca0a24e3ab0a540ed14f7ff44"
+  },
+  {
     "id": "0efe0201dbccb1c3f6b9d6f486fc9c7200ecc4c0",
     "impact": "Medium",
     "name": "OpenAI API Changelog (HTML)",
@@ -928,64 +987,5 @@
     "pubDate": "Wed, 11 Nov 2026 04:01:11 GMT",
     "run_at": "2026-11-11T04:01:11Z",
     "run_id": "9f5d269f90e34c0ebeaf8e5830fedef9"
-  },
-  {
-    "id": "712fb8ced0b1dfd6a4c4b1c8f9f9d206c7fedc21",
-    "impact": "Breaking",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+November 9, 2026\n+\n+We’ve launched\n+Claude Fable 5.2\n+(\n+claude-fable-5-2\n+), built for demanding reasoning and long-horizon agentic work.\n+Claude Mythos 5.2\n+(\n+claude-mythos-5-2\n+) offers the same capabilities only to organizations verified through Anthropic’s verification programs, such as the\n+Cyber Verification Program\n+. Both models have a\n+1M token context window\n+, 128k max output tokens, and always-on\n+adaptive thinking\n+. They cost $8 USD per MTok of input and $40 USD per MTok of output (Claude Fable 5.1 and Claude Mythos 5.1 cost $10 USD per MTok of input and $50 USD per MTok of output). Claude Fable 5.2 is availab\n+Claude Platform on AWS\n+, and\n+Claude Models on Google Cloud (Anthropic managed)\n+.\n+It’s also available on\n+Claude in Amazon Bedrock\n+.\n+It’s also available on\n+Claude Models on Google Cloud (Google managed)\n+.\n+It’s also available on\n+Claude in Microsoft Foundry\n+.\n+See\n+What’s new in Claude Fable 5.2\n+for API changes and migration guidance. For model-specific prompting patterns, see\n+Prompting Claude Fable 5.2\n+.\n+Claude Fable 5.2 and Claude Mythos 5.2 enforce the\n+prefix check\n+for every account, whatever its age. Claude Fable 5.1 returns the error by default on accounts created on or after August 31, 2026 (see\n+When\n+prefix_mismatch_behavior",
-    "snippet_full": "",
-    "diff": {
-      "added": 82,
-      "removed": 0,
-      "churn": 82
-    },
-    "score": 80,
-    "reasons": [
-      "Changelog: breaking/deprecate/removed"
-    ],
-    "summary_ja": "",
-    "pubDate": "Tue, 10 Nov 2026 05:30:47 GMT",
-    "run_at": "2026-11-10T05:30:27Z",
-    "run_id": "53e0c6e371df42a4900c0c5bb1465d2f"
-  },
-  {
-    "id": "bee7972d025794ac71b3b173dee07ec2da234311",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: ChatGPT Enterprise now available in AWS Marketplace\n+link: https://openai.com/index/chatgpt-enterprise-aws-marketplace\n+id: https://openai.com/index/chatgpt-enterprise-aws-marketplace\n+date: Mon, 09 Nov 2026 19:00:00 GMT\n+body:\n+#ITEM\n+title: CodeRabbit scales agentic software development and ships 20x more\n+link: https://openai.com/index/coderabbit-codex-daybreak\n+id: https://openai.com/index/coderabbit-codex-daybreak\n+date: Mon, 09 Nov 2026 08:00:00 GMT\n+title: Control Room: A central system to track and stop model workloads across our research infrastructure\n+link: https://openai.com/index/control-room",
-    "snippet_full": "+title: ChatGPT Enterprise now available in AWS Marketplace\n+link: https://openai.com/index/chatgpt-enterprise-aws-marketplace\n+id: https://openai.com/index/chatgpt-enterprise-aws-marketplace\n+date: Mon, 09 Nov 2026 19:00:00 GMT\n+body:\n+#ITEM\n+title: CodeRabbit scales agentic software development and ships 20x more\n+link: https://openai.com/index/coderabbit-codex-daybreak\n+id: https://openai.com/index/coderabbit-codex-daybreak\n+date: Mon, 09 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Control Room: A central system to track and stop model workloads across our research infrastructure\n+link: https://openai.com/index/control-room\n+id: https://openai.com/index/control-room\n+date: Mon, 09 Nov 2026 13:00:00 GMT\n+body:\n+#ITEM\n+title: Kuken Industries searches 70 years of drawings in minutes\n+link: https://openai.com/index/kuken\n+id: https://openai.com/index/kuken\n+date: Mon, 09 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM",
-    "diff": {
-      "added": 24,
-      "removed": 0,
-      "churn": 24
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Tue, 10 Nov 2026 05:30:27 GMT",
-    "run_at": "2026-11-10T05:30:27Z",
-    "run_id": "53e0c6e371df42a4900c0c5bb1465d2f"
-  },
-  {
-    "id": "fbe5a362bd8155f430b7c5561b4218f15aa4b20f",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-Preserved reasoning\n+Keep the prefix unchanged\n+Build a retro handheld game with Codex and ModRetro Chromatic\n-Architectural visualization with Astra",
-    "snippet_full": "",
-    "diff": {
-      "added": 2,
-      "removed": 2,
-      "churn": 4
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Tue, 10 Nov 2026 05:30:27 GMT",
-    "run_at": "2026-11-10T05:30:27Z",
-    "run_id": "53e0c6e371df42a4900c0c5bb1465d2f"
   }
 ]

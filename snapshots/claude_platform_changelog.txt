@@ -54,6 +54,9 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+December 4, 2026
+File checks
+for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.
 December 3, 2026
 We’ve launched the
 Terraform provider
@@ -3189,6 +3192,7 @@ prompt generator blog post
 Was this page helpful?
 
 
+December 4, 2026
 December 3, 2026
 December 1, 2026
 November 30, 2026

@@ -317,6 +317,12 @@ id: https://openai.com/business/customer-stories/shield
 date: Fri, 13 Nov 2026 08:00:00 GMT
 body:
 #ITEM
+title: Sierra completes 3 months of work in 2 days with Codex
+link: https://openai.com/business/customer-stories/sierra-internal-ai-codex
+id: https://openai.com/business/customer-stories/sierra-internal-ai-codex
+date: Fri, 04 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: Smart Biz iT builds a cyber coach for small businesses with dots
 link: https://openai.com/business/customer-stories/smart-biz-it-dots
 id: https://openai.com/business/customer-stories/smart-biz-it-dots
@@ -3003,6 +3009,12 @@ title: A milestone in expanding access to AI
 link: https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads
 id: https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads
 date: Mon, 31 Aug 2026 04:00:00 GMT
+body:
+#ITEM
+title: Expanding AI access for California’s public servants
+link: https://openai.com/index/expanding-ai-access-california-government
+id: https://openai.com/index/expanding-ai-access-california-government
+date: Fri, 04 Dec 2026 16:00:00 GMT
 body:
 #ITEM
 title: Expanding AI access and cyber defense for federal, state, local, and tribal governments
