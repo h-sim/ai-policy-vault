@@ -5051,6 +5051,12 @@ id: https://openai.com/index/joint-statement-post-quantum-cryptography
 date: Wed, 02 Dec 2026 08:00:00 GMT
 body:
 #ITEM
+title: Joint statement from OpenAI and Anthropic on recent advances in cryptography
+link: https://openai.com/index/joint-statement-recent-advances-cryptography
+id: https://openai.com/index/joint-statement-recent-advances-cryptography
+date: Sat, 05 Dec 2026 09:00:00 GMT
+body:
+#ITEM
 title: Jukebox
 link: https://openai.com/index/jukebox
 id: https://openai.com/index/jukebox

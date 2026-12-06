@@ -1,5 +1,43 @@
 [
   {
+    "id": "6c7e895688f9445f7882d4539b4d4542654518fc",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: Joint statement from OpenAI and Anthropic on recent advances in cryptography\n+link: https://openai.com/index/joint-statement-recent-advances-cryptography\n+id: https://openai.com/index/joint-statement-recent-advances-cryptography\n+date: Sat, 05 Dec 2026 09:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 6,
+      "removed": 0,
+      "churn": 6
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Sun, 06 Dec 2026 05:10:53 GMT",
+    "run_at": "2026-12-06T05:10:53Z",
+    "run_id": "f306f0bb739a4b16811946d168ba46ae"
+  },
+  {
+    "id": "96f181908cf4b412c8b7c7b590ee7e0699ea4f56",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Dec 4\n+Feature\n+v1/organization\n+v1/organization/service_tier_settings\n+v1/organization/api_key_settings\n+Use an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optional service tiers projects can use, and control creation of u\n+Manage these settings through the\n+Admin API\n+, the\n+OpenAI CLI\n+, supported\n+OpenAI SDKs\n+, or the\n+OpenAI Terraform provider\n+.",
+    "snippet_full": "",
+    "diff": {
+      "added": 15,
+      "removed": 0,
+      "churn": 15
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Sun, 06 Dec 2026 05:10:53 GMT",
+    "run_at": "2026-12-06T05:10:53Z",
+    "run_id": "f306f0bb739a4b16811946d168ba46ae"
+  },
+  {
     "id": "1607af8b907a78758e8ff7c225139d34a0bf4b8e",
     "impact": "Medium",
     "name": "Claude Platform Changelog",
@@ -947,44 +985,6 @@
     ],
     "summary_ja": "",
     "pubDate": "Wed, 11 Nov 2026 04:01:12 GMT",
-    "run_at": "2026-11-11T04:01:11Z",
-    "run_id": "9f5d269f90e34c0ebeaf8e5830fedef9"
-  },
-  {
-    "id": "fa1d5ad2b6f8283872b11666353bc8c84de66b76",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "-title: Enabling a data-driven workforce\n-link: https://openai.com/business/enabling-a-data-driven-workforce-webinar\n-id: https://openai.com/business/enabling-a-data-driven-workforce-webinar\n-date: Thu, 08 Aug 2024 00:00:00 GMT\n-body:\n-#ITEM\n-title: Fine-tuning GPT-4o webinar\n-link: https://openai.com/business/fine-tuning-gpt-4o-webinar\n-id: https://openai.com/business/fine-tuning-gpt-4o-webinar\n-date: Mon, 26 Aug 2024 00:00:00 GMT\n+title: Using GPT-4 to deliver a new customer service standard\n+link: https://openai.com/business/customer-stories/ada",
-    "snippet_full": "-title: Enabling a data-driven workforce\n-link: https://openai.com/business/enabling-a-data-driven-workforce-webinar\n-id: https://openai.com/business/enabling-a-data-driven-workforce-webinar\n-date: Thu, 08 Aug 2024 00:00:00 GMT\n-body:\n-#ITEM\n-title: Fine-tuning GPT-4o webinar\n-link: https://openai.com/business/fine-tuning-gpt-4o-webinar\n-id: https://openai.com/business/fine-tuning-gpt-4o-webinar\n-date: Mon, 26 Aug 2024 00:00:00 GMT\n+title: Using GPT-4 to deliver a new customer service standard\n+link: https://openai.com/business/customer-stories/ada\n+id: https://openai.com/business/customer-stories/ada\n+date: Thu, 05 Sep 2024 08:00:00 GMT\n+body:\n+#ITEM\n+title: Blue J’s approach for scaling fast in complex, regulated domains\n+link: https://openai.com/business/customer-stories/blue-j\n+id: https://openai.com/business/customer-stories/blue-j\n+date: Thu, 21 Aug 2025 10:00:00 GMT\n-title: How OpenAI Uses Codex to Accelerate Engineering\n-link: https://openai.com/business/guides-and-resources/how-openai-uses-codex\n-id: https://openai.com/business/guides-and-resources/how-openai-uses-codex\n-date: Wed, 14 Jan 2026 21:27:09 GMT\n-body:\n-#ITEM\n+title: Enabling a data-driven workforce\n+link: https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar\n+id: https://openai.com/business/learn/enabling-a-data-driven-workforce-webinar\n+date: Thu, 08 Aug 2024 00:00:00 GMT\n+body:\n+#ITEM\n+title: Fine-tuning GPT-4o webinar\n+link: https://openai.com/business/learn/fine-tuning-gpt-4o-webinar\n+id: https://openai.com/business/learn/fine-tuning-gpt-4o-webinar\n+date: Mon, 26 Aug 2024 00:00:00 GMT\n+body:\n+#ITEM\n+title: How OpenAI Uses Codex to Accelerate Engineering\n+link: https://openai.com/business/learn/how-openai-uses-codex",
-    "diff": {
-      "added": 70,
-      "removed": 40,
-      "churn": 110
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Wed, 11 Nov 2026 04:01:11 GMT",
-    "run_at": "2026-11-11T04:01:11Z",
-    "run_id": "9f5d269f90e34c0ebeaf8e5830fedef9"
-  },
-  {
-    "id": "86831fbf4fad34a40fbc357d743b2ca51bdbf977",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-Build a retro handheld game with Codex and ModRetro Chromatic\n+Pushing voice agents further: inside four GPT-Live builds\n+Building a retro handheld game with Codex and ModRetro Chromatic\n-Rethinking skills and prompts for GPT-6 Astra\n-for image generation and editing, with adjustable complexity, SVG generation, and animated GIF generation. Added markup-guided editing for supported GPT Image 2.5 and 2.6 models.\n+for image generation and editing, with adjustable complexity, SVG generation, and animated GIF generation. Added markup-guided editing for supported GPT-Image-2.5 and GPT-Image-2.6 models.\n-GPT-Live 1\n+GPT-Live-1",
-    "snippet_full": "",
-    "diff": {
-      "added": 4,
-      "removed": 4,
-      "churn": 8
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Wed, 11 Nov 2026 04:01:11 GMT",
     "run_at": "2026-11-11T04:01:11Z",
     "run_id": "9f5d269f90e34c0ebeaf8e5830fedef9"
   }
