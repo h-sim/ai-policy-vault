@@ -1,5 +1,26 @@
 [
   {
+    "id": "dabda34e91ac52e9242b0afff8158d401a96a885",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Dec 6\n+Update\n+Released\n+OpenAI Java SDK 5.0\n+with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.\n+Dec 2\n+Update\n+Released\n+OpenAI Go SDK 4.0\n+with support for base64-encoded embeddings, improved request serialization, stronger authentication and webhook verification, and removal of retired APIs.\n+Nov 21\n+Update\n+Released\n+OpenAI Ruby SDK 1.0\n+with stronger compatibility guarantees, improved Responses API types, support for named graders, and removal of retired APIs.",
+    "snippet_full": "",
+    "diff": {
+      "added": 15,
+      "removed": 0,
+      "churn": 15
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Tue, 08 Dec 2026 09:17:08 GMT",
+    "run_at": "2026-12-08T09:17:08Z",
+    "run_id": "8d70df77dfc847c081149f52d7437cdf"
+  },
+  {
     "id": "6c7e895688f9445f7882d4539b4d4542654518fc",
     "impact": "Low",
     "name": "OpenAI News (RSS)",
@@ -966,26 +987,5 @@
     "pubDate": "Thu, 12 Nov 2026 05:13:20 GMT",
     "run_at": "2026-11-12T05:13:19Z",
     "run_id": "e6ab5dd0e60c431c9ced50715325ffc7"
-  },
-  {
-    "id": "0c88bab09f151f0cac66d763ee44e846b3231c13",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+The\n+Compliance API\n+now includes Security posture data, in beta for Claude Enterprise organizations. The\n+Activity Feed\n+records changes to attestations on the\n+Security posture\n+page in claude.ai\n+Organization settings\n+.\n+The\n+GET /v1/compliance/organizations/{organization_id}/security_posture\n+endpoint returns an organization’s current Security posture results.\n+See\n+Security posture in the Compliance API\n+.",
-    "snippet_full": "",
-    "diff": {
-      "added": 15,
-      "removed": 0,
-      "churn": 15
-    },
-    "score": 30,
-    "reasons": [
-      "Changelog: security/auth/policy"
-    ],
-    "summary_ja": "",
-    "pubDate": "Wed, 11 Nov 2026 04:01:12 GMT",
-    "run_at": "2026-11-11T04:01:11Z",
-    "run_id": "9f5d269f90e34c0ebeaf8e5830fedef9"
   }
 ]
