@@ -54,6 +54,27 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+December 8, 2026
+Centralized Management
+is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See
+Keys under Centralized Management
+.
+Compliance API keys restricted to one organization can read more of the
+Activity Feed
+. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than
+limit
+activities, so keep paging until
+has_more
+is
+false
+. See
+Activities copied to each organization
+.
+We’ve launched
+workload authorization grants
+in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them,
+request access
+.
 December 4, 2026
 File checks
 for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.
@@ -947,6 +968,21 @@ Prompting Claude Sonnet 5.5
 .
 Thinking blocks that Claude Sonnet 5.5 produces work only in the account that produced them, or in an account linked to it. When another account sends one of these blocks, the API drops the block before the model sees it, and the request succeeds. Blocks from earlier models aren’t affected. See
 Thinking blocks stay with the account that produced them
+.
+The
+Compliance API
+Activity Feed now records a
+system_actor
+on memory activities from Anthropic’s bulk migration off the
+legacy memory experience
+. The actor’s
+service
+is
+memory-migration
+. These memory activities used to have a
+user_actor
+for the user who owns the memory. The change did not relabel activities that were already recorded. See
+Understand the Activity object
 .
 September 24, 2026
 We’re resuming billing for refusals that arrive before any output when
@@ -3192,6 +3228,7 @@ prompt generator blog post
 Was this page helpful?
 
 
+December 8, 2026
 December 4, 2026
 December 3, 2026
 December 1, 2026

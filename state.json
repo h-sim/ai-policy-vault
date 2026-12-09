@@ -1,5 +1,66 @@
 [
   {
+    "id": "5a8bca15c519e886525eeff446cdfaaf9351b234",
+    "impact": "Breaking",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 8, 2026\n+Centralized Management\n+is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New \n+Keys under Centralized Management\n+.\n+Compliance API keys restricted to one organization can read more of the\n+Activity Feed\n+. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same acti\n+limit\n+activities, so keep paging until\n+has_more\n+is\n+false\n+. See\n+Activities copied to each organization\n+.\n+We’ve launched\n+workload authorization grants\n+in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them,\n+request access\n+.\n+.\n+The\n+Compliance API\n+Activity Feed now records a\n+system_actor\n+on memory activities from Anthropic’s bulk migration off the\n+legacy memory experience\n+. The actor’s\n+service\n+is\n+memory-migration\n+. These memory activities used to have a\n+user_actor\n+for the user who owns the memory. The change did not relabel activities that were already recorded. See\n+Understand the Activity object\n+December 8, 2026",
+    "snippet_full": "",
+    "diff": {
+      "added": 37,
+      "removed": 0,
+      "churn": 37
+    },
+    "score": 140,
+    "reasons": [
+      "Changelog: breaking/deprecate/removed",
+      "Changelog: security/auth/policy",
+      "Changelog: pricing/quota"
+    ],
+    "summary_ja": "",
+    "pubDate": "Wed, 09 Dec 2026 08:55:20 GMT",
+    "run_at": "2026-12-09T08:54:57Z",
+    "run_id": "28265953a9cc4d01971ddba6bd9dfb91"
+  },
+  {
+    "id": "a2c57b1b3ddebb02cb01426b441a9e45628ee836",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: Perplexity builds and secures AI search with Codex and Daybreak\n+link: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex\n+id: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex\n+date: Tue, 08 Dec 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Millennium expands access to OpenAI models and expertise\n+link: https://openai.com/index/millennium-expands-openai-access\n+id: https://openai.com/index/millennium-expands-openai-access\n+date: Tue, 08 Dec 2026 05:00:00 GMT\n+body:\n+#ITEM\n+title: Scaling a coordinated response to critical vulnerabilities\n+link: https://openai.com/index/vulnerability-response-with-ai\n+id: https://openai.com/index/vulnerability-response-with-ai\n+date: Tue, 08 Dec 2026 18:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 18,
+      "removed": 0,
+      "churn": 18
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Wed, 09 Dec 2026 08:54:57 GMT",
+    "run_at": "2026-12-09T08:54:57Z",
+    "run_id": "28265953a9cc4d01971ddba6bd9dfb91"
+  },
+  {
+    "id": "76f5eb2ac3a0c79a47c3583de98bf1e77c421985",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Overview",
+    "snippet_full": "",
+    "diff": {
+      "added": 1,
+      "removed": 0,
+      "churn": 1
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Wed, 09 Dec 2026 08:54:57 GMT",
+    "run_at": "2026-12-09T08:54:57Z",
+    "run_id": "28265953a9cc4d01971ddba6bd9dfb91"
+  },
+  {
     "id": "dabda34e91ac52e9242b0afff8158d401a96a885",
     "impact": "Medium",
     "name": "OpenAI API Changelog (HTML)",
@@ -926,66 +987,5 @@
     "pubDate": "Fri, 13 Nov 2026 04:29:00 GMT",
     "run_at": "2026-11-13T04:29:00Z",
     "run_id": "359485b153554d4f86e321d67d77b3f0"
-  },
-  {
-    "id": "857a15ea986d1c00aca9a3be464e5cfe6854560e",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+Amazon Bedrock (\n+bedrock-runtime\n+)\n+,\n+,\n+Claude Models on Google Cloud (Anthropic managed)\n+,\n+Claude Models on Google Cloud (Google managed)\n-Claude Models on Google Cloud (Anthropic managed)\n-.\n-It’s also available on\n-Claude in Amazon Bedrock\n-.\n-It’s also available on\n-Claude Models on Google Cloud (Google managed)\n-.\n-It’s also available on\n-.\n-See\n+. See\n-On the Claude API\n-and Claude Models on Google Cloud (Google managed)\n-, a conversation that moves onto Claude Fable 5.2 or Claude Mythos 5.2 keeps the reasoning from other models, including Claude Opus 5.5, Claude Sonnet 5.5, and Claude Haiku 5.5. When the conversation\n+Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed). So on those platforms, a conversation that moves onto e\n+No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a mo\n-tool returns a 400 error\n-on every platform except Amazon Bedrock, where the earlier tool still works\n-. See\n+tool returns a 400 error on every platform except Amazon Bedrock, where the earlier tool still works. See\n+.\n+Dreams\n+(research preview) now supports Claude Fable 5.2. See\n+Supported models\n-), the successor to Claude Fable 5 for long-running agentic coding, knowledge work, and research, alongside\n+), the successor to Claude Fable 5 for long-running agentic coding, knowledge work, and research. For Project Glasswing participants, we’ve also launched\n-) for Project Glasswing participants. Both models support a\n+). Both models support a\n-, at $10 / $50 USD per MTok, the same as Claude Fable 5, with cache reads cut to $0.25 USD per MTok. Claude Fable 5.1 is available on the Claude API,\n+. They cost $10 / $50 USD per MTok, the same as Claude Fable 5, with cache reads cut to $0.25 USD per MTok. Claude Fable 5.1 is available on the Claude API,\n-,",
-    "snippet_full": "",
-    "diff": {
-      "added": 29,
-      "removed": 30,
-      "churn": 59
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Thu, 12 Nov 2026 05:13:41 GMT",
-    "run_at": "2026-11-12T05:13:19Z",
-    "run_id": "e6ab5dd0e60c431c9ced50715325ffc7"
-  },
-  {
-    "id": "52e201841a2ffa76ed6b319da93401e06357b49a",
-    "impact": "High",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+link: https://openai.com/index/cogent-security\n+id: https://openai.com/index/cogent-security\n+title: ChatGPT Plus for veterans and servicemembers\n+link: https://openai.com/index/chatgpt-plus-for-veterans\n+id: https://openai.com/index/chatgpt-plus-for-veterans\n+date: Wed, 11 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Cogent and OpenAI build cyber defense factories for enterprises\n+date: Tue, 10 Nov 2026 00:00:00 GMT\n+title: JioStar’s chief architect on AI discovery at 500M-user scale\n+link: https://openai.com/index/jiostar-vijay-seshadri",
-    "snippet_full": "+title: ChatGPT Plus for veterans and servicemembers\n+link: https://openai.com/index/chatgpt-plus-for-veterans\n+id: https://openai.com/index/chatgpt-plus-for-veterans\n+date: Wed, 11 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Cogent and OpenAI build cyber defense factories for enterprises\n+link: https://openai.com/index/cogent-security\n+id: https://openai.com/index/cogent-security\n+date: Tue, 10 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: JioStar’s chief architect on AI discovery at 500M-user scale\n+link: https://openai.com/index/jiostar-vijay-seshadri\n+id: https://openai.com/index/jiostar-vijay-seshadri\n+date: Wed, 11 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Singapore Airlines elevates travel & work with OpenAI technology\n+link: https://openai.com/index/singapore-airlines-travel-work\n+id: https://openai.com/index/singapore-airlines-travel-work\n+date: Tue, 10 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM",
-    "diff": {
-      "added": 24,
-      "removed": 0,
-      "churn": 24
-    },
-    "score": 50,
-    "reasons": [
-      "News: policy/terms/pricing/security"
-    ],
-    "summary_ja": "",
-    "pubDate": "Thu, 12 Nov 2026 05:13:40 GMT",
-    "run_at": "2026-11-12T05:13:19Z",
-    "run_id": "e6ab5dd0e60c431c9ced50715325ffc7"
-  },
-  {
-    "id": "41045b07ac46b01a23fcedab9d2d7ba5c6a51d92",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-Codex Security Cloud\n+Daybreak Defense Factory\n+Student Collective",
-    "snippet_full": "",
-    "diff": {
-      "added": 2,
-      "removed": 1,
-      "churn": 3
-    },
-    "score": 30,
-    "reasons": [
-      "Changelog: security/auth/policy"
-    ],
-    "summary_ja": "",
-    "pubDate": "Thu, 12 Nov 2026 05:13:20 GMT",
-    "run_at": "2026-11-12T05:13:19Z",
-    "run_id": "e6ab5dd0e60c431c9ced50715325ffc7"
   }
 ]
