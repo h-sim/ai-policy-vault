@@ -1,5 +1,65 @@
 [
   {
+    "id": "6fec0895fdbd95ee7dc7f0c064d81b4a0c624edd",
+    "impact": "High",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 9, 2026\n+We’ve added permission policies to custom tools in Claude Managed Agents. Use\n+auto\n+to have the server check each call or\n+always_ask\n+to approve each one yourself. In your application, run only the calls that are allowed. API responses now show\n+always_allow\n+on custom tools with no policy, so\n+update\n+ant\n+before your next\n+ant apply\n+. See\n+Custom tools\n+.\n+You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See\n+Manage the IP allowlist with the Admin API\n+for the credentials, the beta header, and the limits.\n+We’ve launched\n+async tools\n+on the Messages API. Your application can now answer a slow tool call right away with a\n+tool_result\n+block whose\n+status\n+is\n+\"running\"\n+. Claude keeps working, and you send the tool’s result when it’s ready. Declare the new wait tool in\n+tools\n+, and Claude calls it when it has nothing else to do or say until a result arrives. See\n+API support for async tools\n+for the platforms and models that support them. To check a model in code on the Claude API, read its\n+capabilities.async_tools.supported\n+value from the\n+Models API\n+Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.\n+. To get the types, update to the\n+latest version of the SDK\n+.\n+A Compliance Access Key with the\n+read:compliance_org_data",
+    "snippet_full": "",
+    "diff": {
+      "added": 87,
+      "removed": 0,
+      "churn": 87
+    },
+    "score": 60,
+    "reasons": [
+      "Changelog: security/auth/policy",
+      "Changelog: pricing/quota"
+    ],
+    "summary_ja": "",
+    "pubDate": "Thu, 10 Dec 2026 12:23:40 GMT",
+    "run_at": "2026-12-10T12:23:20Z",
+    "run_id": "6861ffd78a324a56ade78ab0dfc51948"
+  },
+  {
+    "id": "e1bf93e098697928fe3752108113f229a54226e2",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: How much water and electricity does AI use?\n+link: https://openai.com/index/how-much-water-and-electricity-does-ai-use\n+id: https://openai.com/index/how-much-water-and-electricity-does-ai-use\n+date: Wed, 09 Dec 2026 09:00:00 GMT\n+body:\n+#ITEM\n+title: How Mazda and OpenAI are rethinking automotive design with Astra\n+link: https://openai.com/index/mazda-openai-automotive-design-astra\n+id: https://openai.com/index/mazda-openai-automotive-design-astra\n+date: Wed, 09 Dec 2026 16:00:00 GMT\n+body:\n+#ITEM\n+title: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm\n+link: https://openai.com/index/violence-interventions-in-chatgpt\n+id: https://openai.com/index/violence-interventions-in-chatgpt\n+date: Wed, 09 Dec 2026 18:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 18,
+      "removed": 0,
+      "churn": 18
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Thu, 10 Dec 2026 12:23:21 GMT",
+    "run_at": "2026-12-10T12:23:20Z",
+    "run_id": "6861ffd78a324a56ade78ab0dfc51948"
+  },
+  {
+    "id": "90b78bcb351510143fcef3135314483ed8057349",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Dev box",
+    "snippet_full": "",
+    "diff": {
+      "added": 1,
+      "removed": 0,
+      "churn": 1
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Thu, 10 Dec 2026 12:23:20 GMT",
+    "run_at": "2026-12-10T12:23:20Z",
+    "run_id": "6861ffd78a324a56ade78ab0dfc51948"
+  },
+  {
     "id": "5a8bca15c519e886525eeff446cdfaaf9351b234",
     "impact": "Breaking",
     "name": "Claude Platform Changelog",
@@ -928,64 +988,5 @@
     "pubDate": "Sat, 14 Nov 2026 04:25:11 GMT",
     "run_at": "2026-11-14T04:25:10Z",
     "run_id": "b5e274345fd9405f8eeee72767fe166e"
-  },
-  {
-    "id": "6f2202cb62c8c17db76f9e0b42a08dc5fd0fc125",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+November 12, 2026\n+\n+We’ve launched\n+self-hosted Claude Managed Agents\n+. You run the whole Managed Agents service, not only\n+self-hosted sandboxes\n+, on your own infrastructure, and you store agents, sessions, and session history there. The server sends model requests to the provider that you choose, which is Anthropic by default. To request acc\n+November 12, 2026",
-    "snippet_full": "",
-    "diff": {
-      "added": 8,
-      "removed": 0,
-      "churn": 8
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Fri, 13 Nov 2026 04:29:18 GMT",
-    "run_at": "2026-11-13T04:29:00Z",
-    "run_id": "359485b153554d4f86e321d67d77b3f0"
-  },
-  {
-    "id": "8708a1cccfac66595ddef6d6dc02c35eb9019084",
-    "impact": "High",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Supporting research on AI and children’s safety\n+title: How Amplitude ships product improvements in 1–2 days with OpenAI\n+link: https://openai.com/business/customer-stories/amplitude\n+id: https://openai.com/business/customer-stories/amplitude\n+date: Thu, 12 Nov 2026 20:00:00 GMT\n+body:\n+#ITEM\n+title: Gondola doubles revenue as its team builds more with Codex\n+link: https://openai.com/business/customer-stories/gondola\n+id: https://openai.com/business/customer-stories/gondola\n+date: Thu, 12 Nov 2026 12:00:00 GMT\n+title: Holiday Extras is rethinking what it can build with Codex",
-    "snippet_full": "+title: How Amplitude ships product improvements in 1–2 days with OpenAI\n+link: https://openai.com/business/customer-stories/amplitude\n+id: https://openai.com/business/customer-stories/amplitude\n+date: Thu, 12 Nov 2026 20:00:00 GMT\n+body:\n+#ITEM\n+title: Gondola doubles revenue as its team builds more with Codex\n+link: https://openai.com/business/customer-stories/gondola\n+id: https://openai.com/business/customer-stories/gondola\n+date: Thu, 12 Nov 2026 12:00:00 GMT\n+body:\n+#ITEM\n+title: Holiday Extras is rethinking what it can build with Codex\n+link: https://openai.com/business/customer-stories/holidays-extras-codex\n+id: https://openai.com/business/customer-stories/holidays-extras-codex\n+date: Thu, 12 Nov 2026 09:30:00 GMT\n+body:\n+#ITEM\n+title: Supporting research on AI and children’s safety\n+link: https://openai.com/index/children-first-declaration\n+id: https://openai.com/index/children-first-declaration\n+date: Thu, 12 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM",
-    "diff": {
-      "added": 24,
-      "removed": 0,
-      "churn": 24
-    },
-    "score": 50,
-    "reasons": [
-      "News: policy/terms/pricing/security"
-    ],
-    "summary_ja": "",
-    "pubDate": "Fri, 13 Nov 2026 04:29:17 GMT",
-    "run_at": "2026-11-13T04:29:00Z",
-    "run_id": "359485b153554d4f86e321d67d77b3f0"
-  },
-  {
-    "id": "3a36507a4f8eaba2c8affa83b71d9b996ebc0b7f",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "+Findings and fixes\n+Import scanner findings\n+Notifications\n+Desktop browser policies\n+Securing persistent agents like OpenClaw at OpenAI\n-Bringing my LED display to life with GPT-Live-1 and Codex\n-GPT-6-Cyber\n+GPT-6 Cyber\n-GPT Image 2.5 Sunburst\n-and\n-GPT Image 2.5 Flare\n+GPT-Image-2.5 Sunburst\n+and\n+GPT-Image-2.5 Flare\n-GPT Transcribe\n+GPT-Transcribe\n-GPT Live Transcribe\n+GPT-Live-Transcribe\n-GPT-5 Pro\n+GPT-5 pro\n-GPT-4 Turbo Preview\n+GPT-4 Turbo preview",
-    "snippet_full": "",
-    "diff": {
-      "added": 13,
-      "removed": 9,
-      "churn": 22
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Fri, 13 Nov 2026 04:29:00 GMT",
-    "run_at": "2026-11-13T04:29:00Z",
-    "run_id": "359485b153554d4f86e321d67d77b3f0"
   }
 ]

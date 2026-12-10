@@ -4037,6 +4037,12 @@ id: https://openai.com/index/how-enterprises-put-ai-to-work
 date: Wed, 12 Aug 2026 06:00:00 GMT
 body:
 #ITEM
+title: How much water and electricity does AI use?
+link: https://openai.com/index/how-much-water-and-electricity-does-ai-use
+id: https://openai.com/index/how-much-water-and-electricity-does-ai-use
+date: Wed, 09 Dec 2026 09:00:00 GMT
+body:
+#ITEM
 title: How news organizations are using AI to advance their vital missions
 link: https://openai.com/index/how-news-organizations-are-using-ai
 id: https://openai.com/index/how-news-organizations-are-using-ai
@@ -5421,6 +5427,12 @@ title: Automating customer support agents
 link: https://openai.com/index/mavenagi
 id: https://openai.com/index/mavenagi
 date: Wed, 29 May 2024 09:00:00 GMT
+body:
+#ITEM
+title: How Mazda and OpenAI are rethinking automotive design with Astra
+link: https://openai.com/index/mazda-openai-automotive-design-astra
+id: https://openai.com/index/mazda-openai-automotive-design-astra
+date: Wed, 09 Dec 2026 16:00:00 GMT
 body:
 #ITEM
 title: Measuring Goodhart’s law
@@ -8481,6 +8493,12 @@ title: Vijaye Raji to become CTO of Applications with acquisition of Statsig
 link: https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig
 id: https://openai.com/index/vijaye-raji-to-become-cto-of-applications-with-acquisition-of-statsig
 date: Tue, 02 Sep 2025 11:00:00 GMT
+body:
+#ITEM
+title: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm
+link: https://openai.com/index/violence-interventions-in-chatgpt
+id: https://openai.com/index/violence-interventions-in-chatgpt
+date: Wed, 09 Dec 2026 18:00:00 GMT
 body:
 #ITEM
 title: How Virgin Atlantic ships faster with Codex
