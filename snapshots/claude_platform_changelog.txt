@@ -54,6 +54,17 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+December 10, 2026
+You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See
+Classify Claude Enterprise usage and cost with project tags
+.
+The API emits
+anthropic.messages.create
+spans for the requests in a
+Message Batch
+when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a
+traceparent
+header with the sampled flag off.
 December 9, 2026
 We’ve added permission policies to custom tools in Claude Managed Agents. Use
 auto
@@ -120,7 +131,7 @@ ANTHROPIC_API_KEY
 unset. See
 Admin API and CLI
 .
-Security posture is out of beta for Claude Enterprise organizations. See
+Security center is out of beta for Claude Enterprise organizations. See
 Security posture in the Compliance API
 .
 You can now
@@ -3314,6 +3325,7 @@ prompt generator blog post
 Was this page helpful?
 
 
+December 10, 2026
 December 9, 2026
 December 8, 2026
 December 4, 2026

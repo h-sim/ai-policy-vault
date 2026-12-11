@@ -1,5 +1,68 @@
 [
   {
+    "id": "026a6b76fc0b3b1b9a59d698c90646e4147c0b7d",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 10, 2026\n+You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on cl\n+Classify Claude Enterprise usage and cost with project tags\n+.\n+The API emits\n+anthropic.messages.create\n+spans for the requests in a\n+Message Batch\n+when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with \n+traceparent\n+header with the sampled flag off.\n-Security posture is out of beta for Claude Enterprise organizations. See\n+Security center is out of beta for Claude Enterprise organizations. See\n+December 10, 2026",
+    "snippet_full": "",
+    "diff": {
+      "added": 13,
+      "removed": 1,
+      "churn": 14
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Fri, 11 Dec 2026 13:04:03 GMT",
+    "run_at": "2026-12-11T13:03:40Z",
+    "run_id": "addf0a99c7d44b818d9e9f1021396758"
+  },
+  {
+    "id": "44f8d3395af29fcbfb8bd55f1261fb7a73af7022",
+    "impact": "High",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: Additional privacy information for Australian users\n+link: https://openai.com/policies/au-privacy-information\n+id: https://openai.com/policies/au-privacy-information\n+title: Honoring human rights defenders\n+link: https://openai.com/index/honoring-human-rights-defenders\n+id: https://openai.com/index/honoring-human-rights-defenders\n+date: Thu, 10 Dec 2026 14:00:00 GMT\n+body:\n+#ITEM\n+title: Investing in San Francisco\n+link: https://openai.com/index/investing-in-san-francisco-housing\n+id: https://openai.com/index/investing-in-san-francisco-housing",
+    "snippet_full": "+title: Honoring human rights defenders\n+link: https://openai.com/index/honoring-human-rights-defenders\n+id: https://openai.com/index/honoring-human-rights-defenders\n+date: Thu, 10 Dec 2026 14:00:00 GMT\n+body:\n+#ITEM\n+title: Investing in San Francisco\n+link: https://openai.com/index/investing-in-san-francisco-housing\n+id: https://openai.com/index/investing-in-san-francisco-housing\n+date: Thu, 10 Dec 2026 15:00:00 GMT\n+body:\n+#ITEM\n+title: Reconstructing molecular structures with AI\n+link: https://openai.com/index/reconstructing-molecular-structures-with-ai\n+id: https://openai.com/index/reconstructing-molecular-structures-with-ai\n+date: Thu, 10 Dec 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Additional privacy information for Australian users\n+link: https://openai.com/policies/au-privacy-information\n+id: https://openai.com/policies/au-privacy-information\n+date: Thu, 10 Dec 2026 12:00:00 GMT\n+body:\n+#ITEM",
+    "diff": {
+      "added": 24,
+      "removed": 0,
+      "churn": 24
+    },
+    "score": 50,
+    "reasons": [
+      "News: policy/terms/pricing/security"
+    ],
+    "summary_ja": "",
+    "pubDate": "Fri, 11 Dec 2026 13:04:02 GMT",
+    "run_at": "2026-12-11T13:03:40Z",
+    "run_id": "addf0a99c7d44b818d9e9f1021396758"
+  },
+  {
+    "id": "1c90873f755894de154d5ebbcc36cb674d73c784",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Decisions API\n+Security and Guardrails",
+    "snippet_full": "",
+    "diff": {
+      "added": 2,
+      "removed": 0,
+      "churn": 2
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Fri, 11 Dec 2026 13:03:40 GMT",
+    "run_at": "2026-12-11T13:03:40Z",
+    "run_id": "addf0a99c7d44b818d9e9f1021396758"
+  },
+  {
     "id": "6fec0895fdbd95ee7dc7f0c064d81b4a0c624edd",
     "impact": "High",
     "name": "Claude Platform Changelog",
@@ -931,62 +994,5 @@
     "pubDate": "Sun, 15 Nov 2026 04:09:46 GMT",
     "run_at": "2026-11-15T04:09:45Z",
     "run_id": "8c5605a85be1463f8bad7e722676a045"
-  },
-  {
-    "id": "318945a783c52a7cb9e85332e70c124c525e20f0",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-",
-    "snippet_full": "",
-    "diff": {
-      "added": 0,
-      "removed": 166,
-      "churn": 166
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sat, 14 Nov 2026 04:25:12 GMT",
-    "run_at": "2026-11-14T04:25:10Z",
-    "run_id": "b5e274345fd9405f8eeee72767fe166e"
-  },
-  {
-    "id": "454c21a8e3e68ecf822a736be7ee6f16a490b0be",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Shield helps technicians hand off legacy portal work with OpenAI\n+link: https://openai.com/business/customer-stories/shield\n+id: https://openai.com/business/customer-stories/shield\n+date: Fri, 13 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Introducing ChatGPT Wallet\n+link: https://openai.com/index/introducing-chatgpt-wallet\n+id: https://openai.com/index/introducing-chatgpt-wallet\n+date: Fri, 13 Nov 2026 15:00:00 GMT\n+body:\n+#ITEM",
-    "snippet_full": "",
-    "diff": {
-      "added": 12,
-      "removed": 0,
-      "churn": 12
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sat, 14 Nov 2026 04:25:11 GMT",
-    "run_at": "2026-11-14T04:25:10Z",
-    "run_id": "b5e274345fd9405f8eeee72767fe166e"
-  },
-  {
-    "id": "f591848008e75877191883554ba7c29ccb63c75e",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "+Agent Access\n+Allow verified ChatGPT browser visits to your website\n+Data residency\n+Agent Access\n-Guides\n-Get started\n-Best practices\n-File Upload\n-Overview\n-Products\n-API\n-Overview\n-Feeds\n-Products\n-Promotions\n+Partner Playbook Overview\n+Commerce Partner Playbook\n+Submit product feeds\n+Help ensure cloud browser access\n+Accept payments\n+Build a plugin\n+Integrate Sign in with ChatGPT\n+Claim your business\n+Product feeds · Reference\n+Product feed schema",
-    "snippet_full": "",
-    "diff": {
-      "added": 14,
-      "removed": 11,
-      "churn": 25
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sat, 14 Nov 2026 04:25:11 GMT",
-    "run_at": "2026-11-14T04:25:10Z",
-    "run_id": "b5e274345fd9405f8eeee72767fe166e"
   }
 ]

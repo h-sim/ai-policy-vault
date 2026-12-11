@@ -3983,6 +3983,12 @@ id: https://openai.com/index/holiday-extras
 date: Mon, 18 Mar 2024 07:00:00 GMT
 body:
 #ITEM
+title: Honoring human rights defenders
+link: https://openai.com/index/honoring-human-rights-defenders
+id: https://openai.com/index/honoring-human-rights-defenders
+date: Thu, 10 Dec 2026 14:00:00 GMT
+body:
+#ITEM
 title: Horizon 1000: Advancing AI for primary healthcare
 link: https://openai.com/index/horizon-1000
 id: https://openai.com/index/horizon-1000
@@ -4965,6 +4971,12 @@ title: Investing in Merge Labs
 link: https://openai.com/index/investing-in-merge-labs
 id: https://openai.com/index/investing-in-merge-labs
 date: Thu, 15 Jan 2026 07:00:00 GMT
+body:
+#ITEM
+title: Investing in San Francisco
+link: https://openai.com/index/investing-in-san-francisco-housing
+id: https://openai.com/index/investing-in-san-francisco-housing
+date: Thu, 10 Dec 2026 15:00:00 GMT
 body:
 #ITEM
 title: Invideo AI uses OpenAI models to create videos 10x faster
@@ -7055,6 +7067,12 @@ id: https://openai.com/index/reasoning-models-chain-of-thought-controllability
 date: Thu, 05 Mar 2026 10:00:00 GMT
 body:
 #ITEM
+title: Reconstructing molecular structures with AI
+link: https://openai.com/index/reconstructing-molecular-structures-with-ai
+id: https://openai.com/index/reconstructing-molecular-structures-with-ai
+date: Thu, 10 Dec 2026 08:00:00 GMT
+body:
+#ITEM
 title: OpenAI Red Teaming Network
 link: https://openai.com/index/red-teaming-network
 id: https://openai.com/index/red-teaming-network
@@ -8709,6 +8727,12 @@ title: OpenAI o1 Contributions
 link: https://openai.com/openai-o1-contributions
 id: https://openai.com/openai-o1-contributions
 date: Thu, 12 Sep 2024 10:00:00 GMT
+body:
+#ITEM
+title: Additional privacy information for Australian users
+link: https://openai.com/policies/au-privacy-information
+id: https://openai.com/policies/au-privacy-information
+date: Thu, 10 Dec 2026 12:00:00 GMT
 body:
 #ITEM
 title: How ChatGPT adoption broadened in early 2026
