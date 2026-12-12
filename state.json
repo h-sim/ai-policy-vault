@@ -1,5 +1,64 @@
 [
   {
+    "id": "e3c0133f3f761579896f20365d4ca129be65ee0a",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 11, 2026\n+The\n+Compliance API\n+can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep f\n+Delete a project or file in the new projects experience\n+.\n+December 11, 2026",
+    "snippet_full": "",
+    "diff": {
+      "added": 7,
+      "removed": 0,
+      "churn": 7
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Sat, 12 Dec 2026 13:13:00 GMT",
+    "run_at": "2026-12-12T13:12:38Z",
+    "run_id": "05ced1fee1cd4b9ab8f36a079a8e4ab8"
+  },
+  {
+    "id": "dd94241ab827f6ca89e6516bb3fe42dd1810e942",
+    "impact": "High",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs\n+link: https://openai.com/business/customer-stories/mozilla-firefox-security\n+id: https://openai.com/business/customer-stories/mozilla-firefox-security\n+date: Fri, 11 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Introducing GPT‑6.3 Astra\n+link: https://openai.com/index/introducing-gpt-6-3-astra\n+id: https://openai.com/index/introducing-gpt-6-3-astra\n+date: Fri, 11 Dec 2026 19:00:00 GMT\n+body:\n+#ITEM\n-title: The Silent Consensus\n+title: The silent consensus",
+    "snippet_full": "",
+    "diff": {
+      "added": 13,
+      "removed": 1,
+      "churn": 14
+    },
+    "score": 50,
+    "reasons": [
+      "News: policy/terms/pricing/security"
+    ],
+    "summary_ja": "",
+    "pubDate": "Sat, 12 Dec 2026 13:12:59 GMT",
+    "run_at": "2026-12-12T13:12:38Z",
+    "run_id": "05ced1fee1cd4b9ab8f36a079a8e4ab8"
+  },
+  {
+    "id": "92d23550ded76eec562b1e2c0e99f785c0477773",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "-Using GPT-6.2\n+Using GPT-6.3\n+Persistent reasoning\n+Audio understanding\n+Video understanding\n+Video understanding\n+Audio understanding\n+Evaluating and tuning GPT-Live conversations with Audio Understanding\n-Prompting GPT-Live for languages and regional accents\n-Using GPT-6.2\n+Using GPT-6.3\n+Persistent reasoning\n+Audio understanding\n+Video understanding\n+Dec 11\n+Feature\n+gpt-6.3-astra\n+v1/responses\n+v1/chat/completions\n+GPT-6.3 Astra\n+is available in the Responses API and Chat Completions for complex coding, visual design, and research. In the Responses API, you can\n+send audio directly\n+and ask about speech or other sounds without transcribing the recording first.\n+See how to\n+migrate from GPT-6.2 Astra\n+.\n+Dec 11\n+Feature\n+gpt-6.3-astra\n+v1/responses\n+Use the\n+video understanding tool\n+(\n+video_read\n+) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect. It can revisit a segment to sample more frames or listen to the audio.\n+Dec 11\n+Feature\n+gpt-6.3-astra\n+v1/responses\n+Persistent reasoning",
+    "snippet_full": "",
+    "diff": {
+      "added": 58,
+      "removed": 3,
+      "churn": 61
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Sat, 12 Dec 2026 13:12:39 GMT",
+    "run_at": "2026-12-12T13:12:38Z",
+    "run_id": "05ced1fee1cd4b9ab8f36a079a8e4ab8"
+  },
+  {
     "id": "026a6b76fc0b3b1b9a59d698c90646e4147c0b7d",
     "impact": "Medium",
     "name": "Claude Platform Changelog",
@@ -935,64 +994,5 @@
     "pubDate": "Tue, 17 Nov 2026 05:57:21 GMT",
     "run_at": "2026-11-17T05:57:20Z",
     "run_id": "a58093ee12a347bb83428c1b2cc916e3"
-  },
-  {
-    "id": "a699be529424866f07045348be646b65ab56ca7a",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Our new blog for science\n+link: https://openai.com/index/our-new-blog-for-science\n+id: https://openai.com/index/our-new-blog-for-science\n+date: Sun, 15 Nov 2026 22:00:00 GMT\n+body:\n+#ITEM\n+title: A step toward defining the Standard Model on a lattice\n+link: https://openai.com/index/step-toward-defining-the-standard-model\n+id: https://openai.com/index/step-toward-defining-the-standard-model\n+date: Sun, 15 Nov 2026 22:00:01 GMT\n+body:\n+#ITEM",
-    "snippet_full": "",
-    "diff": {
-      "added": 12,
-      "removed": 0,
-      "churn": 12
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Mon, 16 Nov 2026 04:08:55 GMT",
-    "run_at": "2026-11-16T04:08:54Z",
-    "run_id": "a588bb039c4c409393cffbdcb41d70fe"
-  },
-  {
-    "id": "67c5814dead47c61be541ed3daf29dca755e217e",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-Explore use cases\n-Collections\n+Home\n+All use cases\n-Explore use cases\n+Home\n+All use cases\n+Productivity & Collaboration\n+Business Operations\n+Data Science\n+Web development\n+Game development\n+Native development\n+Production systems\n+Security\n+Finance\n+Sales\n+Life Sciences\n+Education",
-    "snippet_full": "",
-    "diff": {
-      "added": 16,
-      "removed": 3,
-      "churn": 19
-    },
-    "score": 30,
-    "reasons": [
-      "Changelog: security/auth/policy"
-    ],
-    "summary_ja": "",
-    "pubDate": "Mon, 16 Nov 2026 04:08:54 GMT",
-    "run_at": "2026-11-16T04:08:54Z",
-    "run_id": "a588bb039c4c409393cffbdcb41d70fe"
-  },
-  {
-    "id": "8e164d80a046b818bbcaf95eb7bd423ab889b595",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "-Ask Docs\n-\n+\n+Console",
-    "snippet_full": "",
-    "diff": {
-      "added": 2,
-      "removed": 2,
-      "churn": 4
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sun, 15 Nov 2026 04:09:46 GMT",
-    "run_at": "2026-11-15T04:09:45Z",
-    "run_id": "8c5605a85be1463f8bad7e722676a045"
   }
 ]

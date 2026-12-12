@@ -105,7 +105,7 @@ Overview
 Home
 Get started
 Quickstart
-Using GPT-6.2
+Using GPT-6.3
 Key concepts
 API credits for ChatGPT subscribers
 Core concepts
@@ -116,9 +116,12 @@ Background mode
 Streaming
 WebSocket mode
 Mid-turn steering
+Persistent reasoning
 Multi-agent
 Webhooks
 File inputs
+Audio understanding
+Video understanding
 Compaction
 Counting tokens
 SDKs and CLI
@@ -251,6 +254,7 @@ Apply Patch
 Code interpreter
 Media
 Image generation
+Video understanding
 Overview
 GPT-Live
 Getting started
@@ -277,6 +281,7 @@ WebSockets
 Telephony and SIP
 Server-side controls
 Audio processing
+Audio understanding
 File transcription
 Live transcription
 Live translation
@@ -765,11 +770,11 @@ Docs
 Showcase
 All posts
 Recent
+Evaluating and tuning GPT-Live conversations with Audio Understanding
 Production monitoring with Codex
 Building security review into your SDLC with Codex Security
 How I stay in the flow with Ultrafast
 Time awareness and async input for personal agents
-Prompting GPT-Live for languages and regional accents
 Topics
 General
 API
@@ -829,7 +834,7 @@ Ask AI
 Home
 Get started
 Quickstart
-Using GPT-6.2
+Using GPT-6.3
 Key concepts
 API credits for ChatGPT subscribers
 Core concepts
@@ -840,9 +845,12 @@ Background mode
 Streaming
 WebSocket mode
 Mid-turn steering
+Persistent reasoning
 Multi-agent
 Webhooks
 File inputs
+Audio understanding
+Video understanding
 Compaction
 Counting tokens
 SDKs and CLI
@@ -873,6 +881,53 @@ Upcoming deprecations can be found on the
 deprecations page
 .
 December, 2026
+Dec 11
+Feature
+gpt-6.3-astra
+v1/responses
+v1/chat/completions
+GPT-6.3 Astra
+is available in the Responses API and Chat Completions for complex coding, visual design, and research. In the Responses API, you can
+send audio directly
+and ask about speech or other sounds without transcribing the recording first.
+See how to
+migrate from GPT-6.2 Astra
+.
+Dec 11
+Feature
+gpt-6.3-astra
+v1/responses
+Use the
+video understanding tool
+(
+video_read
+) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect. It can revisit a segment to sample more frames or listen to the audio.
+Dec 11
+Feature
+gpt-6.3-astra
+v1/responses
+Persistent reasoning
+is now in beta in the Responses API. Give GPT-6.3 Astra a goal and up to 24 hours per turn to use tools, check its work, and try another approach.
+Dec 11
+Feature
+gpt-6.3-astra-healthcare
+gpt-6.1-terra-healthcare
+gpt-6-luna-healthcare
+v1/responses
+Eligible customers can now use
+Healthcare model configurations
+for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API. When these models use
+web search
+, they search a dedicated index of medical sources.
+Dec 11
+Feature
+v1/organization/text_watermarking
+v1/organization/projects/{project_id}/text_watermarking
+If your organization has access to text watermarking, you can now use an Admin API key to read and update which models watermark their output. Projects inherit the
+organization default
+unless you
+set a project override
+.
 Dec 6
 Update
 Released
