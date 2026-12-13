@@ -914,7 +914,8 @@ gpt-6.3-astra-healthcare
 gpt-6.1-terra-healthcare
 gpt-6-luna-healthcare
 v1/responses
-Eligible customers can now use
+Eligible customers
+can now use
 Healthcare model configurations
 for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API. When these models use
 web search
