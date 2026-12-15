@@ -79,6 +79,7 @@ reasoning_effort
 realtime
 prompt caching
 Primary navigation
+Home
 API
 ChatGPT
 Docs
@@ -132,6 +133,7 @@ Amazon Bedrock
 Google Cloud
 Resources
 Changelog
+Tokenizer
 Deprecations
 Supported countries
 OpenAI Crawlers
@@ -482,8 +484,8 @@ Overview
 Home
 Get started
 Quickstart
-Use ChatGPT
-Get started with Work
+Get started with ChatGPT
+Use ChatGPT for work
 Meet dots
 Import from another agent
 Foundations
@@ -522,6 +524,7 @@ Codex Micro
 Capabilities
 Browser
 Computer use
+Skydive
 Voice
 Composer Predictions
 Plugins
@@ -693,7 +696,7 @@ Roll out a gateway
 ChatGPT EDU
 Education plans
 Higher education setup
-ChatGPT Work
+ChatGPT
 Overview
 Cloud security
 Local security
@@ -748,6 +751,19 @@ Sales
 Life Sciences
 Education
 Home
+Courses
+Walkthroughs
+Training by role
+Business users
+Builders
+Admins
+Training by product
+ChatGPT
+Codex
+Dots
+Sites
+API Platform
+Home
 Videos
 Showcase
 OpenAI Academy
@@ -770,11 +786,11 @@ Docs
 Showcase
 All posts
 Recent
+Building a photorealistic browser game with GPT-6.3 Astra
 Evaluating and tuning GPT-Live conversations with Audio Understanding
 Production monitoring with Codex
 Building security review into your SDLC with Codex Security
 How I stay in the flow with Ultrafast
-Time awareness and async input for personal agents
 Topics
 General
 API
@@ -861,6 +877,7 @@ Amazon Bedrock
 Google Cloud
 Resources
 Changelog
+Tokenizer
 Deprecations
 Supported countries
 OpenAI Crawlers

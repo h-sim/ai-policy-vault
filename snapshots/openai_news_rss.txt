@@ -17,19 +17,19 @@ id: https://openai.com/academy/chatgpt-sites
 date: Tue, 02 Jun 2026 10:00:00 GMT
 body:
 #ITEM
-title: Operations workflows with ChatGPT Work
+title: Operations workflows with ChatGPT
 link: https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex
 id: https://openai.com/academy/chatgpt-work/how-business-operations-teams-use-codex
 date: Fri, 15 May 2026 00:00:00 GMT
 body:
 #ITEM
-title: Data science workflows with ChatGPT Work
+title: Data science workflows with ChatGPT
 link: https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex
 id: https://openai.com/academy/chatgpt-work/how-data-science-teams-use-codex
 date: Tue, 14 Jul 2026 00:00:00 GMT
 body:
 #ITEM
-title: Sales workflows with ChatGPT Work
+title: Sales workflows with ChatGPT
 link: https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex
 id: https://openai.com/academy/chatgpt-work/how-sales-teams-use-codex
 date: Tue, 14 Jul 2026 00:00:00 GMT
@@ -77,7 +77,7 @@ id: https://openai.com/academy/how-finance-teams-use-codex
 date: Tue, 12 May 2026 15:00:00 GMT
 body:
 #ITEM
-title: Everyday work with ChatGPT Work
+title: Everyday work with ChatGPT
 link: https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks
 id: https://openai.com/academy/how-to-use-chatgpt-work-for-everyday-tasks
 date: Thu, 23 Apr 2026 10:00:00 GMT
@@ -227,6 +227,12 @@ id: https://openai.com/business/customer-stories/clay-plugins-openai
 date: Tue, 24 Nov 2026 00:00:00 GMT
 body:
 #ITEM
+title: At CodeRabbit, a designer turns ideas into software with Codex
+link: https://openai.com/business/customer-stories/coderabbit-design-production-codex
+id: https://openai.com/business/customer-stories/coderabbit-design-production-codex
+date: Mon, 14 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: How GoDaddy brings OpenAI Daybreak into everyday security work
 link: https://openai.com/business/customer-stories/godaddy
 id: https://openai.com/business/customer-stories/godaddy
@@ -281,6 +287,18 @@ id: https://openai.com/business/customer-stories/leave-a-nest
 date: Wed, 02 Dec 2026 20:00:00 GMT
 body:
 #ITEM
+title: How Meesho lets AI clear low-risk pull requests
+link: https://openai.com/business/customer-stories/meesho-code-review-codex
+id: https://openai.com/business/customer-stories/meesho-code-review-codex
+date: Tue, 15 Dec 2026 08:00:00 GMT
+body:
+#ITEM
+title: How teams across MIXI build software with Codex
+link: https://openai.com/business/customer-stories/mixi-codex
+id: https://openai.com/business/customer-stories/mixi-codex
+date: Mon, 14 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: Momentic builds software tests that adapt as products change
 link: https://openai.com/business/customer-stories/momentic
 id: https://openai.com/business/customer-stories/momentic
@@ -297,6 +315,12 @@ title: Netomi unlocks the agentic web for the enterprise
 link: https://openai.com/business/customer-stories/netomi-2026
 id: https://openai.com/business/customer-stories/netomi-2026
 date: Mon, 30 Nov 2026 08:00:00 GMT
+body:
+#ITEM
+title: Ollive AI keeps agents in check with the Decisions API and Codex
+link: https://openai.com/business/customer-stories/ollive-ai-decisions-api
+id: https://openai.com/business/customer-stories/ollive-ai-decisions-api
+date: Mon, 14 Dec 2026 00:00:00 GMT
 body:
 #ITEM
 title: Perplexity builds and secures AI search with Codex and Daybreak
@@ -2933,6 +2957,12 @@ id: https://openai.com/index/enhancing-news-in-chatgpt-with-the-atlantic
 date: Wed, 29 May 2024 07:30:00 GMT
 body:
 #ITEM
+title: AI use is accelerating. So is the gap between companies.
+link: https://openai.com/index/enterprise-ai-in-2027
+id: https://openai.com/index/enterprise-ai-in-2027
+date: Tue, 15 Dec 2026 06:00:00 GMT
+body:
+#ITEM
 title: From model to agent: Equipping the Responses API with a computer environment
 link: https://openai.com/index/equip-responses-api-computer-environment
 id: https://openai.com/index/equip-responses-api-computer-environment
@@ -5015,6 +5045,12 @@ id: https://openai.com/index/ironclad
 date: Wed, 11 Oct 2023 07:00:00 GMT
 body:
 #ITEM
+title: Is insurance the answer?
+link: https://openai.com/index/is-insurance-the-answer
+id: https://openai.com/index/is-insurance-the-answer
+date: Mon, 14 Dec 2026 18:00:00 GMT
+body:
+#ITEM
 title: How Itaú is building generative AI for its entire customer base
 link: https://openai.com/index/itau-generative-ai
 id: https://openai.com/index/itau-generative-ai
@@ -5471,6 +5507,12 @@ id: https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science
 date: Fri, 06 Nov 2026 00:00:00 GMT
 body:
 #ITEM
+title: Meet Skydive
+link: https://openai.com/index/meet-skydive
+id: https://openai.com/index/meet-skydive
+date: Mon, 14 Dec 2026 18:00:00 GMT
+body:
+#ITEM
 title: Memory and new controls for ChatGPT
 link: https://openai.com/index/memory-and-new-controls-for-chatgpt
 id: https://openai.com/index/memory-and-new-controls-for-chatgpt
@@ -5841,6 +5883,12 @@ title: OpenAI and NORAD team up to bring new magic to “NORAD Tracks Santa”
 link: https://openai.com/index/norad-holiday-collaboration
 id: https://openai.com/index/norad-holiday-collaboration
 date: Mon, 01 Dec 2025 06:00:00 GMT
+body:
+#ITEM
+title: OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+link: https://openai.com/index/norad-tracks-santa-2026
+id: https://openai.com/index/norad-tracks-santa-2026
+date: Mon, 14 Dec 2026 20:00:00 GMT
 body:
 #ITEM
 title: What Codex unlocks for Notion
@@ -6945,6 +6993,12 @@ title: How Preply combines AI and human tutors to personalize learning
 link: https://openai.com/index/preply
 id: https://openai.com/index/preply
 date: Fri, 12 Jun 2026 00:00:00 GMT
+body:
+#ITEM
+title: Preserving human understanding in the age of superintelligence
+link: https://openai.com/index/preserving-human-understanding
+id: https://openai.com/index/preserving-human-understanding
+date: Mon, 14 Dec 2026 12:00:00 GMT
 body:
 #ITEM
 title: Previewing GPT-5.6 Sol: a next-generation model

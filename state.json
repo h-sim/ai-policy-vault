@@ -1,5 +1,81 @@
 [
   {
+    "id": "fa6f63d7d6894459fa5dafe6cbd5ab28f406ff28",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 14, 2026\n+The\n+Plugins API\n+is out of beta and no longer requires the\n+ce-plugins-2026-09-01\n+beta header. A request without the header must include a valid\n+anthropic-version\n+header. Its response has\n+content_scan.reason\n+values with underscores in place of hyphens, such as\n+credential_exposure\n+for\n+credential-exposure\n+. SDK and\n+ant\n+CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new ver\n+You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See\n+Report usage and cost by project and project tag\n+.\n+December 14, 2026",
+    "snippet_full": "",
+    "diff": {
+      "added": 20,
+      "removed": 0,
+      "churn": 20
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Tue, 15 Dec 2026 17:51:44 GMT",
+    "run_at": "2026-12-15T17:51:43Z",
+    "run_id": "94f7c16298114fd39359c54a08b97dc8"
+  },
+  {
+    "id": "5c68f6c3863b80b002bcff71ab7637a07932de14",
+    "impact": "Low",
+    "name": "OpenAI OpenAPI Spec (YAML)",
+    "url": "https://app.stainless.com/api/spec/documented/openai/openapi.documented.yml",
+    "snippet": "-<!DOCTYPE html><html lang=\"en\" class=\"tEBbKW_variable uImRTq_variable SNqwhG_variable LUYO-a_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"\n+<!DOCTYPE html><html lang=\"en\" class=\"tEBbKW_variable uImRTq_variable SNqwhG_variable LUYO-a_variable\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"",
+    "snippet_full": "",
+    "diff": {
+      "added": 1,
+      "removed": 1,
+      "churn": 2
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Tue, 15 Dec 2026 17:51:44 GMT",
+    "run_at": "2026-12-15T17:51:43Z",
+    "run_id": "94f7c16298114fd39359c54a08b97dc8"
+  },
+  {
+    "id": "4002c98c0b661d1b098da5d160a2382acb1f80b4",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "-title: Operations workflows with ChatGPT Work\n+title: Operations workflows with ChatGPT\n-title: Data science workflows with ChatGPT Work\n+title: Data science workflows with ChatGPT\n-title: Sales workflows with ChatGPT Work\n+title: Sales workflows with ChatGPT\n-title: Everyday work with ChatGPT Work\n+title: Everyday work with ChatGPT\n+title: At CodeRabbit, a designer turns ideas into software with Codex\n+link: https://openai.com/business/customer-stories/coderabbit-design-production-codex\n+id: https://openai.com/business/customer-stories/coderabbit-design-production-codex\n+date: Mon, 14 Dec 2026 00:00:00 GMT",
+    "snippet_full": "-title: Operations workflows with ChatGPT Work\n+title: Operations workflows with ChatGPT\n-title: Data science workflows with ChatGPT Work\n+title: Data science workflows with ChatGPT\n-title: Sales workflows with ChatGPT Work\n+title: Sales workflows with ChatGPT\n-title: Everyday work with ChatGPT Work\n+title: Everyday work with ChatGPT\n+title: At CodeRabbit, a designer turns ideas into software with Codex\n+link: https://openai.com/business/customer-stories/coderabbit-design-production-codex\n+id: https://openai.com/business/customer-stories/coderabbit-design-production-codex\n+date: Mon, 14 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: How Meesho lets AI clear low-risk pull requests\n+link: https://openai.com/business/customer-stories/meesho-code-review-codex\n+id: https://openai.com/business/customer-stories/meesho-code-review-codex\n+date: Tue, 15 Dec 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: How teams across MIXI build software with Codex\n+link: https://openai.com/business/customer-stories/mixi-codex\n+id: https://openai.com/business/customer-stories/mixi-codex\n+date: Mon, 14 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Ollive AI keeps agents in check with the Decisions API and Codex\n+link: https://openai.com/business/customer-stories/ollive-ai-decisions-api\n+id: https://openai.com/business/customer-stories/ollive-ai-decisions-api\n+date: Mon, 14 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: AI use is accelerating. So is the gap between companies.\n+link: https://openai.com/index/enterprise-ai-in-2027\n+id: https://openai.com/index/enterprise-ai-in-2027\n+date: Tue, 15 Dec 2026 06:00:00 GMT\n+body:\n+#ITEM\n+title: Is insurance the answer?\n+link: https://openai.com/index/is-insurance-the-answer",
+    "diff": {
+      "added": 58,
+      "removed": 4,
+      "churn": 62
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Tue, 15 Dec 2026 17:51:44 GMT",
+    "run_at": "2026-12-15T17:51:43Z",
+    "run_id": "94f7c16298114fd39359c54a08b97dc8"
+  },
+  {
+    "id": "d6c59c57713043c34d01d0aa028cb5e50a47c0b6",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Home\n+Tokenizer\n-Use ChatGPT\n-Get started with Work\n+Get started with ChatGPT\n+Use ChatGPT for work\n+Skydive\n-ChatGPT Work\n+ChatGPT\n+Courses\n+Walkthroughs\n+Training by role\n+Business users\n+Builders\n+Admins\n+Training by product\n+ChatGPT\n+Codex\n+Dots\n+Sites\n+API Platform\n+Home\n+Building a photorealistic browser game with GPT-6.3 Astra\n-Time awareness and async input for personal agents\n+Tokenizer",
+    "snippet_full": "",
+    "diff": {
+      "added": 21,
+      "removed": 4,
+      "churn": 25
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Tue, 15 Dec 2026 17:51:43 GMT",
+    "run_at": "2026-12-15T17:51:43Z",
+    "run_id": "94f7c16298114fd39359c54a08b97dc8"
+  },
+  {
     "id": "58782802eb27ffc0d4e44c2127ca8208a04b57b1",
     "impact": "Low",
     "name": "OpenAI OpenAPI Spec (YAML)",
@@ -913,86 +989,5 @@
     "pubDate": "Thu, 19 Nov 2026 05:23:17 GMT",
     "run_at": "2026-11-19T05:23:17Z",
     "run_id": "9d3be6a5b0b0463c8b7533c7a0b98e21"
-  },
-  {
-    "id": "b7d69bbfeacf2a3c274660f98c418186d210c5e0",
-    "impact": "High",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+November 17, 2026\n+We’ve launched\n+Linked billing\n+in beta with the\n+user-profiles-billing-2026-10-01\n+beta header. Your customers can now pay for the Claude usage in your app through their own Claude organization. Once a customer links their organization, set\n+billing_policy\n+on each\n+/v1/messages\n+or\n+/v1/chat/completions\n+request to choose who pays. In the Claude Console, customers can set a spend cap for your app or unlink your app. Linked billing works for customers whose organization pays Anthropic directly for API\n+November 17, 2026",
-    "snippet_full": "",
-    "diff": {
-      "added": 13,
-      "removed": 0,
-      "churn": 13
-    },
-    "score": 60,
-    "reasons": [
-      "Changelog: security/auth/policy",
-      "Changelog: pricing/quota"
-    ],
-    "summary_ja": "",
-    "pubDate": "Wed, 18 Nov 2026 05:27:15 GMT",
-    "run_at": "2026-11-18T05:26:36Z",
-    "run_id": "2a3b3a4070a64b79a89b15b319d74bc3"
-  },
-  {
-    "id": "b82acea4d4ef029d066f66b53f846eefb46eccd8",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: ChatGPT Ads increases its market presence in 44 countries\n+link: https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence\n+id: https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence\n+date: Thu, 12 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: How VistaPrint helps small businesses get the word out\n+link: https://openai.com/ads/customers/vistaprint\n+id: https://openai.com/ads/customers/vistaprint\n+date: Mon, 09 Nov 2026 00:00:00 GMT\n+title: How Revolut raises ambition without lowering the bar\n+link: https://openai.com/business/customer-stories/revolut",
-    "snippet_full": "+title: ChatGPT Ads increases its market presence in 44 countries\n+link: https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence\n+id: https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence\n+date: Thu, 12 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: How VistaPrint helps small businesses get the word out\n+link: https://openai.com/ads/customers/vistaprint\n+id: https://openai.com/ads/customers/vistaprint\n+date: Mon, 09 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: How Revolut raises ambition without lowering the bar\n+link: https://openai.com/business/customer-stories/revolut\n+id: https://openai.com/business/customer-stories/revolut\n+date: Mon, 16 Nov 2026 09:30:00 GMT\n+body:\n+#ITEM\n+title: Astra for Law leads in legal intelligence\n+link: https://openai.com/index/astra-law-6-2\n+id: https://openai.com/index/astra-law-6-2\n+date: Tue, 17 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Introducing ChatGPT for Sales\n+link: https://openai.com/index/introducing-chatgpt-for-sales\n+id: https://openai.com/index/introducing-chatgpt-for-sales\n+date: Tue, 17 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Introducing GPT-6.2 Astra and Sol\n+link: https://openai.com/index/introducing-gpt-6-2-astra-sol\n+id: https://openai.com/index/introducing-gpt-6-2-astra-sol\n+date: Tue, 17 Nov 2026 17:45:00 GMT\n+body:\n+#ITEM\n+title: Introducing OpenAI for Chile\n+link: https://openai.com/index/introducing-openai-for-chile\n+id: https://openai.com/index/introducing-openai-for-chile\n+date: Tue, 17 Nov 2026 00:00:00 GMT",
-    "diff": {
-      "added": 48,
-      "removed": 0,
-      "churn": 48
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Wed, 18 Nov 2026 05:26:57 GMT",
-    "run_at": "2026-11-18T05:26:36Z",
-    "run_id": "2a3b3a4070a64b79a89b15b319d74bc3"
-  },
-  {
-    "id": "ca53296b78dffd628d47104bdce0b949c2089ad2",
-    "impact": "Breaking",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-Using GPT-6\n+Using GPT-6.2\n+Google Cloud\n-Using GPT-6\n+Using GPT-6.2\n+Nov 17\n+Feature\n+gpt-6.2-astra\n+gpt-6.2-sol\n+v1/responses\n+v1/chat/completions\n+Use\n+GPT-6.2 Astra\n+for demanding reasoning and coding tasks, or\n+GPT-6.2 Sol\n+for everyday coding and agent workflows. Both models support the Responses API and Chat Completions. Tool calling requires the Responses API.\n+GPT-6.2 changes how the Responses API preserves reasoning when you edit a conversation’s prefix and how it handles the top-level\n+instructions\n+field. See the\n+GPT-6.2 migration guide\n+for details and recommended updates to your integration.\n+Nov 17\n+Feature\n+gpt-6.2-astra\n+gpt-6.2-sol\n+gpt-6.1-terra\n+gpt-6-luna\n+v1/responses\n+Choose a two-hour or eight-hour\n+background completion window\n+in the Responses API public beta. Model token rates are 30% lower than Standard for the two-hour window and 40% lower for the eight-hour window.",
-    "snippet_full": "",
-    "diff": {
-      "added": 29,
-      "removed": 2,
-      "churn": 31
-    },
-    "score": 80,
-    "reasons": [
-      "Changelog: breaking/deprecate/removed"
-    ],
-    "summary_ja": "",
-    "pubDate": "Wed, 18 Nov 2026 05:26:57 GMT",
-    "run_at": "2026-11-18T05:26:36Z",
-    "run_id": "2a3b3a4070a64b79a89b15b319d74bc3"
-  },
-  {
-    "id": "0f0510649d2f9b9e1f42f989d3cedb9c6eedb32a",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+November 16, 2026\n+Text generated by Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, and Claude Haiku 4.5 carries Anthropic’s text watermark on supported platforms.\n+How Claude marks AI-generated content\n+lists those platforms. If a request to one of these models sets\n+temperature\n+,\n+top_p\n+, or\n+top_k\n+to a non-default value, the text might not carry the watermark. See\n+Text watermark\n+.\n+November 16, 2026",
-    "snippet_full": "",
-    "diff": {
-      "added": 13,
-      "removed": 0,
-      "churn": 13
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Tue, 17 Nov 2026 05:57:22 GMT",
-    "run_at": "2026-11-17T05:57:20Z",
-    "run_id": "a58093ee12a347bb83428c1b2cc916e3"
   }
 ]

@@ -54,6 +54,22 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+December 14, 2026
+The
+Plugins API
+is out of beta and no longer requires the
+ce-plugins-2026-09-01
+beta header. A request without the header must include a valid
+anthropic-version
+header. Its response has
+content_scan.reason
+values with underscores in place of hyphens, such as
+credential_exposure
+for
+credential-exposure
+. SDK and
+ant
+CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.
 December 11, 2026
 The
 Compliance API
@@ -71,6 +87,9 @@ Message Batch
 when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a
 traceparent
 header with the sampled flag off.
+You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See
+Report usage and cost by project and project tag
+.
 December 9, 2026
 We’ve added permission policies to custom tools in Claude Managed Agents. Use
 auto
@@ -3331,6 +3350,7 @@ prompt generator blog post
 Was this page helpful?
 
 
+December 14, 2026
 December 11, 2026
 December 10, 2026
 December 9, 2026
