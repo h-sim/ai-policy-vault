@@ -233,6 +233,12 @@ id: https://openai.com/business/customer-stories/coderabbit-design-production-co
 date: Mon, 14 Dec 2026 00:00:00 GMT
 body:
 #ITEM
+title: How Deutsche Telekom turns conversation into connection
+link: https://openai.com/business/customer-stories/deutsche-telekom-iaw
+id: https://openai.com/business/customer-stories/deutsche-telekom-iaw
+date: Wed, 16 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: How GoDaddy brings OpenAI Daybreak into everyday security work
 link: https://openai.com/business/customer-stories/godaddy
 id: https://openai.com/business/customer-stories/godaddy
@@ -2841,6 +2847,12 @@ title: Filling crucial language learning gaps
 link: https://openai.com/index/duolingo
 id: https://openai.com/index/duolingo
 date: Tue, 14 Mar 2023 07:00:00 GMT
+body:
+#ITEM
+title: Dynamic Weird Machine Programming
+link: https://openai.com/index/dynamic-weird-machine-programming
+id: https://openai.com/index/dynamic-weird-machine-programming
+date: Tue, 15 Dec 2026 18:00:00 GMT
 body:
 #ITEM
 title: Economic impacts research at OpenAI
@@ -8187,6 +8199,12 @@ title: The International 2018: Results
 link: https://openai.com/index/the-international-2018-results
 id: https://openai.com/index/the-international-2018-results
 date: Thu, 23 Aug 2018 07:00:00 GMT
+body:
+#ITEM
+title: The judgement bubble
+link: https://openai.com/index/the-judgement-bubble
+id: https://openai.com/index/the-judgement-bubble
+date: Tue, 15 Dec 2026 18:00:00 GMT
 body:
 #ITEM
 title: The King’s Trust and OpenAI launch £1m partnership

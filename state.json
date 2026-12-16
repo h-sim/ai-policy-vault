@@ -1,5 +1,64 @@
 [
   {
+    "id": "c4426c63a238a2aab5604c6cd844411f5557a4ea",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 16, 2026\n+API tracing\n+now covers the\n+advisor tool\n+’s calls to its model. Each call has an\n+anthropic.model_request\n+span with the advisor’s model and token usage.\n+API tracing\n+now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See\n+anthropic.compaction\n+.\n+December 15, 2026\n+The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with\n+limited\n+network access, such as calls with another organization’s API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see\n+Claude API restrictions in limited sandboxes\n+.\n+API tracing\n+is now available on\n+Claude Models on Google Cloud (Anthropic managed)\n+. With the\n+roles/claude.admin\n+role, add an OpenTelemetry destination in the Claude Console or with the Admin API, and the API exports spans for your requests to it. See\n+OpenTelemetry tracing for the Claude API\n+.\n+API tracing\n+now covers requests to the\n+OpenAI-compatible endpoint\n+,\n+POST /v1/chat/completions\n+, with an\n+anthropic.chat.completions.create\n+span. A destination set to\n+Full content\n+also receives these requests’ prompts and responses.\n+API tracing\n+now covers the requests and notifications that the API sends to your MCP servers, such as\n+initialize\n+,\n+tools/list",
+    "snippet_full": "",
+    "diff": {
+      "added": 56,
+      "removed": 0,
+      "churn": 56
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: pricing/quota"
+    ],
+    "summary_ja": "",
+    "pubDate": "Wed, 16 Dec 2026 10:44:29 GMT",
+    "run_at": "2026-12-16T10:44:28Z",
+    "run_id": "3999a45a65254d41905a07c7596906d8"
+  },
+  {
+    "id": "c021addc5210772be66b46610d130f9ceaf06334",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: How Deutsche Telekom turns conversation into connection\n+link: https://openai.com/business/customer-stories/deutsche-telekom-iaw\n+id: https://openai.com/business/customer-stories/deutsche-telekom-iaw\n+date: Wed, 16 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Dynamic Weird Machine Programming\n+link: https://openai.com/index/dynamic-weird-machine-programming\n+id: https://openai.com/index/dynamic-weird-machine-programming\n+date: Tue, 15 Dec 2026 18:00:00 GMT\n+body:\n+#ITEM\n+title: The judgement bubble\n+link: https://openai.com/index/the-judgement-bubble\n+id: https://openai.com/index/the-judgement-bubble\n+date: Tue, 15 Dec 2026 18:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 18,
+      "removed": 0,
+      "churn": 18
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Wed, 16 Dec 2026 10:44:28 GMT",
+    "run_at": "2026-12-16T10:44:28Z",
+    "run_id": "3999a45a65254d41905a07c7596906d8"
+  },
+  {
+    "id": "f7fc249f1d78ee7464169ad785782ad56daf7d74",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Plugin analytics",
+    "snippet_full": "",
+    "diff": {
+      "added": 1,
+      "removed": 0,
+      "churn": 1
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Wed, 16 Dec 2026 10:44:28 GMT",
+    "run_at": "2026-12-16T10:44:28Z",
+    "run_id": "3999a45a65254d41905a07c7596906d8"
+  },
+  {
     "id": "fa6f63d7d6894459fa5dafe6cbd5ab28f406ff28",
     "impact": "Medium",
     "name": "Claude Platform Changelog",
@@ -928,66 +987,5 @@
     "pubDate": "Fri, 20 Nov 2026 05:09:52 GMT",
     "run_at": "2026-11-20T05:09:52Z",
     "run_id": "46df40ed0fec4932ada39393ad183433"
-  },
-  {
-    "id": "cc97f238581d93ac1779a12ea1da7f47d6dcf5c0",
-    "impact": "Breaking",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+⌘\n+K\n-.\n-The\n+. The\n-endpoint returns an organization’s current Security posture results.\n-See\n+endpoint returns an organization’s current Security posture results. See\n+⁠\n+\n-Memory for Claude Managed Agents is now in beta under the standard\n+Memory for Claude Managed Agents is now available in beta under the standard\n-We’ve launched\n+We’ve\n+launched Claude Opus 4.7\n+, our most capable model for complex reasoning and agentic coding, at the same $5 / $25 USD per MTok pricing as Claude Opus 4.6. See\n-, our most capable model for complex reasoning and agentic coding, at the same $5 / $25 USD per MTok pricing as Opus 4.6. See\n-What’s new in Claude Opus 4.7\n-for capability improvements, new features, and the updated tokenizer. Opus 4.7 includes API breaking changes versus Opus 4.6; see the\n-migration guide\n+for its specifications. Opus 4.7 includes an updated tokenizer and API breaking changes versus Opus 4.6; see\n+Migration guides\n-is now available on Amazon Bedrock as a research preview. The new Claude in Amazon Bedrock endpoint at\n+is now available on Amazon Bedrock in research preview. The new Claude in Amazon Bedrock endpoint at\n-uses the same request shape as the first-party Claude API and runs on AWS-managed infrastructure with zero operator access. Available in\n+uses the same request shape as the first-party Claude API and runs on AWS-managed infrastructure with zero operator access. It’s available in\n-; contact your Anthropic account executive to request access. Learn more in\n-Claude in Amazon Bedrock\n+. Contact your Anthropic account executive to request access. Learn more in\n+Claude in Amazon Bedrock (\n+bedrock-mantle\n+)\n-field to your request body and the system automatically caches the last cacheable block, moving the cache point forward as conversations grow. No manual breakpoint management required. Works alongsid\n+field to your request body and the system automatically caches the last cacheable block, moving the cache point forward as conversations grow. No manual breakpoint management required. Works alongsid\n-(beta). See\n-Models & Pricing\n+, which is in beta. See\n+Models overview\n-in research preview for Opus 4.6, providing significantly faster output token generation through the\n+in research preview for Claude Opus 4.6, providing significantly faster output token generation through the",
-    "snippet_full": "",
-    "diff": {
-      "added": 72,
-      "removed": 67,
-      "churn": 139
-    },
-    "score": 140,
-    "reasons": [
-      "Changelog: breaking/deprecate/removed",
-      "Changelog: security/auth/policy",
-      "Changelog: pricing/quota"
-    ],
-    "summary_ja": "",
-    "pubDate": "Thu, 19 Nov 2026 05:23:38 GMT",
-    "run_at": "2026-11-19T05:23:17Z",
-    "run_id": "9d3be6a5b0b0463c8b7533c7a0b98e21"
-  },
-  {
-    "id": "aa79ce705f15c07ac1774acb804224b98d4f74f7",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise\n+link: https://openai.com/business/customer-stories/sumitomo-life\n+id: https://openai.com/business/customer-stories/sumitomo-life\n+date: Wed, 18 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Advancing chip design with OpenAI models\n+link: https://openai.com/index/advancing-chip-design-with-our-models\n+id: https://openai.com/index/advancing-chip-design-with-our-models\n+date: Wed, 18 Nov 2026 00:00:00 GMT\n+title: Inside the Codex sandbox\n+link: https://openai.com/index/inside-the-codex-sandbox",
-    "snippet_full": "+title: How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise\n+link: https://openai.com/business/customer-stories/sumitomo-life\n+id: https://openai.com/business/customer-stories/sumitomo-life\n+date: Wed, 18 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Advancing chip design with OpenAI models\n+link: https://openai.com/index/advancing-chip-design-with-our-models\n+id: https://openai.com/index/advancing-chip-design-with-our-models\n+date: Wed, 18 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Inside the Codex sandbox\n+link: https://openai.com/index/inside-the-codex-sandbox\n+id: https://openai.com/index/inside-the-codex-sandbox\n+date: Wed, 18 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT\n+link: https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership\n+id: https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership\n+date: Wed, 18 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Managing frontier AI risk: From training to deployment\n+link: https://openai.com/index/managing-frontier-ai-risk\n+id: https://openai.com/index/managing-frontier-ai-risk\n+date: Wed, 18 Nov 2026 06:00:00 GMT\n+body:\n+#ITEM\n+title: Research acceleration: The jagged frontier\n+link: https://openai.com/index/research-acceleration-jagged-frontier\n+id: https://openai.com/index/research-acceleration-jagged-frontier\n+date: Wed, 18 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: The Silent Consensus\n+link: https://openai.com/index/the-silent-consensus\n+id: https://openai.com/index/the-silent-consensus\n+date: Wed, 18 Nov 2026 10:00:00 GMT",
-    "diff": {
-      "added": 42,
-      "removed": 0,
-      "churn": 42
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Thu, 19 Nov 2026 05:23:17 GMT",
-    "run_at": "2026-11-19T05:23:17Z",
-    "run_id": "9d3be6a5b0b0463c8b7533c7a0b98e21"
-  },
-  {
-    "id": "ec0a65fd6aa083cafff51fe39ad6c53fec0611c0",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-per second. Learn more\n-here\n-.\n+per second.\n-months. Learn more\n-here\n-.\n+months.\n-Assistants API now supports\n-including file search results used by the file search tool, and customizing ranking behavior\n-.\n+Assistants API now supports including file search results used by the file search tool, and customizing ranking behavior.\n-Added support for\n-file search customizations\n-.\n+Added support for file search customizations.",
-    "snippet_full": "",
-    "diff": {
-      "added": 4,
-      "removed": 12,
-      "churn": 16
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Thu, 19 Nov 2026 05:23:17 GMT",
-    "run_at": "2026-11-19T05:23:17Z",
-    "run_id": "9d3be6a5b0b0463c8b7533c7a0b98e21"
   }
 ]
