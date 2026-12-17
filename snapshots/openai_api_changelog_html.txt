@@ -141,12 +141,6 @@ Terms and policies
 Legacy APIs
 Migrate from Agent Builder
 Migrate from Evals
-Fine-tuning
-Optimization cycle
-Supervised fine-tuning
-Vision fine-tuning
-Best practices
-Graders
 Assistants API
 Migration guide
 Model catalog
@@ -886,12 +880,6 @@ Terms and policies
 Legacy APIs
 Migrate from Agent Builder
 Migrate from Evals
-Fine-tuning
-Optimization cycle
-Supervised fine-tuning
-Vision fine-tuning
-Best practices
-Graders
 Assistants API
 Migration guide
 Changelog
@@ -899,6 +887,45 @@ Upcoming deprecations can be found on the
 deprecations page
 .
 December, 2026
+Dec 15
+Feature
+v1/organization/webhook_endpoints
+v1/organization/webhook_event_types
+Use an Admin API key to
+list the webhook event types available to your organization
+,
+create an endpoint
+, and
+send a test event
+. Check
+status_code
+to see how your server responded. The test can return
+success: true
+even if your server returned HTTP 500.
+Dec 15
+Update
+v1/fine_tuning
+The
+self-serve fine-tuning API
+shut down. You can no longer create jobs or retrieve job history. Use
+GET /v1/models
+to find fine-tuned models your project can access. You can still use each one for inference until its base model shuts down.
+Dec 14
+Feature
+v1/agents/sessions/{session_id}/events
+In the Agents API public beta, you can
+set an outcome
+to have a separate evaluator check the agent’s work. Send
+agent.session.input.set_outcome
+with your criteria in
+outcome.input
+. With
+outcome.max_iterations
+set to
+2
+, the agent gets one revision and a second check if the first verdict is
+needs_revision
+.
 Dec 11
 Feature
 gpt-6.3-astra

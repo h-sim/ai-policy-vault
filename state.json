@@ -1,5 +1,66 @@
 [
   {
+    "id": "6419093f5059b90215f70330c51046954031b12f",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "-Subscribe\n-\n-Copy page\n-\n+OpenTelemetry export\n+is out of beta, and the telemetry destinations API no longer requires the\n+telemetry-destinations-2026-08-11\n+beta header. See\n+Migrate from the beta\n+.\n+In the Compliance API\n+Activity Feed\n+,\n+platform_telemetry_destination_created\n+and\n+platform_telemetry_destination_updated\n+activities now record only the scheme, host, and any port of each destination URL, such as\n+https://collector.example.com\n+. Activities recorded before this change keep the whole URL.\n+We’ve launched support for\n+signing in with Claude\n+in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.\n+You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See\n+Set up and publish your sign-in app\n+.\n+.\n+We’ve launched the\n+Rust SDK\n+in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from\n+crates.io\n+, run\n+cargo add anthropic\n+. You can authenticate with an API key,\n+Workload Identity Federation\n+, or an\n+ant\n+CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor rele\n+The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise\n+Include chat and session tags in a report\n+The",
+    "snippet_full": "",
+    "diff": {
+      "added": 44,
+      "removed": 4,
+      "churn": 48
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Thu, 17 Dec 2026 04:08:57 GMT",
+    "run_at": "2026-12-17T04:08:53Z",
+    "run_id": "a73515f3e9064268a481711215d38a5c"
+  },
+  {
+    "id": "5a440fee3cd6c6be2db93378b11afd5d08dd5e06",
+    "impact": "High",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: How Brex is testing Daybreak to speed up security reviews\n+link: https://openai.com/business/customer-stories/brex-daybreak-security-reviews\n+id: https://openai.com/business/customer-stories/brex-daybreak-security-reviews\n+date: Wed, 16 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 6,
+      "removed": 0,
+      "churn": 6
+    },
+    "score": 50,
+    "reasons": [
+      "News: policy/terms/pricing/security"
+    ],
+    "summary_ja": "",
+    "pubDate": "Thu, 17 Dec 2026 04:08:56 GMT",
+    "run_at": "2026-12-17T04:08:53Z",
+    "run_id": "a73515f3e9064268a481711215d38a5c"
+  },
+  {
+    "id": "c87aa9b19ce06d5a74543227617621c232c4a22e",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "-Fine-tuning\n-Optimization cycle\n-Supervised fine-tuning\n-Vision fine-tuning\n-Best practices\n-Graders\n-Fine-tuning\n-Optimization cycle\n-Supervised fine-tuning\n-Vision fine-tuning\n-Best practices\n-Graders\n+Dec 15\n+Feature\n+v1/organization/webhook_endpoints\n+v1/organization/webhook_event_types\n+Use an Admin API key to\n+list the webhook event types available to your organization\n+,\n+create an endpoint\n+, and\n+send a test event\n+. Check\n+status_code\n+to see how your server responded. The test can return\n+success: true\n+even if your server returned HTTP 500.\n+Dec 15\n+Update\n+v1/fine_tuning\n+The\n+self-serve fine-tuning API\n+shut down. You can no longer create jobs or retrieve job history. Use\n+GET /v1/models\n+to find fine-tuned models your project can access. You can still use each one for inference until its base model shuts down.\n+Dec 14\n+Feature\n+v1/agents/sessions/{session_id}/events\n+In the Agents API public beta, you can\n+set an outcome",
+    "snippet_full": "",
+    "diff": {
+      "added": 39,
+      "removed": 12,
+      "churn": 51
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Thu, 17 Dec 2026 04:08:53 GMT",
+    "run_at": "2026-12-17T04:08:53Z",
+    "run_id": "a73515f3e9064268a481711215d38a5c"
+  },
+  {
     "id": "c4426c63a238a2aab5604c6cd844411f5557a4ea",
     "impact": "Medium",
     "name": "Claude Platform Changelog",
@@ -928,64 +989,5 @@
     "pubDate": "Sat, 21 Nov 2026 05:02:52 GMT",
     "run_at": "2026-11-21T05:02:52Z",
     "run_id": "ccad9a3f631247ef9bcaefb6d8d089fa"
-  },
-  {
-    "id": "94e8fd45d759c83a4e4d19f3e1603b95bb39c681",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-Start searching\n+Language\n+Loading languages…\n-Light\n-Dark\n-System\n+Theme\n-Theme\n-Light\n-Dark\n-System\n+Reserved Tier\n+How I stay in the flow with Ultrafast\n+Time awareness and async input for personal agents\n-Building a retro handheld game with Codex and ModRetro Chromatic\n-Designing failover across OpenAI model providers\n+New models will not support\n+Flex processing\n+. Flex remains available on supported models while the beta winds down.",
-    "snippet_full": "",
-    "diff": {
-      "added": 9,
-      "removed": 10,
-      "churn": 19
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sat, 21 Nov 2026 05:02:52 GMT",
-    "run_at": "2026-11-21T05:02:52Z",
-    "run_id": "ccad9a3f631247ef9bcaefb6d8d089fa"
-  },
-  {
-    "id": "8b3dc8338f680e27e911a71430e394d9a6efd563",
-    "impact": "High",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Explore the Codex Security Plugin\n+link: https://openai.com/business/learn/codex-security-plugin-demo\n+id: https://openai.com/business/learn/codex-security-plugin-demo\n+date: Thu, 19 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Get started with Daybreak Blue\n+link: https://openai.com/business/learn/daybreak-blue-onboarding-demo\n+id: https://openai.com/business/learn/daybreak-blue-onboarding-demo\n+title: Deploying Daybreak Red\n+link: https://openai.com/business/learn/deploying-daybreak-red\n+id: https://openai.com/business/learn/deploying-daybreak-red",
-    "snippet_full": "+title: Explore the Codex Security Plugin\n+link: https://openai.com/business/learn/codex-security-plugin-demo\n+id: https://openai.com/business/learn/codex-security-plugin-demo\n+date: Thu, 19 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Get started with Daybreak Blue\n+link: https://openai.com/business/learn/daybreak-blue-onboarding-demo\n+id: https://openai.com/business/learn/daybreak-blue-onboarding-demo\n+date: Thu, 19 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Deploying Daybreak Red\n+link: https://openai.com/business/learn/deploying-daybreak-red\n+id: https://openai.com/business/learn/deploying-daybreak-red\n+date: Thu, 19 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: See PR scans in action\n+link: https://openai.com/business/learn/pr-scans-demo\n+id: https://openai.com/business/learn/pr-scans-demo\n+date: Thu, 19 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: How OpenAI’s Performance Factory keeps ChatGPT fast\n+link: https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast\n+id: https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast\n+date: Thu, 19 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM",
-    "diff": {
-      "added": 30,
-      "removed": 0,
-      "churn": 30
-    },
-    "score": 50,
-    "reasons": [
-      "News: policy/terms/pricing/security"
-    ],
-    "summary_ja": "",
-    "pubDate": "Fri, 20 Nov 2026 05:10:12 GMT",
-    "run_at": "2026-11-20T05:09:52Z",
-    "run_id": "46df40ed0fec4932ada39393ad183433"
-  },
-  {
-    "id": "17b5092b87a916e870cd2c19ad33f30215c76c7a",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "+Prompting GPT-Live for languages and regional accents\n-Maintaining software with the GPT-6 family\n+Nov 19\n+Feature\n+gpt-live-1.1\n+v1/live/sessions\n+GPT-Live-1.1\n+improves pronunciation, accent consistency, and transcription in multilingual voice conversations. Use\n+gpt-live-1.1\n+in an existing Live session configuration and\n+describe in plain language when to delegate\n+to your backend.\n+Configure standby\n+for GPT-Live-1 and GPT-Live-1.1 WebRTC sessions to pause inference during inactivity and resume when someone speaks.",
-    "snippet_full": "",
-    "diff": {
-      "added": 13,
-      "removed": 1,
-      "churn": 14
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Fri, 20 Nov 2026 05:09:52 GMT",
-    "run_at": "2026-11-20T05:09:52Z",
-    "run_id": "46df40ed0fec4932ada39393ad183433"
   }
 ]

@@ -35,10 +35,6 @@ Migrating to API version 2026-10-21
 Console
 Release notes
 Claude Platform release notes
-Subscribe
-
-Copy page
-
 Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.
 Subscribe
 
@@ -55,6 +51,27 @@ in the
 claude-code
 repository.
 December 16, 2026
+OpenTelemetry export
+is out of beta, and the telemetry destinations API no longer requires the
+telemetry-destinations-2026-08-11
+beta header. See
+Migrate from the beta
+.
+In the Compliance API
+Activity Feed
+,
+platform_telemetry_destination_created
+and
+platform_telemetry_destination_updated
+activities now record only the scheme, host, and any port of each destination URL, such as
+https://collector.example.com
+. Activities recorded before this change keep the whole URL.
+We’ve launched support for
+signing in with Claude
+in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.
+You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See
+Set up and publish your sign-in app
+.
 API tracing
 now covers the
 advisor tool
@@ -64,6 +81,20 @@ span with the advisor’s model and token usage.
 API tracing
 now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See
 anthropic.compaction
+.
+We’ve launched the
+Rust SDK
+in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from
+crates.io
+, run
+cargo add anthropic
+. You can authenticate with an API key,
+Workload Identity Federation
+, or an
+ant
+CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.
+The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See
+Include chat and session tags in a report
 .
 December 15, 2026
 The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with
@@ -244,6 +275,15 @@ December 4, 2026
 File checks
 for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.
 December 3, 2026
+The
+Claude Tag API
+can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the
+experimental-claude-tag-2026-10-21
+beta header. See
+Manage a Claude Tag Bundle’s repositories
+and
+Manage a Claude Tag Bundle’s plugins
+.
 The Compliance API’s
 remote session list
 can now return only the sessions with activity since a given time: use
