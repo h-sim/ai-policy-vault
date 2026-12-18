@@ -1,5 +1,67 @@
 [
   {
+    "id": "565565e197808b2552d65b700e61803d6c078ca7",
+    "impact": "High",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+Skip to content\n+\n-Messages\n-Managed Agents\n+\n+Build with Claude\n+Build\n+\n+Administration\n+\n-\n-Best practices\n-Models & pricing\n-SDKs, CLI, and libraries\n+\n+API reference\n+Start here\n+Introduction\n+Connect to the API\n+Products\n+Claude models Compare the models and choose one\n+Messages API Direct access to the models\n+Managed Agents Agents that run on managed infrastructure\n+Latest models\n+Claude Fable 5.2 For demanding reasoning and long-horizon agentic work\n+Claude Opus 5.5 For long-running agentic coding and knowledge work\n+Claude Sonnet 5.5 The best combination of speed and intelligence\n+Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and routing\n+Start here\n+Administering Claude\n+Connect to the Admin API\n+Organization\n+Admin API\n+Workspaces\n+User management\n+Plugins API\n+Claude Tag API\n+Organization webhooks (beta)\n+User profiles\n+Claude Platform OAuth",
+    "snippet_full": "",
+    "diff": {
+      "added": 169,
+      "removed": 42,
+      "churn": 211
+    },
+    "score": 60,
+    "reasons": [
+      "Changelog: security/auth/policy",
+      "Changelog: pricing/quota"
+    ],
+    "summary_ja": "",
+    "pubDate": "Fri, 18 Dec 2026 03:30:13 GMT",
+    "run_at": "2026-12-18T03:30:08Z",
+    "run_id": "211b1fdcc6eb4958a9d87cbe0d85cf08"
+  },
+  {
+    "id": "352efd859cc8fc1b742a89fb18c5d0045ca6587c",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: PerfectTed is making AI everyone’s advantage\n+link: https://openai.com/business/customer-stories/perfectted\n+id: https://openai.com/business/customer-stories/perfectted\n+date: Thu, 17 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Global post-election report\n+link: https://openai.com/index/global-post-election-report\n+id: https://openai.com/index/global-post-election-report\n+date: Thu, 17 Dec 2026 17:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 12,
+      "removed": 0,
+      "churn": 12
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Fri, 18 Dec 2026 03:30:09 GMT",
+    "run_at": "2026-12-18T03:30:08Z",
+    "run_id": "211b1fdcc6eb4958a9d87cbe0d85cf08"
+  },
+  {
+    "id": "9c96b77105e8c1f9d0eb6fe670ca65bb48aa1dea",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Outcomes\n+Managed authorization\n+Daybreak Red Team\n+Quickstart",
+    "snippet_full": "",
+    "diff": {
+      "added": 4,
+      "removed": 0,
+      "churn": 4
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Fri, 18 Dec 2026 03:30:09 GMT",
+    "run_at": "2026-12-18T03:30:08Z",
+    "run_id": "211b1fdcc6eb4958a9d87cbe0d85cf08"
+  },
+  {
     "id": "6419093f5059b90215f70330c51046954031b12f",
     "impact": "Medium",
     "name": "Claude Platform Changelog",
@@ -932,62 +994,5 @@
     "pubDate": "Mon, 23 Nov 2026 05:03:07 GMT",
     "run_at": "2026-11-23T05:03:07Z",
     "run_id": "05e83792de934c099b1293bbc20fdc3c"
-  },
-  {
-    "id": "92a5fa01826eae91c9ec56f433bbe60e036edafc",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+We’ve added two event types to\n+organization webhooks\n+, which are in beta. We send\n+external_key.failed\n+when your key management service keeps refusing a customer-managed encryption key, and\n+external_key.recovered\n+when the key works again.",
-    "snippet_full": "",
-    "diff": {
-      "added": 7,
-      "removed": 0,
-      "churn": 7
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sun, 22 Nov 2026 04:28:18 GMT",
-    "run_at": "2026-11-22T04:28:17Z",
-    "run_id": "51aaa59b9bde45c7a9a2dd11f872c14c"
-  },
-  {
-    "id": "e755f4efb5c159b7ab6afd4ccf77b3b6ae745a70",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "+Ask AI",
-    "snippet_full": "",
-    "diff": {
-      "added": 1,
-      "removed": 0,
-      "churn": 1
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sun, 22 Nov 2026 04:28:17 GMT",
-    "run_at": "2026-11-22T04:28:17Z",
-    "run_id": "51aaa59b9bde45c7a9a2dd11f872c14c"
-  },
-  {
-    "id": "da6e7373af3a10ddb103fb69a24d678de1cd1ace",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Hebbia sees improvements in financial research with GPT-6 Astra\n+link: https://openai.com/business/customer-stories/hebbia\n+id: https://openai.com/business/customer-stories/hebbia\n+date: Fri, 20 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Combatting adversarial distillation\n+link: https://openai.com/index/combatting-adversarial-distillation\n+id: https://openai.com/index/combatting-adversarial-distillation\n+date: Fri, 20 Nov 2026 10:00:00 GMT\n+body:\n+#ITEM\n+title: Can AI help scientists identify promising drug candidates?\n+link: https://openai.com/index/introducing-medchembench\n+id: https://openai.com/index/introducing-medchembench\n+date: Fri, 20 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM",
-    "snippet_full": "",
-    "diff": {
-      "added": 18,
-      "removed": 0,
-      "churn": 18
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Sat, 21 Nov 2026 05:02:52 GMT",
-    "run_at": "2026-11-21T05:02:52Z",
-    "run_id": "ccad9a3f631247ef9bcaefb6d8d089fa"
   }
 ]

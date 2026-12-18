@@ -335,6 +335,12 @@ id: https://openai.com/business/customer-stories/ollive-ai-decisions-api
 date: Mon, 14 Dec 2026 00:00:00 GMT
 body:
 #ITEM
+title: PerfectTed is making AI everyone’s advantage
+link: https://openai.com/business/customer-stories/perfectted
+id: https://openai.com/business/customer-stories/perfectted
+date: Thu, 17 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: Perplexity builds and secures AI search with Codex and Daybreak
 link: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 id: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
@@ -3435,6 +3441,12 @@ title: Global news partnerships: Le Monde and Prisa Media
 link: https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media
 id: https://openai.com/index/global-news-partnerships-le-monde-and-prisa-media
 date: Wed, 13 Mar 2024 07:00:00 GMT
+body:
+#ITEM
+title: Global post-election report
+link: https://openai.com/index/global-post-election-report
+id: https://openai.com/index/global-post-election-report
+date: Thu, 17 Dec 2026 17:00:00 GMT
 body:
 #ITEM
 title: Glow: Better reversible generative models

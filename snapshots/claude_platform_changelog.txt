@@ -1,45 +1,160 @@
 Claude Platform release notes - Claude Platform Docs
+Skip to content
+
 Claude Platform Docs
-Messages
-Managed Agents
+
+Build with Claude
+Build
+
+Administration
 Admin
+
 Resources
-
-Best practices
-Models & pricing
-SDKs, CLI, and libraries
-Claude API skill
-Release notes
-
-
+
 API reference
-
-English
-
-
-Console
-Log in
-
+Start here
+Introduction
+Connect to the API
+Products
+Claude models Compare the models and choose one
+Messages API Direct access to the models
+Managed Agents Agents that run on managed infrastructure
+Latest models
+Claude Fable 5.2 For demanding reasoning and long-horizon agentic work
+Claude Opus 5.5 For long-running agentic coding and knowledge work
+Claude Sonnet 5.5 The best combination of speed and intelligence
+Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and routing
+Start here
+Administering Claude
+Connect to the Admin API
+Organization
+Admin API
+Workspaces
+User management
+Plugins API
+Claude Tag API
+Organization webhooks (beta)
+User profiles
+Claude Platform OAuth
+Linked billing
+Sign users in with Claude
+Monitoring
+Usage and Cost Analytics API
+Rate Limits API
+Analytics APIs
+Spend Limits API
+Classify cost with project tags
+OpenTelemetry
+Data handling arrangements
+API and data retention
+Microsoft Foundry data handling
+Enterprise Frontier Safeguards
+Data & compliance
+Data residency
+Access Transparency
+Human Review
+Safety Cases
+Encryption keys (CMEK)
+Inference hooks
+Compliance API
+IP allowlisting (beta)
+IP allowlist API
+Overview
+All features
+Release notes
+Pricing
+SDKs
+Python
+TypeScript
+C#
+Go
+Java
+PHP
+Ruby
+Rust (beta)
+Additional tooling
+CLI
+Terraform provider
+Claude API skill
+Using the API
+Overview
+Beta headers
+Errors
+Build
+POST Create a message
+POST Create an agent
+POST Create a session
+Administration
+Compliance API
+Organization
+
 
 Search
 ⌘
 K
 Ctrl
 K
-Release notes
+
+Log in
 Overview
-Migration guides
-Migrating to Managed Agents
-Migrating to API version 2026-10-21
-
-Console
+Features
 Release notes
+Pricing
+
+Model cards
+Glossary
+Tooling
+
+CLI
+
+SDKs
+
+Terraform provider
+
+Claude API skill
+Guides and tutorials
+Prompt engineering guides
+Prompting best practices
+Context windows
+Common use cases
+
+Best practices
+Define success and build evaluations
+Optimizing for cost and intelligence
+Reducing latency
+Reduce hallucinations
+Increase output consistency
+Mitigate jailbreaks
+Reduce prompt leak
+API credits for subscribers
+Authentication options
+Using the CLI
+Scripting and automation
+Manage resources as code
+Connect to a Managed Agents session
+Middleware
+Python
+TypeScript
+C#
+Go
+Java
+PHP
+Ruby
+Rust (beta)
+Apple Foundation Models
+OpenAI SDK compatibility
+Authentication
+Operations
+How the provider behaves
+Ticket routing
+Customer support agent
+Content moderation
+Legal summarization
+Commerce agent
+Resources
 Claude Platform release notes
 Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.
 Subscribe
-
-Copy page
-
 The Claude Platform release notes list changes to the Claude API, the client SDKs, and the Claude Console, newest first.
 
 For release notes on Claude Apps, see the
@@ -50,6 +165,14 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+December 17, 2026
+Approved companies can now offer
+Enterprise Frontier Safeguards
+(EFS) to their own eligible customers. Offering EFS is in beta. See
+Offer Enterprise Frontier Safeguards to your customers
+and the
+platforms where it’s available
+.
 December 16, 2026
 OpenTelemetry export
 is out of beta, and the telemetry destinations API no longer requires the
@@ -375,6 +498,10 @@ Fallback for fast mode requests
 says what to set for
 speed
 with server-side fallback and with the SDK middleware.
+November 24, 2026
+We’ve added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguards uses for your project on Google Cloud’s Agent Platform. Setting a key or bucket needs Anthropic’s approval. See
+Set a project’s keys and buckets
+.
 November 23, 2026
 A fix is live for an undercount of web searches in the
 List User Activity
@@ -3441,9 +3568,22 @@ Developer Console
 . The prompt generator helps you guide Claude to generate high-quality prompts tailored to your specific tasks. Read more in our
 prompt generator blog post
 .
+
+Previous
+Features
+
+Next
+Pricing
 Was this page helpful?
 
 
+
+Discuss with Claude
+Open as Markdown
+
+Share page
+Link copied
+December 17, 2026
 December 16, 2026
 December 15, 2026
 December 14, 2026
@@ -3455,6 +3595,7 @@ December 4, 2026
 December 3, 2026
 December 1, 2026
 November 30, 2026
+November 24, 2026
 November 23, 2026
 November 20, 2026
 November 17, 2026
@@ -3628,8 +3769,6 @@ June 20, 2024
 May 30, 2024
 May 10, 2024
 Claude Platform Docs
-
-
 Solutions
 AI agents
 Code modernization
@@ -3643,17 +3782,6 @@ Life sciences
 Partners
 Claude on AWS
 Claude on Google Cloud
-Learn
-Blog
-Courses
-Use cases
-Connectors
-Customer stories
-Engineering at Anthropic
-Events
-Powered by Claude
-Service partners
-Startups program
 Company
 Anthropic
 Careers
@@ -3685,5 +3813,4 @@ Responsible disclosure policy
 Terms of service: Commercial
 Terms of service: Consumer
 Usage policy
-
-Console
+Log in
