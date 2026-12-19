@@ -1,5 +1,66 @@
 [
   {
+    "id": "307cdd1d04f5083463b63d312f8660ae13bb9ce1",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "-Claude Platform Docs\n+Claude\n+Platform Docs\n+Linked cloud accounts\n+December 18, 2026\n+We’ve launched images from MCP tools in beta for the MCP connector. With the\n+mcp-client-2026-11-21\n+beta header, Claude receives the images that a tool returns, and the response includes them in the\n+mcp_tool_result\n+block. See\n+Get images from MCP tools\n+.\n+The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (re\n+TLS handshake errors\n+.\n+Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any\n+Plugins API\n+code that treats the newest version as served. See\n+Versions and the served version\n+.\n-beta header for significantly faster output token generation at premium pricing. Pricing, rate limits, and access are the same as for Opus 4.6 fast mode; interested customers should join the\n-waitlist\n-.\n+beta header for significantly faster output token generation at premium pricing. Pricing, rate limits, and waitlist access are the same as for Claude Opus 4.6 fast mode.\n-parameter. Fast mode is up to 2.5x as fast at premium pricing. Interested customers should join the\n-fast mode waitlist\n-.\n+parameter. Fast mode is up to 2.5x as fast at premium pricing. Access at launch is through a waitlist.\n+December 18, 2026\n-Claude Platform Docs\n+Claude\n+Platform Docs",
+    "snippet_full": "",
+    "diff": {
+      "added": 24,
+      "removed": 8,
+      "churn": 32
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: pricing/quota"
+    ],
+    "summary_ja": "",
+    "pubDate": "Sat, 19 Dec 2026 03:25:42 GMT",
+    "run_at": "2026-12-19T03:25:41Z",
+    "run_id": "4e5dc624badd4f1aacf5fd3e3e076e9c"
+  },
+  {
+    "id": "10e6e6aa4e676c676437f7433570898f69204e13",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: How a small wealth firm puts ChatGPT, Codex, and dots to work\n+link: https://openai.com/business/customer-stories/abundance-wealth-counselors\n+id: https://openai.com/business/customer-stories/abundance-wealth-counselors\n+date: Fri, 18 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Qodo reviews code 1.5x as fast with 50% fewer tokens\n+link: https://openai.com/business/customer-stories/qodo\n+id: https://openai.com/business/customer-stories/qodo\n+title: From better models to faster inference with Etched\n+link: https://openai.com/index/faster-inference-with-etched\n+id: https://openai.com/index/faster-inference-with-etched",
+    "snippet_full": "+title: How a small wealth firm puts ChatGPT, Codex, and dots to work\n+link: https://openai.com/business/customer-stories/abundance-wealth-counselors\n+id: https://openai.com/business/customer-stories/abundance-wealth-counselors\n+date: Fri, 18 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Qodo reviews code 1.5x as fast with 50% fewer tokens\n+link: https://openai.com/business/customer-stories/qodo\n+id: https://openai.com/business/customer-stories/qodo\n+date: Fri, 18 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: From better models to faster inference with Etched\n+link: https://openai.com/index/faster-inference-with-etched\n+id: https://openai.com/index/faster-inference-with-etched\n+date: Fri, 18 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: How we built Intelligent UI in ChatGPT\n+link: https://openai.com/index/how-we-built-intelligent-ui\n+id: https://openai.com/index/how-we-built-intelligent-ui\n+date: Fri, 18 Dec 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Staying in the loop: Measuring human oversight of agent-mediated AI research\n+link: https://openai.com/index/human-oversight-of-ai-research\n+id: https://openai.com/index/human-oversight-of-ai-research\n+date: Fri, 18 Dec 2026 11:30:00 GMT\n+body:\n+#ITEM\n+title: Introducing GPT-Live-1.2 with full-duplex video\n+link: https://openai.com/index/introducing-gpt-live-1-2\n+id: https://openai.com/index/introducing-gpt-live-1-2\n+date: Fri, 18 Dec 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Market beyond your means\n+link: https://openai.com/index/market-beyond-your-means\n+id: https://openai.com/index/market-beyond-your-means\n+date: Fri, 18 Dec 2026 00:00:00 GMT",
+    "diff": {
+      "added": 42,
+      "removed": 0,
+      "churn": 42
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Sat, 19 Dec 2026 03:25:41 GMT",
+    "run_at": "2026-12-19T03:25:41Z",
+    "run_id": "4e5dc624badd4f1aacf5fd3e3e076e9c"
+  },
+  {
+    "id": "5fdbda3bd5e1cb3088a2f0ba31fd0e3cf19f1982",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Prebuilt agents\n+Code review agent\n+CI diagnosis agent\n+Security review agent\n+Dec 18\n+Feature\n+gpt-live-1.2\n+v1/live/sessions\n+GPT-Live-1.2\n+accepts live video input during a voice conversation. Set\n+session.model\n+to\n+gpt-live-1.2\n+and\n+include video in your WebRTC offer\n+so callers can share their camera without restarting the call.\n+To use one of ten new\n+built-in voices\n+, set\n+session.audio.output.voice\n+when you create the session.\n+tanyang\n+and\n+bailin\n+for Mandarin Chinese\n+senda\n+and\n+lino\n+for Spanish (Spain)\n+yaz\n+and\n+orkun\n+for Turkish\n+sandeul\n+for Korean\n+aabha\n+for Indian English\n+yomna\n+and\n+nader",
+    "snippet_full": "",
+    "diff": {
+      "added": 99,
+      "removed": 29,
+      "churn": 128
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Sat, 19 Dec 2026 03:25:41 GMT",
+    "run_at": "2026-12-19T03:25:41Z",
+    "run_id": "4e5dc624badd4f1aacf5fd3e3e076e9c"
+  },
+  {
     "id": "565565e197808b2552d65b700e61803d6c078ca7",
     "impact": "High",
     "name": "Claude Platform Changelog",
@@ -935,64 +996,5 @@
     "pubDate": "Tue, 24 Nov 2026 07:51:23 GMT",
     "run_at": "2026-11-24T07:51:03Z",
     "run_id": "f0c0961ee6674f62a31be7e09c686435"
-  },
-  {
-    "id": "a2c0de51ad4fa899b8c743633733535e343f5660",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Richpanel helps companies automate 50% of support in 30 days\n+link: https://openai.com/business/customer-stories/richpanel-ai-customer-support\n+id: https://openai.com/business/customer-stories/richpanel-ai-customer-support\n+date: Mon, 23 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Connected intelligence for in-house legal\n+link: https://openai.com/business/learn/connected-intelligence-for-in-house-legal\n+id: https://openai.com/business/learn/connected-intelligence-for-in-house-legal\n+date: Mon, 23 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: OpenAI and Cisco introduce Shirudo\n+link: https://openai.com/index/introducing-shirudo\n+id: https://openai.com/index/introducing-shirudo\n+date: Mon, 23 Nov 2026 21:20:00 GMT\n+body:\n+#ITEM",
-    "snippet_full": "",
-    "diff": {
-      "added": 18,
-      "removed": 0,
-      "churn": 18
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Tue, 24 Nov 2026 07:51:04 GMT",
-    "run_at": "2026-11-24T07:51:03Z",
-    "run_id": "f0c0961ee6674f62a31be7e09c686435"
-  },
-  {
-    "id": "bf7e2b02d8ee2d22c9b3cbf190cdf7d45716cb5e",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "+Usage and cost\n+Building security review into your SDLC with Codex Security\n-Pushing voice agents further: inside four GPT-Live builds",
-    "snippet_full": "",
-    "diff": {
-      "added": 2,
-      "removed": 1,
-      "churn": 3
-    },
-    "score": 30,
-    "reasons": [
-      "Changelog: security/auth/policy"
-    ],
-    "summary_ja": "",
-    "pubDate": "Tue, 24 Nov 2026 07:51:04 GMT",
-    "run_at": "2026-11-24T07:51:03Z",
-    "run_id": "f0c0961ee6674f62a31be7e09c686435"
-  },
-  {
-    "id": "e87392fe0ceb11cafda2d0f47fd8c6b8e5c4ecd6",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Perplexity and Intelligence\n+link: https://openai.com/index/perplexity-and-intelligence\n+id: https://openai.com/index/perplexity-and-intelligence\n+date: Sun, 22 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM",
-    "snippet_full": "",
-    "diff": {
-      "added": 6,
-      "removed": 0,
-      "churn": 6
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Mon, 23 Nov 2026 05:03:07 GMT",
-    "run_at": "2026-11-23T05:03:07Z",
-    "run_id": "05e83792de934c099b1293bbc20fdc3c"
   }
 ]

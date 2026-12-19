@@ -203,6 +203,12 @@ id: https://openai.com/ads/customers/vistaprint
 date: Mon, 09 Nov 2026 00:00:00 GMT
 body:
 #ITEM
+title: How a small wealth firm puts ChatGPT, Codex, and dots to work
+link: https://openai.com/business/customer-stories/abundance-wealth-counselors
+id: https://openai.com/business/customer-stories/abundance-wealth-counselors
+date: Fri, 18 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: Using GPT-4 to deliver a new customer service standard
 link: https://openai.com/business/customer-stories/ada
 id: https://openai.com/business/customer-stories/ada
@@ -351,6 +357,12 @@ title: Pillsbury is rethinking access to its collective legal knowledge
 link: https://openai.com/business/customer-stories/pillsbury
 id: https://openai.com/business/customer-stories/pillsbury
 date: Thu, 03 Dec 2026 08:00:00 GMT
+body:
+#ITEM
+title: Qodo reviews code 1.5x as fast with 50% fewer tokens
+link: https://openai.com/business/customer-stories/qodo
+id: https://openai.com/business/customer-stories/qodo
+date: Fri, 18 Dec 2026 00:00:00 GMT
 body:
 #ITEM
 title: How Revolut raises ambition without lowering the bar
@@ -3209,6 +3221,12 @@ id: https://openai.com/index/fanatics-streamline-fan-experience
 date: Mon, 26 Oct 2026 07:00:00 GMT
 body:
 #ITEM
+title: From better models to faster inference with Etched
+link: https://openai.com/index/faster-inference-with-etched
+id: https://openai.com/index/faster-inference-with-etched
+date: Fri, 18 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: Faster physics in Python
 link: https://openai.com/index/faster-physics-in-python
 id: https://openai.com/index/faster-physics-in-python
@@ -4169,6 +4187,12 @@ id: https://openai.com/index/how-two-settings-tripled-our-arc-agi-3-scores
 date: Wed, 29 Jul 2026 15:00:00 GMT
 body:
 #ITEM
+title: How we built Intelligent UI in ChatGPT
+link: https://openai.com/index/how-we-built-intelligent-ui
+id: https://openai.com/index/how-we-built-intelligent-ui
+date: Fri, 18 Dec 2026 08:00:00 GMT
+body:
+#ITEM
 title: How we detect frontier model misalignment
 link: https://openai.com/index/how-we-detect-frontier-model-misalignment
 id: https://openai.com/index/how-we-detect-frontier-model-misalignment
@@ -4215,6 +4239,12 @@ title: OpenAI and Hugging Face partner to address security incident during model
 link: https://openai.com/index/hugging-face-model-evaluation-security-incident
 id: https://openai.com/index/hugging-face-model-evaluation-security-incident
 date: Tue, 21 Jul 2026 07:00:00 GMT
+body:
+#ITEM
+title: Staying in the loop: Measuring human oversight of agent-mediated AI research
+link: https://openai.com/index/human-oversight-of-ai-research
+id: https://openai.com/index/human-oversight-of-ai-research
+date: Fri, 18 Dec 2026 11:30:00 GMT
 body:
 #ITEM
 title: OpenAI helps Hyatt advance AI among colleagues
@@ -4689,6 +4719,12 @@ title: Introducing GPT-Live
 link: https://openai.com/index/introducing-gpt-live
 id: https://openai.com/index/introducing-gpt-live
 date: Wed, 08 Jul 2026 00:00:00 GMT
+body:
+#ITEM
+title: Introducing GPT-Live-1.2 with full-duplex video
+link: https://openai.com/index/introducing-gpt-live-1-2
+id: https://openai.com/index/introducing-gpt-live-1-2
+date: Fri, 18 Dec 2026 08:00:00 GMT
 body:
 #ITEM
 title: Build more natural voice experiences with GPT‑Live‑1 in the API
@@ -5499,6 +5535,12 @@ title: New funding to build towards AGI
 link: https://openai.com/index/march-funding-updates
 id: https://openai.com/index/march-funding-updates
 date: Mon, 31 Mar 2025 15:00:00 GMT
+body:
+#ITEM
+title: Market beyond your means
+link: https://openai.com/index/market-beyond-your-means
+id: https://openai.com/index/market-beyond-your-means
+date: Fri, 18 Dec 2026 00:00:00 GMT
 body:
 #ITEM
 title: Sparking a more productive company with ChatGPT Enterprise

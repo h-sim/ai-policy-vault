@@ -181,6 +181,10 @@ Overview
 Quickstart
 Architecture
 Configuring Agents
+Prebuilt agents
+Code review agent
+CI diagnosis agent
+Security review agent
 Sessions
 Run and continue sessions
 Events and items
@@ -891,6 +895,59 @@ Upcoming deprecations can be found on the
 deprecations page
 .
 December, 2026
+Dec 18
+Feature
+gpt-live-1.2
+v1/live/sessions
+GPT-Live-1.2
+accepts live video input during a voice conversation. Set
+session.model
+to
+gpt-live-1.2
+and
+include video in your WebRTC offer
+so callers can share their camera without restarting the call.
+To use one of ten new
+built-in voices
+, set
+session.audio.output.voice
+when you create the session.
+tanyang
+and
+bailin
+for Mandarin Chinese
+senda
+and
+lino
+for Spanish (Spain)
+yaz
+and
+orkun
+for Turkish
+sandeul
+for Korean
+aabha
+for Indian English
+yomna
+and
+nader
+for Egyptian Arabic
+With
+Responses delegation
+, set
+session.delegation.responses.include_input_audio
+to
+true
+to send audio from the latest caller turn alongside the transcript.
+Set
+session.speech_eagerness
+at startup to give callers more time to finish (
+"low"
+) or encourage earlier replies (
+"high"
+). Omit it to keep the default,
+"medium"
+.
 Dec 15
 Feature
 v1/organization/webhook_endpoints
@@ -988,10 +1045,16 @@ Feature
 v1/organization
 v1/organization/service_tier_settings
 v1/organization/api_key_settings
-Use an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optional service tiers projects can use, and control creation of user-owned project API keys and service account API keys.
-Manage these settings through the
-Admin API
-, the
+Use an Admin API key to
+read
+and
+update
+your organization’s profile and settings. Set its display name and description, choose which
+optional service tiers
+projects can use, and control creation of
+user-owned project API keys and service account API keys
+.
+Manage these settings through the Admin API, the
 OpenAI CLI
 , supported
 OpenAI SDKs
@@ -1622,9 +1685,9 @@ Aug 4
 Feature
 Customers can now filter and group data by API key in the
 Usage and Costs dashboards
-. The
-Usage API
-and
+. The Usage API (for example,
+completion usage
+) and
 Costs API
 also support the API key dimension for programmatic reporting and analysis.
 July, 2026
@@ -1677,7 +1740,7 @@ gpt-5.6-terra
 gpt-5.6-luna
 v1/responses
 v1/chat/completions
-v1/batch
+v1/batches
 Released the
 GPT-5.6 model family
 , including GPT-5.6 Sol for frontier capability, GPT-5.6 Terra for a balance of intelligence and cost, and GPT-5.6 Luna for efficient, high-volume workloads. The
@@ -1775,7 +1838,7 @@ May 29
 Update
 v1/responses
 v1/chat/completions
-v1/batch
+v1/batches
 For organizations without ZDR enabled,
 prompt_cache_retention
 now defaults to
@@ -1899,7 +1962,7 @@ gpt-5.5
 gpt-5.5-pro
 v1/responses
 v1/chat/completions
-v1/batch
+v1/batches
 Released
 GPT-5.5
 , a new frontier model for complex professional work, to the Chat Completions and Responses API, and released
@@ -1939,7 +2002,7 @@ Feature
 gpt-image-2
 v1/images/generations
 v1/images/edits
-v1/batch
+v1/batches
 Released
 GPT Image 2
 , a state-of-the-art image generation model for image generation and editing. GPT Image 2 supports flexible image sizes, high-fidelity image inputs, token-based image pricing, and Batch API support with a 50% discount.
@@ -1991,7 +2054,7 @@ sora-2-pro
 v1/videos
 v1/videos/characters
 v1/videos/extensions
-v1/batch
+v1/batches
 Expanded the Sora API with reusable character references, longer generations up to
 20
 seconds,
@@ -2108,7 +2171,7 @@ gpt-image-1.5
 gpt-image-1
 gpt-image-1-mini
 chatgpt-image-latest
-v1/batch
+v1/batches
 Batch API
 is now supported for GPT Image models:
 gpt-image-1.5
@@ -2328,7 +2391,7 @@ Nov 20
 Feature
 v1/realtime
 Added support for DTMF key presses in the Realtime API. You can now receive DTMF events while using a Realtime sideband connection. See
-docs here
+input_audio_buffer.dtmf_event_received
 for more information.
 Nov 13
 Feature
@@ -2398,7 +2461,7 @@ gpt-image-1-mini
 sora-2
 sora-2-pro
 v1/responses
-v1/batch
+v1/batches
 v1/chat/completions
 v1/videos
 v1/realtime
@@ -2549,7 +2612,7 @@ Jun 10
 Feature
 o3-pro
 v1/responses
-v1/batch
+v1/batches
 Released
 o3-pro
 , a version of the
@@ -2689,7 +2752,7 @@ Mar 19
 Feature
 o1-pro
 v1/responses
-v1/batch
+v1/batches
 Released
 o1-pro
 , a version of the
@@ -2741,7 +2804,7 @@ Feature
 GPT-4.5
 v1/chat/completions
 v1/assistants
-v1/batch
+v1/batches
 Released a research preview of
 GPT-4.5
 —our largest and most capable chat model yet. GPT-4.5's high "EQ" and understanding of user intent make it better at creative tasks and agentic planning.
@@ -2773,9 +2836,11 @@ o1 model
 December, 2024
 Dec 18
 Feature
-Launched
-Admin API Key Rotations
-, enabling customers to programmatically rotate their admin api keys.
+Customers can now rotate Admin API keys programmatically.
+Create a new key
+, switch to it, and
+delete the old key
+.
 Updated
 Admin API Invites
 , enabling customers to programmatically invite users to projects at the same time they are invited to organizations.
@@ -2806,7 +2871,7 @@ for o1 models.
 Added
 developer
 message role
-for o1 model. Note that o1-preview and o1-mini do not support system or developer messages.
+for the o1 model. Note that o1-preview and o1-mini do not support system or developer messages.
 Launched Preference Fine-tuning using
 Direct Preference Optimization (DPO)
 .
@@ -2820,9 +2885,11 @@ Python SDK
 .
 Dec 4
 Feature
-Launched
-Usage API
-, enabling customers to programmatically query activities and spending across OpenAI APIs.
+Launched the Usage API to query activity and spending across OpenAI APIs, including
+completion usage
+and
+costs
+.
 November, 2024
 Nov 20
 Update
@@ -2990,9 +3057,13 @@ fine-tuned models to the Batch API
 .
 May 6
 Update
-Added
+Added the
 stream_options: {"include_usage": true}
-parameter to the Chat Completions and Completions APIs. Setting this gives developers access to usage stats when using streaming.
+parameter to the
+Chat Completions
+and
+Completions
+APIs. Setting this gives developers access to usage stats when using streaming.
 May 2
 Update
 Added
@@ -3091,8 +3162,7 @@ Added
 logprobs
 and
 top_logprobs
-parameters
-to the Chat Completions API
+parameters to the Chat Completions API
 Dec 14
 Update
 Changed
