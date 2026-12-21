@@ -1,5 +1,26 @@
 [
   {
+    "id": "918ea53204e878f77653ef3e32bbe71c7e3203c8",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "-Fallback for fast mode requests\n+Fallback with fast mode\n-How refusals are billed\n+Refusals and fallback pricing\n-Progress updates between tool calls\n+Progress updates\n-Thinking output on Claude Fable 5 and Claude Mythos 5\n+Display defaults by model\n-Controlling thinking display\n+Display values",
+    "snippet_full": "",
+    "diff": {
+      "added": 5,
+      "removed": 5,
+      "churn": 10
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: pricing/quota"
+    ],
+    "summary_ja": "",
+    "pubDate": "Mon, 21 Dec 2026 03:28:06 GMT",
+    "run_at": "2026-12-21T03:28:05Z",
+    "run_id": "66a0f27048a8403b9f91ba825073c8bf"
+  },
+  {
     "id": "307cdd1d04f5083463b63d312f8660ae13bb9ce1",
     "impact": "Medium",
     "name": "Claude Platform Changelog",
@@ -975,26 +996,5 @@
     "pubDate": "Wed, 25 Nov 2026 06:24:08 GMT",
     "run_at": "2026-11-25T06:24:08Z",
     "run_id": "a30f59a89cec4ecf9e6fd846c98225a0"
-  },
-  {
-    "id": "16aa4caefdf50edef5b55000814d391f78b9dd96",
-    "impact": "Breaking",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+November 23, 2026\n+We announced the deprecation of the Claude Opus 4.5 model (\n+claude-opus-4-5-20251101\n+and\n+claude-opus-4-5\n+), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See\n+Migrating from Claude Opus 4.5 or earlier\n+. To check which dates apply on other platforms, see\n+Model deprecations\n+.\n+We’ve launched\n+Enterprise Frontier Safeguards\n+(EFS) in beta on Claude Platform\n+,\n+Claude Platform on AWS\n+, and Claude Models on Google Cloud (Anthropic managed)\n+. EFS is Zero Data Retention (ZDR) for eligible organizations that use\n+Claude’s most capable models\n+. Anthropic doesn’t retain your prompts and responses. Encrypted copies of them, called Sealed Safety Data, go to a bucket in your own cloud account. A workspace on Anthropic-managed storage isn’t on\n+Setup guide\n+.\n+We’ve added two event types to\n+organization webhooks\n+, which are in beta. We send\n+external_storage.failed\n+when a bucket that you use as\n+customer-owned storage\n+fails our daily check, and\n+external_storage.recovered\n+when it passes again.\n+November 23, 2026",
-    "snippet_full": "",
-    "diff": {
-      "added": 31,
-      "removed": 0,
-      "churn": 31
-    },
-    "score": 80,
-    "reasons": [
-      "Changelog: breaking/deprecate/removed"
-    ],
-    "summary_ja": "",
-    "pubDate": "Tue, 24 Nov 2026 07:51:23 GMT",
-    "run_at": "2026-11-24T07:51:03Z",
-    "run_id": "f0c0961ee6674f62a31be7e09c686435"
   }
 ]
