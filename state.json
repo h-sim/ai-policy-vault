@@ -1,5 +1,65 @@
 [
   {
+    "id": "b5f067cbdf3f2528b8c2f8d5a72805012b8b3d3a",
+    "impact": "Breaking",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "-Claude Opus 5.5 For long-running agentic coding and knowledge work\n-Claude Sonnet 5.5 The best combination of speed and intelligence\n+Claude Opus 5.6 For long-running agentic coding and knowledge work\n+Claude Sonnet 5.6 The best combination of speed and intelligence\n+Claude Academy enrollments\n+December 21, 2026\n+We’ve launched\n+Claude Opus 5.6\n+(\n+claude-opus-5-6\n+), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API,\n+Amazon Bedrock (\n+bedrock-runtime\n+)\n+,\n+Claude Platform on AWS\n+,\n+Claude Models on Google Cloud (Anthropic managed)\n+,\n+Claude Models on Google Cloud (Google managed)\n+, and\n+Claude in Microsoft Foundry\n+. To get started, see\n+What’s new in Claude Opus 5.6\n+and\n+Prompting Claude Opus 5.6\n+.\n+Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR). If you use ZDR or a cloud platform,\n+check that you meet the data retention requirement\n+.\n+Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages. On the new model,\n+thinking summaries arrive after the reasoning ends\n+, so if you show them live, add another progress indicator. Before you switch, work through the\n+Claude Opus 5.6 migration checklist\n+.\n+We’ve launched\n+Claude Sonnet 5.6\n+(\n+claude-sonnet-5-6\n+), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API,",
+    "snippet_full": "",
+    "diff": {
+      "added": 122,
+      "removed": 24,
+      "churn": 146
+    },
+    "score": 110,
+    "reasons": [
+      "Changelog: breaking/deprecate/removed",
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Tue, 22 Dec 2026 05:02:43 GMT",
+    "run_at": "2026-12-22T05:02:39Z",
+    "run_id": "2f66a71547ef4c5ca9a432ea0298bf90"
+  },
+  {
+    "id": "fe36b87e0528c31f10439ed1750c077d70a5762d",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: Hebbia gets the right answer in 40% fewer steps with GPT-6.3\n+link: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra\n+id: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra\n+date: Mon, 21 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Firmware Vulnerability Research With Codex\n+link: https://openai.com/business/learn/firmware-vulnerability-research-with-codex\n+id: https://openai.com/business/learn/firmware-vulnerability-research-with-codex\n+date: Thu, 10 Dec 2026 00:00:00 GMT\n+title: GPT-Ada helps physicists make progress on decades-old problems\n+link: https://openai.com/index/gpt-ada-physics",
+    "snippet_full": "+title: Hebbia gets the right answer in 40% fewer steps with GPT-6.3\n+link: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra\n+id: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra\n+date: Mon, 21 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: Firmware Vulnerability Research With Codex\n+link: https://openai.com/business/learn/firmware-vulnerability-research-with-codex\n+id: https://openai.com/business/learn/firmware-vulnerability-research-with-codex\n+date: Thu, 10 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: GPT-Ada helps physicists make progress on decades-old problems\n+link: https://openai.com/index/gpt-ada-physics\n+id: https://openai.com/index/gpt-ada-physics\n+date: Mon, 21 Dec 2026 06:00:00 GMT\n+body:\n+#ITEM\n+title: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak\n+link: https://openai.com/index/introducing-gpt-6-2-cyber\n+id: https://openai.com/index/introducing-gpt-6-2-cyber\n+date: Mon, 21 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: The next generation of game development\n+link: https://openai.com/index/next-generation-game-development\n+id: https://openai.com/index/next-generation-game-development\n+date: Mon, 21 Dec 2026 05:44:00 GMT\n+body:\n+#ITEM\n+title: Introducing OpenAI Voyager\n+link: https://openai.com/index/voyager\n+id: https://openai.com/index/voyager\n+date: Mon, 21 Dec 2026 14:00:00 GMT\n+body:\n+#ITEM",
+    "diff": {
+      "added": 36,
+      "removed": 0,
+      "churn": 36
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Tue, 22 Dec 2026 05:02:40 GMT",
+    "run_at": "2026-12-22T05:02:39Z",
+    "run_id": "2f66a71547ef4c5ca9a432ea0298bf90"
+  },
+  {
+    "id": "22ba2b5a22c8744fe1a88e5d54fe337fd0fba678",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+Get started\n+OpenAI-hosted setup\n+Targets\n+Evals\n+Red team scans\n+Findings and reports\n+Web-based agent collaboration with dots\n-How I stay in the flow with Ultrafast\n+Copy Page\n+What’s new\n+Share live video in a voice session\n+Set\n+session.model\n+to\n+gpt-live-1.2\n+and\n+add video to your WebRTC connection\n+. Ask the model a question about what’s on camera.\n+Test an organization webhook\n+Use an Admin API key to\n+create an organization webhook endpoint\n+and\n+send a test event\n+. Read\n+status_code\n+to check how your server responded.\n+Have an evaluator check an agent’s work\n+In the Agents API public beta,\n+set a session outcome\n+with criteria the evaluator can check. Set\n+outcome.max_iterations\n+to\n+2\n+to allow one revision if the first verdict is\n+needs_revision\n+.\n+GPT-6.3 Astra\n+Send a recording to the Responses API and ask what happened between two lines of dialogue. GPT-6.3 Astra can hear sounds a transcript leaves out. For video, add the\n+video_read\n+tool so the model can inspect individual frames.",
+    "snippet_full": "",
+    "diff": {
+      "added": 454,
+      "removed": 1,
+      "churn": 455
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Tue, 22 Dec 2026 05:02:40 GMT",
+    "run_at": "2026-12-22T05:02:39Z",
+    "run_id": "2f66a71547ef4c5ca9a432ea0298bf90"
+  },
+  {
     "id": "918ea53204e878f77653ef3e32bbe71c7e3203c8",
     "impact": "Medium",
     "name": "Claude Platform Changelog",
@@ -937,64 +997,5 @@
     "pubDate": "Tue, 01 Dec 2026 13:29:33 GMT",
     "run_at": "2026-12-01T13:29:13Z",
     "run_id": "1968d9960d2d44e8a7be1632ca629dc2"
-  },
-  {
-    "id": "017e1658e0726d7e6da47a7690222d7dcac66079",
-    "impact": "Medium",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+A fix is live for an undercount of web searches in the\n+List User Activity\n+Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.\n+endpoint of the\n+Claude Enterprise Analytics API\n+. The top-level\n+web_search_count\n+did not count every search tool that Claude uses in chats, so it left out some searches. It now includes them, so it can be higher. Most of the added searches come from\n+Chat and Cowork unified\n+.\n+The web search fix applies to data for November 17, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.\n+A fix is live for an undercount in the\n+Get Connector Usage\n+Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.\n+endpoint of the\n+Claude Enterprise Analytics API\n+. In chats that the\n+session counting change\n+reached,\n+individual_auth_distinct_user_count\n+and\n+managed_auth_distinct_user_count\n+left out users who used a connector. For most organizations, these counts now include most of those users. They can be higher, and can show a number where they used to be\n+null\n+.\n+The connector fix applies to data for November 19, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.\n+On November 24, 2026, a fix for an undercount of project activity in the\n+Claude Enterprise Analytics API\n+will go live. The\n+Get Chat Project Usage\n+Preview with links to the API reference available — press Tab until focus enters the card, Escape to return.\n+endpoint leaves out some messages in project chats. One example is messages sent after a chat moves into a Cowork cloud session. After the fix, it will count most of those messages.\n+message_count\n+,\n+distinct_conversation_count\n+, and\n+distinct_user_count\n+can then be higher, and more projects can appear in the results.\n+The\n+List User Activity",
-    "snippet_full": "",
-    "diff": {
-      "added": 158,
-      "removed": 0,
-      "churn": 158
-    },
-    "score": 30,
-    "reasons": [
-      "Changelog: security/auth/policy"
-    ],
-    "summary_ja": "",
-    "pubDate": "Wed, 25 Nov 2026 06:24:09 GMT",
-    "run_at": "2026-11-25T06:24:08Z",
-    "run_id": "a30f59a89cec4ecf9e6fd846c98225a0"
-  },
-  {
-    "id": "02a5d59b549d19412fec007bb78bc6cda20621ed",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Clay helps sales teams win with Codex and ChatGPT\n+link: https://openai.com/business/customer-stories/clay-plugins-openai\n+id: https://openai.com/business/customer-stories/clay-plugins-openai\n+date: Tue, 24 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: How iFood scales coding agents across 15,000 repositories\n+link: https://openai.com/business/customer-stories/ifood\n+id: https://openai.com/business/customer-stories/ifood\n+title: How Intentful uses dots to make more time for growth\n+link: https://openai.com/business/customer-stories/intentful-dots\n+id: https://openai.com/business/customer-stories/intentful-dots",
-    "snippet_full": "+title: Clay helps sales teams win with Codex and ChatGPT\n+link: https://openai.com/business/customer-stories/clay-plugins-openai\n+id: https://openai.com/business/customer-stories/clay-plugins-openai\n+date: Tue, 24 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: How iFood scales coding agents across 15,000 repositories\n+link: https://openai.com/business/customer-stories/ifood\n+id: https://openai.com/business/customer-stories/ifood\n+date: Tue, 24 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: How Intentful uses dots to make more time for growth\n+link: https://openai.com/business/customer-stories/intentful-dots\n+id: https://openai.com/business/customer-stories/intentful-dots\n+date: Tue, 24 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: GPT-6 models demonstrate intrinsic protein-design capabilities\n+link: https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities\n+id: https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities\n+date: Tue, 24 Nov 2026 13:00:00 GMT\n+body:\n+#ITEM\n+title: Searching for distant planets with Astra\n+link: https://openai.com/index/searching-for-distant-planets-with-astra\n+id: https://openai.com/index/searching-for-distant-planets-with-astra\n+date: Tue, 24 Nov 2026 11:00:00 GMT\n+body:\n+#ITEM",
-    "diff": {
-      "added": 30,
-      "removed": 0,
-      "churn": 30
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Wed, 25 Nov 2026 06:24:08 GMT",
-    "run_at": "2026-11-25T06:24:08Z",
-    "run_id": "a30f59a89cec4ecf9e6fd846c98225a0"
-  },
-  {
-    "id": "228676bcc61a5651ced26764018fbd58e878b3d8",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "+Production monitoring with Codex\n-Securing persistent agents like OpenClaw at OpenAI\n+Nov 24\n+Update\n+chat-latest\n+Updated the\n+chat-latest\n+snapshot, which points to the latest model available in ChatGPT for Plus, Pro, Business and Enterprise users. We recommend leveraging the\n+GPT-6.2 model family\n+for production API usage, but feel free to use this model to test the latest improvements for chat use cases. The underlying model snapshot will be regularly updated. Read more\n+here\n+.\n+Nov 24\n+Feature\n+gpt-6.2-astra-healthcare\n+gpt-6.2-sol-healthcare\n+gpt-6-astra-healthcare\n+gpt-6.1-sol-healthcare\n+v1/responses\n+Released\n+Healthcare model configurations\n+for the Responses API, pairing select OpenAI models with a harness tailored to clinical questions. When the model uses\n+web search\n+, it searches a dedicated index of medical sources.",
-    "snippet_full": "",
-    "diff": {
-      "added": 23,
-      "removed": 1,
-      "churn": 24
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Wed, 25 Nov 2026 06:24:08 GMT",
-    "run_at": "2026-11-25T06:24:08Z",
-    "run_id": "a30f59a89cec4ecf9e6fd846c98225a0"
   }
 ]

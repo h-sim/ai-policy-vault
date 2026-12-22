@@ -302,6 +302,12 @@ Accuracy optimization
 Evaluation
 Evaluation best practices
 Promptfoo
+Get started
+OpenAI-hosted setup
+Targets
+Evals
+Red team scans
+Findings and reports
 Cost and throughput
 Cost optimization
 Prompt caching
@@ -789,11 +795,11 @@ Docs
 Showcase
 All posts
 Recent
+Web-based agent collaboration with dots
 Building a photorealistic browser game with GPT-6.3 Astra
 Evaluating and tuning GPT-Live conversations with Audio Understanding
 Production monitoring with Codex
 Building security review into your SDLC with Codex Security
-How I stay in the flow with Ultrafast
 Topics
 General
 API
@@ -891,10 +897,457 @@ Migrate from Evals
 Assistants API
 Migration guide
 Changelog
+Copy Page
+What’s new
+Share live video in a voice session
+Set
+session.model
+to
+gpt-live-1.2
+and
+add video to your WebRTC connection
+. Ask the model a question about what’s on camera.
+Test an organization webhook
+Use an Admin API key to
+create an organization webhook endpoint
+and
+send a test event
+. Read
+status_code
+to check how your server responded.
+Have an evaluator check an agent’s work
+In the Agents API public beta,
+set a session outcome
+with criteria the evaluator can check. Set
+outcome.max_iterations
+to
+2
+to allow one revision if the first verdict is
+needs_revision
+.
+GPT-6.3 Astra
+Send a recording to the Responses API and ask what happened between two lines of dialogue. GPT-6.3 Astra can hear sounds a transcript leaves out. For video, add the
+video_read
+tool so the model can inspect individual frames.
+Start building with GPT-6.3 Astra →
+Find an interruption with audio understanding
+Ask GPT-6.3 Astra what interrupted a speaker, then check the timestamp against the recording.
+Try the audio request
+Download the
+sample MP3
+and
+upload it
+with
+purpose=user_data
+. Copy the returned file ID.
+Replace
+file-abc123
+with that ID and send this body to
+POST /v1/responses
+:
+{
+"model"
+:
+"gpt-6.3-astra"
+,
+"input"
+: [
+{
+"role"
+:
+"user"
+,
+"content"
+: [
+{
+"type"
+:
+"input_audio"
+,
+"file_id"
+:
+"file-abc123"
+},
+{
+"type"
+:
+"input_text"
+,
+"text"
+:
+"What sound interrupted the speaker? Give the time and describe what happened next."
+}
+]
+}
+]
+}
+Read the answer in the assistant message.
+Play the clip
+and check the timing: a doorbell rings about four seconds in, and the speaker pauses.
+For a follow-up, reuse the file ID with a new question.
+Delete the file
+when you’re done.
+Check the frames returned by video understanding
+Find the first bounce in a tennis rally and check which frames GPT-6.3 Astra saw around that time.
+Inspect a video request and its frames
+Download the MP4 from the
+video guide
+and
+upload it
+with
+purpose=user_data
+. The rally is AI-generated.
+Replace
+file-abc123
+with the video file ID and send this body to
+POST /v1/responses
+. Set
+execution
+to
+server
+on both the tool and the video reference.
+{
+"model"
+:
+"gpt-6.3-astra"
+,
+"tools"
+: [{
+"type"
+:
+"video_read"
+,
+"execution"
+:
+"server"
+}],
+"input"
+: [
+{
+"role"
+:
+"user"
+,
+"content"
+: [
+{
+"type"
+:
+"input_video_reference"
+,
+"execution"
+:
+"server"
+,
+"file_id"
+:
+"file-abc123"
+},
+{
+"type"
+:
+"input_text"
+,
+"text"
+:
+"Find the first visible bounce. Give its time and describe where the ball landed. If you can’t tell, say why."
+}
+]
+}
+]
+}
+In
+output
+, find the
+video_read_call
+items. For each frame request, compare
+start_seconds
+and
+end_seconds
+with the bounce time in the answer. Match the call to its
+video_read_call_output
+by
+call_id
+. Look in
+output.frames
+on the result and read each frame’s
+timestamp_seconds
+. If the result is missing or contains only a diagnostic message, you can’t verify frame coverage.
+A requested interval doesn’t show which frames came back. If the bounce falls between samples,
+ask for a closer look
+and check the result against the clip.
+Delete the file
+when you’re done.
+Test a tournament schedule with persistent reasoning
+Ask GPT-6.3 Astra for a 28-match tennis schedule, then check that each player changes courts every round and never faces the same opponent twice.
+Generate and check a schedule
+In the
+persistent reasoning beta
+, use the hosted
+clock
+tool and omit
+reasoning.effort
+. The only supported deadline is
+24h
+. The model can finish sooner, but it can also use more tokens than a standard request.
+Compare costs
+before running a longer task.
+Send this body to
+POST /v1/responses
+:
+{
+"model"
+:
+"gpt-6.3-astra"
+,
+"background"
+:
+true
+,
+"input"
+:
+"Schedule eight players A through H for seven rounds of singles. Each player plays once per round and faces every opponent once. Each player must use all four courts, never the same court in consecutive rounds. Check your schedule. Return one row per round, with four pairs in court order, like AB CD EF GH."
+,
+"tools"
+: [{
+"type"
+:
+"clock"
+}],
+"reasoning"
+: {
+"experimental"
+: {
+"persistent"
+: {
+"deadline"
+:
+"24h"
+} } }
+}
+Save the response ID. While the status is
+queued
+or
+in_progress
+,
+poll
+with
+GET /v1/responses/{response_id}
+. If the
+deadline expires
+, check for
+incomplete_details.reason
+set to
+reasoning_deadline_exceeded
+.
+When the status is
+completed
+, check the schedule in the assistant message. Each row should contain A through H exactly once. Sort the letters in each pair so
+BA
+and
+AB
+count as the same match. You should have 28 distinct pairs. Track each player’s court number by round. All four courts should appear, with no consecutive repeats.
+Set a monthly spend limit on one API key
+Use the Admin API to set a $100 monthly limit on a test key without changing the production key in the same project.
+Set the limit with the Admin API
+Get the test key’s ID from
+List project API keys
+. Use the ID, not the secret key, in the URL.
+With an
+Admin API key
+that can write project API keys, send this body to
+POST /v1/organization/projects/{project_id}/api_keys/{api_key_id}
+. Set
+threshold_amount
+in cents.
+{
+"spend_limit"
+: {
+"threshold_amount"
+:
+10000
+,
+"currency"
+:
+"USD"
+,
+"interval"
+:
+"month"
+}
+}
+Check that the returned key has
+spend_limit.threshold_amount
+set to
+10000
+. An
+inactive
+enforcement status means the key isn’t blocked, not that the limit is off.
+When
+spend_limit.enforcement.status
+is
+enforcing
+, requests using the test key return HTTP 429 with
+api_key_spend_limit_exceeded
+. Enforcement can lag, so spending can exceed the limit.
+Project and organization limits
+still apply to both keys.
+You can also
+set the limit in the dashboard
+or
+restore traffic after a 429
+.
+Choose a discounted completion window in the Responses API
+Set
+background_options.completion_window
+to
+8h
+for a 40% discount on Standard token rates for a background request.
+Submit and poll a background request
+For a review that can wait until morning, send this body to
+POST /v1/responses
+:
+{
+"model"
+:
+"gpt-6.3-astra"
+,
+"input"
+:
+"Review this Python function for edge cases: def mean(xs): return sum(xs) / len(xs)"
+,
+"background"
+:
+true
+,
+"background_options"
+: {
+"completion_window"
+:
+"8h"
+},
+"service_tier"
+:
+"default"
+}
+Save the returned
+id
+. While
+status
+is
+queued
+or
+in_progress
+,
+poll
+with
+GET /v1/responses/{response_id}
+instead of submitting the review again.
+When
+status
+is
+completed
+, read the review from
+output
+. Check whether the review identifies the division by zero when the list is empty. To skip polling,
+subscribe to response webhooks
+.
+Choose
+2h
+for a 30% discount. The window is a completion target, not a guarantee. Both options are in public beta on
+supported models
+and require Standard processing without streaming. See
+window pricing
+.
+Trace a spending spike to a project and API key
+Compare request counts and token usage to tell whether your app sent more requests or used more tokens per request.
+Compare two days of usage and costs
+In
+Organization analytics
+, select the day spending rose and the preceding day. Use the same dates for spend and usage.
+On
+Usage
+, select
+All projects
+and group by
+Project
+. Select the project with the increase, then use
+Filters
+to narrow the results by
+Models
+and
+API keys
+.
+Compare the same model and key across both days. For example, if each day had 1,000 requests but input tokens rose from 2 million to 4 million, the average input per request doubled from 2,000 to 4,000 tokens. Check what your app added to the prompt or conversation history.
+For API reporting, use the same
+start_time
+and
+end_time
+for the usage and cost requests and set
+bucket_width
+to
+1d
+.
+For
+text generation usage
+, set
+group_by
+to
+["project_id", "api_key_id", "model"]
+. Divide
+input_tokens
+by
+num_model_requests
+when the request count is nonzero. Compare the same group across days so a shift in traffic between models doesn’t look like longer prompts.
+For
+organization costs
+, set
+group_by
+to
+["project_id", "api_key_id", "line_item"]
+. Check the amounts for that model’s line items.
+See
+dashboard filters and reporting permissions
+.
+Manage organization settings with the Admin API
+Use an Admin API key to
+read your organization’s settings
+. Check who can create project and service account keys before you change either policy.
+Get notified when a project’s error rate rises
+Create a health alert
+for one project. Choose
+Error rate
+, select HTTP 500, and set a 5% threshold over 15 minutes. Check who will receive the email.
+Break down API costs by line item
+Query the Costs API
+with
+group_by
+set to
+["line_item"]
+. Compare the returned amounts by model and token type where available.
+Compare healthcare model configurations
+Check
+eligibility and supported models
+for your organization. Web search for these configurations uses a dedicated index of medical sources.
+Test the latest ChatGPT snapshot
+Run a set of saved prompts with
+chat-latest
+and compare the results with your production model. Repeat the comparison when the snapshot changes.
+Close
+Full changelog
 Upcoming deprecations can be found on the
 deprecations page
 .
 December, 2026
+Dec 21
+Feature
+gpt-6.2-cyber
+v1/responses
+Organizations approved for
+GPT-6.2 Cyber
+can use the Responses API to investigate vulnerabilities in code and binaries and verify patches. If you already use GPT-6 Cyber,
+check access to the new model
+before switching.
 Dec 18
 Feature
 gpt-live-1.2

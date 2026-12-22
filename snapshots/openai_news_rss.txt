@@ -269,6 +269,12 @@ id: https://openai.com/business/customer-stories/hebbia
 date: Fri, 20 Nov 2026 00:00:00 GMT
 body:
 #ITEM
+title: Hebbia gets the right answer in 40% fewer steps with GPT-6.3
+link: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
+id: https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra
+date: Mon, 21 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: At Holiday Extras, dots get to work before anyone asks
 link: https://openai.com/business/customer-stories/holiday-extras-dots
 id: https://openai.com/business/customer-stories/holiday-extras-dots
@@ -519,6 +525,12 @@ title: Fine-tuning GPT-4o webinar
 link: https://openai.com/business/learn/fine-tuning-gpt-4o-webinar
 id: https://openai.com/business/learn/fine-tuning-gpt-4o-webinar
 date: Mon, 26 Aug 2024 00:00:00 GMT
+body:
+#ITEM
+title: Firmware Vulnerability Research With Codex
+link: https://openai.com/business/learn/firmware-vulnerability-research-with-codex
+id: https://openai.com/business/learn/firmware-vulnerability-research-with-codex
+date: Thu, 10 Dec 2026 00:00:00 GMT
 body:
 #ITEM
 title: GPT-5: Our best model for work
@@ -3827,6 +3839,12 @@ id: https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-c
 date: Tue, 24 Nov 2026 13:00:00 GMT
 body:
 #ITEM
+title: GPT-Ada helps physicists make progress on decades-old problems
+link: https://openai.com/index/gpt-ada-physics
+id: https://openai.com/index/gpt-ada-physics
+date: Mon, 21 Dec 2026 06:00:00 GMT
+body:
+#ITEM
 title: gpt-oss-120b & gpt-oss-20b Model Card
 link: https://openai.com/index/gpt-oss-model-card
 id: https://openai.com/index/gpt-oss-model-card
@@ -4695,6 +4713,12 @@ title: Introducing GPT-6.2 Astra and Sol
 link: https://openai.com/index/introducing-gpt-6-2-astra-sol
 id: https://openai.com/index/introducing-gpt-6-2-astra-sol
 date: Tue, 17 Nov 2026 17:45:00 GMT
+body:
+#ITEM
+title: Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak
+link: https://openai.com/index/introducing-gpt-6-2-cyber
+id: https://openai.com/index/introducing-gpt-6-2-cyber
+date: Mon, 21 Dec 2026 00:00:00 GMT
 body:
 #ITEM
 title: Introducing GPT‑6.3 Astra
@@ -5907,6 +5931,12 @@ title: The next chapter of the Microsoft–OpenAI partnership
 link: https://openai.com/index/next-chapter-of-microsoft-openai-partnership
 id: https://openai.com/index/next-chapter-of-microsoft-openai-partnership
 date: Tue, 28 Oct 2025 06:00:00 GMT
+body:
+#ITEM
+title: The next generation of game development
+link: https://openai.com/index/next-generation-game-development
+id: https://openai.com/index/next-generation-game-development
+date: Mon, 21 Dec 2026 05:44:00 GMT
 body:
 #ITEM
 title: The next phase of enterprise AI
@@ -8679,6 +8709,12 @@ title: Virgin Atlantic sharpens customer journeys with ChatGPT Work
 link: https://openai.com/index/virgin-atlantic/chatgpt-work
 id: https://openai.com/index/virgin-atlantic/chatgpt-work
 date: Mon, 10 Aug 2026 00:00:00 GMT
+body:
+#ITEM
+title: Introducing OpenAI Voyager
+link: https://openai.com/index/voyager
+id: https://openai.com/index/voyager
+date: Mon, 21 Dec 2026 14:00:00 GMT
 body:
 #ITEM
 title: Learning to play Minecraft with Video PreTraining

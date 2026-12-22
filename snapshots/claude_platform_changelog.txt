@@ -22,8 +22,8 @@ Messages API Direct access to the models
 Managed Agents Agents that run on managed infrastructure
 Latest models
 Claude Fable 5.2 For demanding reasoning and long-horizon agentic work
-Claude Opus 5.5 For long-running agentic coding and knowledge work
-Claude Sonnet 5.5 The best combination of speed and intelligence
+Claude Opus 5.6 For long-running agentic coding and knowledge work
+Claude Sonnet 5.6 The best combination of speed and intelligence
 Claude Haiku 5.5 For high-volume, latency-sensitive tasks such as classification, extraction, and routing
 Start here
 Administering Claude
@@ -33,6 +33,7 @@ Admin API
 Workspaces
 User management
 Plugins API
+Claude Academy enrollments
 Claude Tag API
 Organization webhooks (beta)
 Linked cloud accounts
@@ -167,6 +168,112 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+December 21, 2026
+We’ve launched
+Claude Opus 5.6
+(
+claude-opus-5-6
+), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API,
+Amazon Bedrock (
+bedrock-runtime
+)
+,
+Claude Platform on AWS
+,
+Claude Models on Google Cloud (Anthropic managed)
+,
+Claude Models on Google Cloud (Google managed)
+, and
+Claude in Microsoft Foundry
+. To get started, see
+What’s new in Claude Opus 5.6
+and
+Prompting Claude Opus 5.6
+.
+Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR). If you use ZDR or a cloud platform,
+check that you meet the data retention requirement
+.
+Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages. On the new model,
+thinking summaries arrive after the reasoning ends
+, so if you show them live, add another progress indicator. Before you switch, work through the
+Claude Opus 5.6 migration checklist
+.
+We’ve launched
+Claude Sonnet 5.6
+(
+claude-sonnet-5-6
+), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API,
+Amazon Bedrock (
+bedrock-runtime
+)
+,
+Claude Platform on AWS
+,
+Claude Models on Google Cloud (Anthropic managed)
+,
+Claude Models on Google Cloud (Google managed)
+, and
+Claude in Microsoft Foundry
+. To get started, see
+What’s new in Claude Sonnet 5.6
+and
+Prompting Claude Sonnet 5.6
+.
+On Claude Sonnet 5.6, thinking is always on and the default
+effort
+is
+medium
+. If you rely on Claude Sonnet 5.5’s
+high
+default, test several levels and set one explicitly.
+Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages. On the new model,
+thinking summaries arrive after the reasoning ends
+, so if you show them live, add another progress indicator. Before you switch, work through the
+Claude Sonnet 5.6 migration checklist
+.
+On models later than Claude 5.5, a response with
+structured outputs
+or
+strict tool calls
+can stop with the new stop reason
+schema_enforcement_failed
+. It means that the output never matched your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see
+Structured outputs on later models
+.
+Claude Enterprise organizations can now use the Admin API to read which members took which
+Claude Academy
+courses and who completed them. The endpoint takes an Enterprise Admin API key with the
+read:academy
+scope. It isn’t available to organizations with HIPAA readiness enabled. See
+Read Claude Academy enrollments with the Admin API
+.
+On
+Claude Models on Google Cloud (Anthropic managed)
+, we’ve launched
+fast mode
+for Claude Opus 5.6. To get faster output at
+premium pricing
+, set
+speed: "fast"
+.
+On
+Claude Models on Google Cloud (Google managed)
+, we’ve launched
+fast mode
+for Claude Opus 5.6. To get faster output at premium pricing, set
+speed: "fast"
+on a Messages API request.
+Google Cloud sets the prices
+.
+We’ve launched
+thinking titles
+in beta on Claude 4 and later models. These short status lines show your users what Claude is working on while it thinks. To get them in place of the thinking summary, set
+thinking.display
+to
+"titles"
+on a streaming request with the
+thinking-display-titles-2026-12-01
+beta header.
 December 18, 2026
 We’ve launched images from MCP tools in beta for the MCP connector. With the
 mcp-client-2026-11-21
@@ -467,9 +574,7 @@ We’ve retired the Claude Sonnet 4.5 model (
 claude-sonnet-4-5-20250929
 and
 claude-sonnet-4-5
-) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See
-Migrating from Claude Sonnet 4.5 or earlier
-. To check which dates apply on other platforms, see
+) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. To check which dates apply on other platforms, see
 Model deprecations
 .
 The
@@ -496,8 +601,6 @@ speed
 from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep
 speed: "fast"
 . See
-Migrating to Claude Opus 5.5 from Claude Opus 4.8
-and
 Availability of fast mode
 .
 In Claude Managed Agents, update each agent that sets
@@ -580,9 +683,7 @@ We announced the deprecation of the Claude Opus 4.5 model (
 claude-opus-4-5-20251101
 and
 claude-opus-4-5
-), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See
-Migrating from Claude Opus 4.5 or earlier
-. To check which dates apply on other platforms, see
+), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. To check which dates apply on other platforms, see
 Model deprecations
 .
 We’ve launched
@@ -1318,13 +1419,11 @@ types
 any
 and
 tool
-) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Google Cloud, the earlier
+) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Claude Models on Google Cloud (Google managed), the earlier
 computer_20251124
 computer use tool isn’t accepted. The advisor tool rejects Claude Opus 4.8, Claude Opus 4.7, and Claude Sonnet 5 as advisors. See
-What’s new in Claude Sonnet 5.5
-for each change and the
-Claude Sonnet 5.5 migration guide
-for before-and-after requests. For model-specific prompting patterns, see
+Claude Sonnet 5.5
+for specifications. For model-specific prompting patterns, see
 Prompting Claude Sonnet 5.5
 .
 Thinking blocks that Claude Sonnet 5.5 produces work only in the account that produced them, or in an account linked to it. When another account sends one of these blocks, the API drops the block before the model sees it, and the request succeeds. Blocks from earlier models aren’t affected. See
@@ -1400,7 +1499,7 @@ Claude Opus 5.5
 claude-opus-5-5
 ), a model for long-running agentic coding and knowledge work. It has a
 1M token context window
-by default, 128k max output tokens, and always-on
+, 128k max output tokens, and always-on
 adaptive thinking
 , at $4 / $20 USD per MTok (Claude Opus 5 is $5 / $25 USD). Claude Opus 5.5 is available on the Claude API,
 Claude in Amazon Bedrock
@@ -1411,8 +1510,8 @@ Claude Models on Google Cloud (Google managed)
 , and
 Claude in Microsoft Foundry
 . See
-What’s new in Claude Opus 5.5
-for capabilities, API changes, and migration guidance.
+Claude Opus 5.5
+for specifications.
 On Claude Opus 5.5, thinking can’t be disabled:
 thinking: {"type": "disabled"}
 and
@@ -1431,17 +1530,15 @@ also return a 400 error, as on Claude Fable 5.1; use
 auto
 with
 strict tool use
-. On the Claude API and Google Cloud,
+. On the Claude API and Claude Models on Google Cloud (Google managed),
 computer use
 on this model requires the
 computer_toolset_20260801
-toolset and the earlier
+toolset. The earlier
 computer_20251124
-tool returns a 400 error; on Amazon Bedrock,
+tool returns a 400 error there. On Amazon Bedrock,
 computer_20251124
-keeps working. See the
-Claude Opus 5.5 migration guide
-.
+keeps working.
 Fast mode
 (research preview) is available for Claude Opus 5.5 on the Claude API.
 Tools can now be defined inside a
@@ -3597,6 +3694,7 @@ Open as Markdown
 
 Share page
 Link copied
+December 21, 2026
 December 18, 2026
 December 17, 2026
 December 16, 2026
