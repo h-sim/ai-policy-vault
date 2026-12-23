@@ -168,6 +168,43 @@ complete CHANGELOG.md
 in the
 claude-code
 repository.
+December 22, 2026
+Claude Enterprise cost and usage reports can now have
+null
+in
+model
+,
+product
+, and
+context_window
+. This applies to data from November 1, 2026 (UTC), in the
+Usage and Cost Analytics API
+and the
+Claude Enterprise Analytics API
+. Update your integration to accept these values. See
+Working with the API
+.
+These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again and replace your saved rows.
+The
+Claude Tag API
+can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the
+experimental-claude-tag-2026-10-21
+beta header. Existing Enterprise Admin API keys with the
+write:claude_tag
+scope can make these changes. See
+Manage a Claude Tag Bundle’s credentials
+and
+Manage a Claude Tag Bundle’s domains
+.
+We’ve launched Resumable Messages in beta with the
+resumption-2026-10-08
+beta header. A response that stops at
+max_tokens
+, at the server timeout, or with
+pause_turn
+can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See
+Resumable Messages
+.
 December 21, 2026
 We’ve launched
 Claude Opus 5.6
@@ -231,14 +268,16 @@ thinking summaries arrive after the reasoning ends
 , so if you show them live, add another progress indicator. Before you switch, work through the
 Claude Sonnet 5.6 migration checklist
 .
-On models later than Claude 5.5, a response with
+In rare cases on models later than Claude 5.5, a response with
 structured outputs
 or
 strict tool calls
 can stop with the new stop reason
 schema_enforcement_failed
-. It means that the output never matched your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see
-Structured outputs on later models
+. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see
+Troubleshooting structured outputs
+and
+Nonstandard keywords
 .
 Claude Enterprise organizations can now use the Admin API to read which members took which
 Claude Academy
@@ -3694,6 +3733,7 @@ Open as Markdown
 
 Share page
 Link copied
+December 22, 2026
 December 21, 2026
 December 18, 2026
 December 17, 2026

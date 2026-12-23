@@ -1,5 +1,66 @@
 [
   {
+    "id": "996b75857d614f9404019f4ae4cf1934d2c12921",
+    "impact": "Medium",
+    "name": "Claude Platform Changelog",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+    "snippet": "+December 22, 2026\n+Claude Enterprise cost and usage reports can now have\n+null\n+in\n+model\n+,\n+product\n+, and\n+context_window\n+. This applies to data from November 1, 2026 (UTC), in the\n+Usage and Cost Analytics API\n+and the\n+Claude Enterprise Analytics API\n+. Update your integration to accept these values. See\n+Working with the API\n+.\n+These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request\n+The\n+Claude Tag API\n+can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the\n+experimental-claude-tag-2026-10-21\n+beta header. Existing Enterprise Admin API keys with the\n+write:claude_tag\n+scope can make these changes. See\n+Manage a Claude Tag Bundle’s credentials\n+and\n+Manage a Claude Tag Bundle’s domains\n+.\n+We’ve launched Resumable Messages in beta with the\n+resumption-2026-10-08\n+beta header. A response that stops at\n+max_tokens\n+, at the server timeout, or with\n+pause_turn\n+can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See\n+Resumable Messages\n+.\n-On models later than Claude 5.5, a response with\n+In rare cases on models later than Claude 5.5, a response with\n-. It means that the output never matched your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see",
+    "snippet_full": "",
+    "diff": {
+      "added": 43,
+      "removed": 3,
+      "churn": 46
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Wed, 23 Dec 2026 04:18:41 GMT",
+    "run_at": "2026-12-23T04:18:36Z",
+    "run_id": "7176d93d2d3c4c64b48311a61f60eaca"
+  },
+  {
+    "id": "2ccfa190de3a5d7abecea09471a5b256d0a9906b",
+    "impact": "High",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra\n+link: https://openai.com/index/chatgpt-financial-services-updates\n+id: https://openai.com/index/chatgpt-financial-services-updates\n+date: Tue, 22 Dec 2026 19:00:00 GMT\n+body:\n+#ITEM\n+title: An update on OpenAI’s approach to safety cases\n+link: https://openai.com/index/openai-safety-cases-update\n+id: https://openai.com/index/openai-safety-cases-update\n+date: Tue, 22 Dec 2026 12:00:00 GMT\n+body:\n+#ITEM\n+title: Opening an OpenAI Office in Canada\n+link: https://openai.com/index/opening-an-openai-office-in-canada\n+id: https://openai.com/index/opening-an-openai-office-in-canada\n+date: Tue, 22 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 18,
+      "removed": 0,
+      "churn": 18
+    },
+    "score": 50,
+    "reasons": [
+      "News: policy/terms/pricing/security"
+    ],
+    "summary_ja": "",
+    "pubDate": "Wed, 23 Dec 2026 04:18:40 GMT",
+    "run_at": "2026-12-23T04:18:36Z",
+    "run_id": "7176d93d2d3c4c64b48311a61f60eaca"
+  },
+  {
+    "id": "b575ccb6ff56b499404d938ba34935e9743482c8",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "-Changelog | OpenAI API\n+Updates | OpenAI API\n+Meetings\n-Changelog\n+Updates\n-Have an evaluator check an agent’s work\n+Check an agent’s work\n+Inspect one day’s charges\n+Use an Admin API key to call\n+GET /v1/organization/costs\n+. Set\n+start_time\n+to midnight UTC and\n+end_time\n+to the next midnight, both in Unix seconds.\n+In the day’s\n+results\n+array, find the\n+line_item\n+you want to investigate. Read\n+amount.value\n+and\n+amount.currency\n+together to see the charge.\n+Check\n+quantity\n+and\n+quantity_unit\n+to see what the charge covers. In the example response, the\n+gpt-6.3-astra, input_tokens\n+line shows a charge of $0.054 for 10,000 input tokens.\n+To see which projects contributed to that charge, pass the exact line item name in\n+line_items\n+and add\n+project_id\n+to\n+group_by\n+.\n-Close\n-Full changelog",
+    "snippet_full": "",
+    "diff": {
+      "added": 36,
+      "removed": 5,
+      "churn": 41
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Wed, 23 Dec 2026 04:18:37 GMT",
+    "run_at": "2026-12-23T04:18:36Z",
+    "run_id": "7176d93d2d3c4c64b48311a61f60eaca"
+  },
+  {
     "id": "b5f067cbdf3f2528b8c2f8d5a72805012b8b3d3a",
     "impact": "Breaking",
     "name": "Claude Platform Changelog",
@@ -936,66 +997,5 @@
     "pubDate": "Wed, 02 Dec 2026 19:33:12 GMT",
     "run_at": "2026-12-02T19:32:53Z",
     "run_id": "d99d9dfeef1249fb910569398e0cc389"
-  },
-  {
-    "id": "f3f9f3ce659d253bf36cc2e5de46ebf5abc1b355",
-    "impact": "Breaking",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+November 30, 2026\n+The\n+Claude Enterprise Analytics API\n+now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at\n+GET /v1/organizations/analytics/projects\n+. The classic project usage endpoint reports classic projects only. See\n+How metrics are defined\n+.\n+We’ve retired the Claude Sonnet 4.5 model (\n+claude-sonnet-4-5-20250929\n+and\n+claude-sonnet-4-5\n+) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See\n+Migrating from Claude Sonnet 4.5 or earlier\n+. To check which dates apply on other platforms, see\n+Model deprecations\n+.\n+The\n+Compliance API\n+now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with\n+is_coordinated\n+set to\n+true\n+and IDs that start with\n+chan_\n+, and the remote session endpoints return their sessions. A new\n+project_ids[]\n+filter on the remote session list returns the sessions of the projects that you name, and takes only these projects’ IDs. See\n+The new projects experience\n+.\n+We’ve removed\n+fast mode\n+for Claude Opus 4.8. Requests to\n+claude-opus-4-8\n+with\n+speed: \"fast\"\n+now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove\n+speed\n+from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep\n+speed: \"fast\"",
-    "snippet_full": "",
-    "diff": {
-      "added": 86,
-      "removed": 16,
-      "churn": 102
-    },
-    "score": 80,
-    "reasons": [
-      "Changelog: breaking/deprecate/removed"
-    ],
-    "summary_ja": "",
-    "pubDate": "Tue, 01 Dec 2026 13:29:54 GMT",
-    "run_at": "2026-12-01T13:29:13Z",
-    "run_id": "1968d9960d2d44e8a7be1632ca629dc2"
-  },
-  {
-    "id": "ef987064694c93e90d06f5d0747b1e01675f43ce",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Netomi unlocks the agentic web for the enterprise\n+link: https://openai.com/business/customer-stories/netomi-2026\n+id: https://openai.com/business/customer-stories/netomi-2026\n+date: Mon, 30 Nov 2026 08:00:00 GMT\n+body:\n+#ITEM\n+title: Smart Biz iT builds a cyber coach for small businesses with dots\n+link: https://openai.com/business/customer-stories/smart-biz-it-dots\n+id: https://openai.com/business/customer-stories/smart-biz-it-dots\n+date: Mon, 30 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: People must remain in control of the future\n+link: https://openai.com/index/people-must-remain-in-control-of-the-future\n+id: https://openai.com/index/people-must-remain-in-control-of-the-future\n+date: Mon, 30 Nov 2026 00:00:00 GMT\n+body:\n+#ITEM",
-    "snippet_full": "",
-    "diff": {
-      "added": 18,
-      "removed": 0,
-      "churn": 18
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Tue, 01 Dec 2026 13:29:33 GMT",
-    "run_at": "2026-12-01T13:29:13Z",
-    "run_id": "1968d9960d2d44e8a7be1632ca629dc2"
-  },
-  {
-    "id": "1ae0686acd9472e2f831ecd74df88596e0060513",
-    "impact": "Breaking",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-Agent Builder\n-Overview\n-Migration guide\n-Node reference\n-Safety in building agents\n-Evals\n-Getting started\n-Working with evals\n-Prompt optimizer\n-External models\n-Graders\n+Migrate from Agent Builder\n+Migrate from Evals\n+Graders\n+Server setup\n-Advanced integrations\n-Agent Builder\n-Overview\n-Migration guide\n-Node reference\n-Safety in building agents\n-Evals\n-Getting started\n-Working with evals\n-Prompt optimizer\n-External models\n-Graders\n+Migrate from Agent Builder\n+Migrate from Evals\n+Graders\n-were deprecated and removed from the API on May 12, 2026. We recommend using\n-gpt-image-2\n-,\n-gpt-image-1\n-, or\n-gpt-image-1-mini\n-instead.\n+were deprecated and removed from the API on May 12, 2026. See the\n+image generation guide\n+for supported models.",
-    "snippet_full": "",
-    "diff": {
-      "added": 10,
-      "removed": 30,
-      "churn": 40
-    },
-    "score": 80,
-    "reasons": [
-      "Changelog: breaking/deprecate/removed"
-    ],
-    "summary_ja": "",
-    "pubDate": "Tue, 01 Dec 2026 13:29:33 GMT",
-    "run_at": "2026-12-01T13:29:13Z",
-    "run_id": "1968d9960d2d44e8a7be1632ca629dc2"
   }
 ]

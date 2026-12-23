@@ -1757,6 +1757,12 @@ id: https://openai.com/index/chatgpt-expanding-world-of-work
 date: Mon, 26 Oct 2026 10:00:00 GMT
 body:
 #ITEM
+title: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra
+link: https://openai.com/index/chatgpt-financial-services-updates
+id: https://openai.com/index/chatgpt-financial-services-updates
+date: Tue, 22 Dec 2026 19:00:00 GMT
+body:
+#ITEM
 title: Accelerating scientific discovery with ChatGPT for Academic Researchers
 link: https://openai.com/index/chatgpt-for-academic-researchers
 id: https://openai.com/index/chatgpt-for-academic-researchers
@@ -6587,6 +6593,12 @@ id: https://openai.com/index/openai-residency
 date: Tue, 30 Nov 2021 08:00:00 GMT
 body:
 #ITEM
+title: An update on OpenAI’s approach to safety cases
+link: https://openai.com/index/openai-safety-cases-update
+id: https://openai.com/index/openai-safety-cases-update
+date: Tue, 22 Dec 2026 12:00:00 GMT
+body:
+#ITEM
 title: OpenAI safety practices
 link: https://openai.com/index/openai-safety-update
 id: https://openai.com/index/openai-safety-update
@@ -6723,6 +6735,12 @@ title: OpenAI welcomes Sarah Friar (CFO) and Kevin Weil (CPO)
 link: https://openai.com/index/openai-welcomes-cfo-cpo
 id: https://openai.com/index/openai-welcomes-cfo-cpo
 date: Mon, 10 Jun 2024 10:30:00 GMT
+body:
+#ITEM
+title: Opening an OpenAI Office in Canada
+link: https://openai.com/index/opening-an-openai-office-in-canada
+id: https://openai.com/index/opening-an-openai-office-in-canada
+date: Tue, 22 Dec 2026 00:00:00 GMT
 body:
 #ITEM
 title: Operator System Card

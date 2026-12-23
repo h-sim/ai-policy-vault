@@ -1,4 +1,4 @@
-Changelog | OpenAI API
+Updates | OpenAI API
 For the complete documentation index, see
 llms.txt
 . Markdown versions of documentation pages are available by appending
@@ -553,6 +553,7 @@ dots
 Meet dots
 Getting started
 Messaging
+Meetings
 Tasks and memory
 Computers and apps
 Controls
@@ -896,7 +897,7 @@ Migrate from Agent Builder
 Migrate from Evals
 Assistants API
 Migration guide
-Changelog
+Updates
 Copy Page
 What’s new
 Share live video in a voice session
@@ -915,7 +916,7 @@ send a test event
 . Read
 status_code
 to check how your server responded.
-Have an evaluator check an agent’s work
+Check an agent’s work
 In the Agents API public beta,
 set a session outcome
 with criteria the evaluator can check. Set
@@ -1325,6 +1326,37 @@ group_by
 set to
 ["line_item"]
 . Compare the returned amounts by model and token type where available.
+Inspect one day’s charges
+Use an Admin API key to call
+GET /v1/organization/costs
+. Set
+start_time
+to midnight UTC and
+end_time
+to the next midnight, both in Unix seconds.
+In the day’s
+results
+array, find the
+line_item
+you want to investigate. Read
+amount.value
+and
+amount.currency
+together to see the charge.
+Check
+quantity
+and
+quantity_unit
+to see what the charge covers. In the example response, the
+gpt-6.3-astra, input_tokens
+line shows a charge of $0.054 for 10,000 input tokens.
+To see which projects contributed to that charge, pass the exact line item name in
+line_items
+and add
+project_id
+to
+group_by
+.
 Compare healthcare model configurations
 Check
 eligibility and supported models
@@ -1333,8 +1365,7 @@ Test the latest ChatGPT snapshot
 Run a set of saved prompts with
 chat-latest
 and compare the results with your production model. Repeat the comparison when the snapshot changes.
-Close
-Full changelog
+Changelog
 Upcoming deprecations can be found on the
 deprecations page
 .
