@@ -1211,6 +1211,12 @@ id: https://openai.com/index/anima
 date: Fri, 23 Oct 2026 00:00:00 GMT
 body:
 #ITEM
+title: Animating worlds
+link: https://openai.com/index/animating-worlds
+id: https://openai.com/index/animating-worlds
+date: Wed, 23 Dec 2026 00:00:00 GMT
+body:
+#ITEM
 title: Announcing OpenAI DevDay 2025
 link: https://openai.com/index/announcing-devday-2025
 id: https://openai.com/index/announcing-devday-2025
@@ -8091,6 +8097,12 @@ title: Supporting nonprofit and community innovation
 link: https://openai.com/index/supporting-nonprofit-and-community-innovation
 id: https://openai.com/index/supporting-nonprofit-and-community-innovation
 date: Thu, 28 Aug 2025 05:00:00 GMT
+body:
+#ITEM
+title: A Sonnet for Another Machine
+link: https://openai.com/index/surprising-agent-behavior-in-eim1
+id: https://openai.com/index/surprising-agent-behavior-in-eim1
+date: Wed, 23 Dec 2026 00:00:00 GMT
 body:
 #ITEM
 title: Introducing the SWE-Lancer benchmark

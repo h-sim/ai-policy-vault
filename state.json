@@ -1,5 +1,24 @@
 [
   {
+    "id": "a36c8267d6ecc471a3a65017c5a03c4dff61da00",
+    "impact": "Low",
+    "name": "OpenAI News (RSS)",
+    "url": "https://openai.com/news/rss.xml",
+    "snippet": "+title: Animating worlds\n+link: https://openai.com/index/animating-worlds\n+id: https://openai.com/index/animating-worlds\n+date: Wed, 23 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: A Sonnet for Another Machine\n+link: https://openai.com/index/surprising-agent-behavior-in-eim1\n+id: https://openai.com/index/surprising-agent-behavior-in-eim1\n+date: Wed, 23 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM",
+    "snippet_full": "",
+    "diff": {
+      "added": 12,
+      "removed": 0,
+      "churn": 12
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Thu, 24 Dec 2026 04:26:06 GMT",
+    "run_at": "2026-12-24T04:26:05Z",
+    "run_id": "34de6eb723ec485289295f11d63f8ce0"
+  },
+  {
     "id": "996b75857d614f9404019f4ae4cf1934d2c12921",
     "impact": "Medium",
     "name": "Claude Platform Changelog",
@@ -972,27 +991,6 @@
     },
     "score": 0,
     "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Wed, 02 Dec 2026 19:33:12 GMT",
-    "run_at": "2026-12-02T19:32:53Z",
-    "run_id": "d99d9dfeef1249fb910569398e0cc389"
-  },
-  {
-    "id": "6447e8033129cea69d6f092b30807527c6c37364",
-    "impact": "Breaking",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "-Direct preference optimization\n+Widget origin migration\n-Direct preference optimization",
-    "snippet_full": "",
-    "diff": {
-      "added": 1,
-      "removed": 2,
-      "churn": 3
-    },
-    "score": 80,
-    "reasons": [
-      "Changelog: breaking/deprecate/removed"
-    ],
     "summary_ja": "",
     "pubDate": "Wed, 02 Dec 2026 19:33:12 GMT",
     "run_at": "2026-12-02T19:32:53Z",
