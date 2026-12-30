@@ -1,5 +1,26 @@
 [
   {
+    "id": "af2ba8917bcf06b01cd60d6a88715cc8e2e984c5",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+How to make your 3D worlds sound better\n-Building security review into your SDLC with Codex Security\n+Audio, Codex",
+    "snippet_full": "",
+    "diff": {
+      "added": 2,
+      "removed": 1,
+      "churn": 3
+    },
+    "score": 30,
+    "reasons": [
+      "Changelog: security/auth/policy"
+    ],
+    "summary_ja": "",
+    "pubDate": "Wed, 30 Dec 2026 04:28:21 GMT",
+    "run_at": "2026-12-30T04:28:21Z",
+    "run_id": "5e3e337437a546d48e1dab46423d433a"
+  },
+  {
     "id": "a36c8267d6ecc471a3a65017c5a03c4dff61da00",
     "impact": "Low",
     "name": "OpenAI News (RSS)",
@@ -974,25 +995,6 @@
     ],
     "summary_ja": "",
     "pubDate": "Wed, 02 Dec 2026 19:33:32 GMT",
-    "run_at": "2026-12-02T19:32:53Z",
-    "run_id": "d99d9dfeef1249fb910569398e0cc389"
-  },
-  {
-    "id": "c72e2faf3a4dc056784dea1cbe5d3d17957c5471",
-    "impact": "Low",
-    "name": "OpenAI News (RSS)",
-    "url": "https://openai.com/news/rss.xml",
-    "snippet": "+title: Bringing dots to more people in ChatGPT\n+link: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt\n+id: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt\n+date: Wed, 02 Dec 2026 00:00:00 GMT\n+body:\n+#ITEM\n+title: OpenAI and AWS expand partnership at re:Invent\n+link: https://openai.com/index/openai-aws-reinvent-2026\n+id: https://openai.com/index/openai-aws-reinvent-2026\n+date: Tue, 01 Dec 2026 16:30:00 GMT\n+body:\n+#ITEM",
-    "snippet_full": "",
-    "diff": {
-      "added": 12,
-      "removed": 0,
-      "churn": 12
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Wed, 02 Dec 2026 19:33:12 GMT",
     "run_at": "2026-12-02T19:32:53Z",
     "run_id": "d99d9dfeef1249fb910569398e0cc389"
   }
