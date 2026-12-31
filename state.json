@@ -1,5 +1,24 @@
 [
   {
+    "id": "9e47ca82a58533ac3a3abbb994e6e835fe33cbaf",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "-. Markdown versions of documentation pages are available by appending\n+. Markdown versions of\n+documentation pages are available by appending\n-to the page URL.\n+to the page\n+URL.",
+    "snippet_full": "",
+    "diff": {
+      "added": 4,
+      "removed": 2,
+      "churn": 6
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Thu, 31 Dec 2026 04:37:39 GMT",
+    "run_at": "2026-12-31T04:37:38Z",
+    "run_id": "9b170adf5eed43a581e2ee4dbf87376e"
+  },
+  {
     "id": "af2ba8917bcf06b01cd60d6a88715cc8e2e984c5",
     "impact": "Medium",
     "name": "OpenAI API Changelog (HTML)",
@@ -976,26 +995,5 @@
     "pubDate": "Thu, 03 Dec 2026 23:07:17 GMT",
     "run_at": "2026-12-03T23:07:17Z",
     "run_id": "9db51b9af3624c50b848054359d5d2bf"
-  },
-  {
-    "id": "cee940d3c94aae806ede8121a023205c814c5a7c",
-    "impact": "Breaking",
-    "name": "Claude Platform Changelog",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview",
-    "snippet": "+December 1, 2026\n+We’ve launched\n+Claude Managed Agents\n+in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See\n+Claude Managed Agents for Amazon Bedrock\n+.\n-), built for demanding reasoning and long-horizon agentic work.\n+) and\n-) offers the same capabilities only to organizations verified through Anthropic’s verification programs, such as the\n+), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic’s verification programs, such as the\n-. Both models have a\n-1M token context window\n-, 128k max output tokens, and always-on\n-adaptive thinking\n-. They cost $8 USD per MTok of input and $40 USD per MTok of output (Claude Fable 5.1 and Claude Mythos 5.1 cost $10 USD per MTok of input and $50 USD per MTok of output). Claude Fable 5.2 is availab\n+. Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API,\n-for API changes and migration guidance. For model-specific prompting patterns, see\n+, the\n+Claude Fable 5.2 and Claude Mythos 5.2 migration guide\n+, and\n-Claude Fable 5.2 and Claude Mythos 5.2 enforce the\n+Four changes from Claude Fable 5.1 can break code on these models. With\n+prefix_mismatch_behavior\n+unset, a request that fails the\n-for every account, whatever its age. Claude Fable 5.1 returns the error by default on accounts created on or after August 31, 2026 (see\n-When\n-prefix_mismatch_behavior\n-is unset\n-). If your code edits the\n+gets a 400 error on every account. Before you switch,\n+check whether your code changes\n-prompt,\n+,\n-, or an earlier message and then sends back a Claude Fable 5.2 or Claude Mythos 5.2 thinking block from a later turn, the request returns a 400 error. Before you switch,\n-check whether your code edits the prefix\n-.\n-Claude Fable 5.2 and Claude Mythos 5.2 read other models’ thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed). So on those platforms, a conversation that moves onto e\n-No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a mo\n-Switching models mid-conversation\n-.",
-    "snippet_full": "",
-    "diff": {
-      "added": 56,
-      "removed": 57,
-      "churn": 113
-    },
-    "score": 80,
-    "reasons": [
-      "Changelog: breaking/deprecate/removed"
-    ],
-    "summary_ja": "",
-    "pubDate": "Wed, 02 Dec 2026 19:33:32 GMT",
-    "run_at": "2026-12-02T19:32:53Z",
-    "run_id": "d99d9dfeef1249fb910569398e0cc389"
   }
 ]
