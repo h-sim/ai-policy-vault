@@ -1,5 +1,24 @@
 [
   {
+    "id": "051e1435d5c89167681730d2ba851ca47872c546",
+    "impact": "Medium",
+    "name": "OpenAI API Changelog (HTML)",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "snippet": "+OpenAI Researcher API",
+    "snippet_full": "",
+    "diff": {
+      "added": 1,
+      "removed": 0,
+      "churn": 1
+    },
+    "score": 0,
+    "reasons": [],
+    "summary_ja": "",
+    "pubDate": "Fri, 01 Jan 2027 04:52:49 GMT",
+    "run_at": "2027-01-01T04:52:48Z",
+    "run_id": "918e0af53b43493bbb07aa9ff887622a"
+  },
+  {
     "id": "9e47ca82a58533ac3a3abbb994e6e835fe33cbaf",
     "impact": "Medium",
     "name": "OpenAI API Changelog (HTML)",
@@ -974,25 +993,6 @@
     ],
     "summary_ja": "",
     "pubDate": "Thu, 03 Dec 2026 23:07:38 GMT",
-    "run_at": "2026-12-03T23:07:17Z",
-    "run_id": "9db51b9af3624c50b848054359d5d2bf"
-  },
-  {
-    "id": "baff1bf3aa94e248f0aa097c8cc24545d828ce63",
-    "impact": "Medium",
-    "name": "OpenAI API Changelog (HTML)",
-    "url": "https://developers.openai.com/api/docs/changelog",
-    "snippet": "+Health alerts\n+December, 2026\n+Dec 3\n+Feature\n+Released\n+Health alerts\n+which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms.",
-    "snippet_full": "",
-    "diff": {
-      "added": 7,
-      "removed": 0,
-      "churn": 7
-    },
-    "score": 0,
-    "reasons": [],
-    "summary_ja": "",
-    "pubDate": "Thu, 03 Dec 2026 23:07:17 GMT",
     "run_at": "2026-12-03T23:07:17Z",
     "run_id": "9db51b9af3624c50b848054359d5d2bf"
   }
